@@ -33,7 +33,8 @@ const ACCENT = [1, 0, 0.7, 0, 0.8, 0.6, 0, 0, 0.9, 0, 0.7, 0.75, 0, 0.6, 0, 0];
 const TEMPO = 0.42;            // seconds per step
 
 // levels (before the master): everything sits well under the aurora's strings
-const LEVEL = { music: 0.36, pad: 0.022, arp: 0.016, air: 0.042, settle: 0.04, bell: 0.034 };
+// master: the overall volume of the site. Everything else is relative to it.
+const LEVEL = { master: 0.3, music: 0.36, pad: 0.022, arp: 0.016, air: 0.042, settle: 0.04, bell: 0.034 };
 
 export class Sound {
   constructor() {
@@ -82,7 +83,8 @@ export class Sound {
     this.master.connect(comp).connect(ctx.destination);
     // a soft, airy hall
     this.verb = ctx.createConvolver();
-    this.verb.buffer = this.impulse(3.4, 2.8);
+    // (a shorter one on phones: the tail is the most expensive part of the sound)
+    this.verb.buffer = this.impulse(window.matchMedia('(pointer: coarse)').matches ? 1.8 : 3.4, 2.8);
     const wet = ctx.createGain(); wet.gain.value = 0.32;
     this.verb.connect(wet).connect(this.master);
     // strings + effects
@@ -234,7 +236,7 @@ export class Sound {
     this.wanted = true;
     const t = this.ctx.currentTime;
     this.master.gain.cancelScheduledValues(t);
-    this.master.gain.setTargetAtTime(0.8, t, 0.3);
+    this.master.gain.setTargetAtTime(LEVEL.master, t, 0.3);
     this.music.gain.cancelScheduledValues(t);
     this.music.gain.setValueAtTime(this.music.gain.value, t);
     this.music.gain.linearRampToValueAtTime(LEVEL.music, t + 5);

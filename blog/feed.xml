@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog | Aurora Tech: AI, websites and growth in plain language</title>
+    <link>https://auroratech.me/blog/</link>
+    <description>Plain-language articles from Aurora Tech on AI, websites, data and growing a business online. Practical, honest and free of jargon.</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 14 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://auroratech.me/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AI Will Not Take Your Job - But It Will Redefine It</title>
+      <link>https://auroratech.me/blog/ai-will-not-take-your-job/</link>
+      <guid isPermaLink="true">https://auroratech.me/blog/ai-will-not-take-your-job/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>AI Systems</category>
+      <description>The panic question is the wrong question. AI is not replacing whole jobs. It is repricing the tasks inside them. Here is what that means for your career.</description>
+    </item>
+    <item>
+      <title>Nobody Reads the Dashboard: Why More Charts Never Made Anyone Smarter</title>
+      <link>https://auroratech.me/blog/nobody-reads-the-dashboard/</link>
+      <guid isPermaLink="true">https://auroratech.me/blog/nobody-reads-the-dashboard/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Data &amp; Analytics</category>
+      <description>Your dashboard shows forty metrics and answers none of your questions. Here is why that happens, what the missing layer is, and how to get it without hiring an analyst.</description>
+    </item>
+    <item>
+      <title>5 Reasons a Well-Designed Website Is Your Hardest-Working Salesperson</title>
+      <link>https://auroratech.me/blog/benefits-of-a-well-designed-website/</link>
+      <guid isPermaLink="true">https://auroratech.me/blog/benefits-of-a-well-designed-website/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Web Development</category>
+      <description>A well-designed website works 24/7: it builds credibility, automates sales and reaches customers you&#x27;d never meet offline. Here are the five benefits that move revenue.</description>
+    </item>
+    <item>
+      <title>Digital Transformation for Small Business: A No-Jargon Starting Map</title>
+      <link>https://auroratech.me/blog/digital-transformation-for-smbs/</link>
+      <guid isPermaLink="true">https://auroratech.me/blog/digital-transformation-for-smbs/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Digital Transformation</category>
+      <description>Digital transformation is not a buzzword or a big-budget overhaul. Here is a practical, staged path for small and mid-sized businesses to automate, connect and grow.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,69 @@
+# Aurora Tech
+
+> Aurora Tech is an AI and software studio from Egypt. It designs and builds websites, online stores, mobile apps and AI systems for businesses in Egypt, the Gulf and beyond, and makes Snapplyze, an AI data analyst.
+
+Contact: info@auroratech.me, +20 103 357 3845 (phone and WhatsApp). Replies within one business day. Works in Arabic and English.
+
+## Services
+
+- [AI & machine learning](https://auroratech.me/services/ai/): Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.
+- [Web development](https://auroratech.me/services/web-development/): Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.
+- [Mobile app development](https://auroratech.me/services/mobile-apps/): iPhone and Android apps built with Flutter and React Native, from first design to the app stores.
+- [UI/UX & product design](https://auroratech.me/services/ui-ux-design/): User research, prototypes, design systems and brand identity that make complex products feel simple.
+- [Digital marketing](https://auroratech.me/services/digital-marketing/): SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.
+- [Data & analytics](https://auroratech.me/services/data-analytics/): Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.
+- [Cloud, DevOps & maintenance](https://auroratech.me/services/cloud-devops/): Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.
+
+## Product and projects
+
+- [Snapplyze](https://auroratech.me/snapplyze/): Your personal AI data analyst: connect your data, ask in plain words, get an answer and a next step.
+- [ShutterStory](https://auroratech.me/work/shutterstory/): A photography platform built as a 3D museum, with a prints shop and shoot booking.
+- [UPLO](https://auroratech.me/work/uplo/): A minimal fashion store with a guided, six-step shopping journey in Arabic and English.
+- [Latin](https://auroratech.me/work/latin/): An illustrated online store for a beauty brand known for its lip gloss.
+- [PhysioRehab](https://auroratech.me/work/physiorehab/): A website and mobile app for a physical therapy clinic: booking, sessions and doctor chat.
+- [Quellor](https://auroratech.me/work/quellor/): A social platform for long-form writing, with a personal feed and a rich editor.
+
+## Company
+
+- [About us](https://auroratech.me/about/): Who we are, what we believe and how we work.
+- [Questions and answers](https://auroratech.me/faq/): Straight answers about our services, prices, process and Snapplyze.
+- [Contact](https://auroratech.me/contact/)
+
+## Articles
+
+- [AI Will Not Take Your Job - But It Will Redefine It](https://auroratech.me/blog/ai-will-not-take-your-job/): The panic question is the wrong question. AI is not replacing whole jobs. It is repricing the tasks inside them. Here is what that means for your career.
+- [Nobody Reads the Dashboard: Why More Charts Never Made Anyone Smarter](https://auroratech.me/blog/nobody-reads-the-dashboard/): Your dashboard shows forty metrics and answers none of your questions. Here is why that happens, what the missing layer is, and how to get it without hiring an analyst.
+- [5 Reasons a Well-Designed Website Is Your Hardest-Working Salesperson](https://auroratech.me/blog/benefits-of-a-well-designed-website/): A well-designed website works 24/7: it builds credibility, automates sales and reaches customers you'd never meet offline. Here are the five benefits that move revenue.
+- [Digital Transformation for Small Business: A No-Jargon Starting Map](https://auroratech.me/blog/digital-transformation-for-smbs/): Digital transformation is not a buzzword or a big-budget overhaul. Here is a practical, staged path for small and mid-sized businesses to automate, connect and grow.
+
+## الخدمات
+
+- [الذكاء الاصطناعي وتعلّم الآلة](https://auroratech.me/ar/services/ai/): شات بوت، ومساعدون لمعلومات الشركة، ووكلاء ذكاء اصطناعي، وقراءة المستندات، وتوقّع المبيعات، بالعربية والإنجليزية.
+- [تطوير المواقع](https://auroratech.me/ar/services/web-development/): مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.
+- [تطوير تطبيقات الموبايل](https://auroratech.me/ar/services/mobile-apps/): تطبيقات آيفون وأندرويد باستخدام Flutter و React Native، من أول تصميم حتى النشر على المتاجر.
+- [تصميم الواجهات وتجربة المستخدم](https://auroratech.me/ar/services/ui-ux-design/): أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.
+- [التسويق الرقمي](https://auroratech.me/ar/services/digital-marketing/): تحسين الظهور في جوجل وفي إجابات الذكاء الاصطناعي، وإعلانات جوجل وميتا، والسوشيال ميديا، وكل نتيجة مقيسة.
+- [البيانات والتحليلات](https://auroratech.me/ar/services/data-analytics/): بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.
+- [السحابة والتشغيل والصيانة](https://auroratech.me/ar/services/cloud-devops/): استضافة على AWS، وتحديثات تلقائية، ومراقبة، وحماية، وباقات صيانة تبقيك متاحًا دائمًا.
+
+## المنتج والمشاريع
+
+- [Snapplyze](https://auroratech.me/ar/snapplyze/): محلّل بياناتك الشخصي بالذكاء الاصطناعي: اربط بياناتك، واسأل بأسلوبك، وخذ الإجابة والخطوة التالية.
+- [ShutterStory](https://auroratech.me/ar/work/shutterstory/): منصة تصوير مبنية كمتحف ثلاثي الأبعاد، مع متجر للمطبوعات وحجز جلسات التصوير.
+- [UPLO](https://auroratech.me/ar/work/uplo/): متجر أزياء بسيط برحلة شراء موجّهة من ست خطوات، بالعربية والإنجليزية.
+- [Latin](https://auroratech.me/ar/work/latin/): متجر إلكتروني مرسوم لعلامة تجميل تشتهر بملمّع الشفاه.
+- [PhysioRehab](https://auroratech.me/ar/work/physiorehab/): موقع وتطبيق موبايل لعيادة علاج طبيعي: الحجز والجلسات ومراسلة الطبيب.
+- [Quellor](https://auroratech.me/ar/work/quellor/): منصة اجتماعية للكتابة الطويلة، بصفحة شخصية للاقتراحات ومحرّر غني.
+
+## الشركة
+
+- [من نحن](https://auroratech.me/ar/about/): من نحن، وبماذا نؤمن، وكيف نعمل.
+- [أسئلة شائعة](https://auroratech.me/ar/faq/): إجابات واضحة عن خدماتنا وأسعارنا وطريقة عملنا و Snapplyze.
+- [تواصل معنا](https://auroratech.me/ar/contact/)
+
+## المقالات
+
+- [الذكاء الاصطناعي لن يأخذ وظيفتك، لكنه سيعيد تعريفها](https://auroratech.me/ar/blog/ai-will-not-take-your-job/): سؤال الذعر هو السؤال الخطأ. الذكاء الاصطناعي لا يستبدل وظائف كاملة، بل يعيد تسعير المهام داخلها. إليك ما يعنيه ذلك لمسيرتك المهنية، بنظرة واقعية وواضحة.
+- [لا أحد يقرأ لوحة البيانات: لماذا لم تجعل الرسوم البيانية أحدًا أذكى](https://auroratech.me/ar/blog/nobody-reads-the-dashboard/): لوحة بياناتك تعرض لك أربعين رقمًا ولا تجيب عن أي سؤال من أسئلتك. إليك لماذا يحدث ذلك، وما الحلقة المفقودة فعلًا، وكيف تحصل عليها دون توظيف محلّل بيانات.
+- [5 أسباب تجعل الموقع المصمّم جيدًا أنشط مندوب مبيعات لديك](https://auroratech.me/ar/blog/benefits-of-a-well-designed-website/): الموقع المصمّم جيدًا يعمل على مدار الساعة: يبني الثقة، ويؤتمت المبيعات، ويصل إلى عملاء لن تلتقيهم أبدًا خارج الإنترنت. إليك الفوائد الخمس التي تحرّك الإيرادات فعلًا.
+- [التحوّل الرقمي للشركات الصغيرة: خريطة بداية بلا مصطلحات معقّدة](https://auroratech.me/ar/blog/digital-transformation-for-smbs/): التحوّل الرقمي ليس كلمة رنّانة ولا مشروعًا ضخمًا بميزانية كبيرة. إليك طريقًا عمليًا على مراحل للشركات الصغيرة والمتوسطة لتؤتمت أعمالها وتربط أنظمتها وتنمو.

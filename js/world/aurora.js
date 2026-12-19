@@ -232,24 +232,21 @@ export class WordLoom {
    * @param opts.span  half width of the window
    */
   constructor(curtain, opts = {}) {
-    const o = (this.o = { cx: 0, cy: 15, span: 9, aspect: 0.27, words: T.words, font: T.weaveFont, hold: 3.4, change: 1.7, delay: 1.4, ...opts });
+    this.o = { cx: 0, cy: 15, span: 9, aspect: 0.27, words: T.words, font: T.weaveFont, hold: 3.4, change: 1.7, delay: 1.4, ...opts };
+    const { o } = this;
     this.curtain = curtain;
     const u = curtain.uniforms;
-    const halfH = o.span * o.aspect;
-    u.uWordRect.value.set(o.cx, o.cy, o.span, halfH);
-    const cols = Math.max(64, Math.round((2 * o.span) / curtain.spacing));
-    const rows = Math.round(cols * o.aspect * 2);
     const make = () => {
       const c = document.createElement('canvas');
-      c.width = cols; c.height = rows;
       const tex = new THREE.CanvasTexture(c);
       tex.minFilter = tex.magFilter = THREE.LinearFilter;
       tex.generateMipmaps = false;
       tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
-      return { c, tex };
+      return { c, tex, word: '' };
     };
     this.a = make();
     this.b = make();
+    this.place(o.cx, o.cy, o.span);
     u.uWordA.value = this.a.tex;
     u.uWordB.value = this.b.tex;
     u.uMix.value = 0;
@@ -262,11 +259,28 @@ export class WordLoom {
     load.catch(() => {}).then(() => { this.ready = true; });
   }
 
+  /** Move or resize the window the words appear in (world units). The words on show are redrawn to fit. */
+  place(cx, cy, span) {
+    const { o, curtain } = this;
+    Object.assign(o, { cx, cy, span });
+    curtain.uniforms.uWordRect.value.set(cx, cy, span, span * o.aspect);
+    const cols = Math.max(64, Math.round((2 * span) / curtain.spacing));
+    const rows = Math.round(cols * o.aspect * 2);
+    for (const m of [this.a, this.b]) {
+      if (m.c.width === cols && m.c.height === rows) continue;
+      m.c.width = cols; m.c.height = rows;
+      drawWord(m.c, m.word, o.font, RTL);
+      m.tex.dispose();              // a texture can't change size in place
+      m.tex.needsUpdate = true;
+    }
+  }
+
   get word() { return this.o.words[(this.index + this.o.words.length - 1) % this.o.words.length]; }
 
   next() {
     const { o } = this;
-    drawWord(this.b.c, o.words[this.index % o.words.length], o.font, RTL);
+    this.b.word = o.words[this.index % o.words.length];
+    drawWord(this.b.c, this.b.word, o.font, RTL);
     this.b.tex.needsUpdate = true;
     this.index++;
     this.phase = 'change';

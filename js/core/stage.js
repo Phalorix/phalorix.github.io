@@ -14,6 +14,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { shared } from '../gl/ribbon.js';
+import { isStacked } from './viewport.js';
 
 const FINAL = {
   uniforms: {
@@ -82,14 +83,15 @@ const FINAL = {
 
 // quality levels, cheapest first.
 // ss: render at least this pixel ratio (supersampling on 1× screens) · cap: never above this
+// phone: the cap on phones, whose small screens can afford a sharper picture
 // msaa: samples · refl: lake reflection resolution · mp: max megapixels rendered
 const LEVELS = [
   // economy: browsers without GPU acceleration (software rendering) or very weak GPUs.
   // Lower internal resolution, no bloom, no lake reflection (which redraws the whole scene).
   { ss: 0.7, cap: 0.7, floor: 0.6, msaa: 0, refl: 0, mp: 1.0, bloom: false, economy: true },
   { ss: 1, cap: 1, msaa: 0, refl: 0.25, mp: 2.1 },
-  { ss: 1, cap: 1.25, msaa: 2, refl: 0.3, mp: 3.0 },
-  { ss: 1.25, cap: 1.5, msaa: 4, refl: 0.4, mp: 4.2 },
+  { ss: 1, cap: 1.25, phone: 1.4, msaa: 2, refl: 0.3, mp: 3.0 },
+  { ss: 1.25, cap: 1.5, phone: 1.9, msaa: 4, refl: 0.4, mp: 4.2 },
   { ss: 1.5, cap: 2, msaa: 4, refl: 0.5, mp: 6.4 },
 ];
 
@@ -196,7 +198,7 @@ export class Stage {
     if (force !== true && this.mobile && w === this.size.w && Math.abs(h - this.size.h) < 160) return;
     this.size.w = w; this.size.h = h;
     this.camera.aspect = w / h;
-    this.camera.fov = w / h < 0.9 ? 58 : 45;
+    this.camera.fov = isStacked() ? 58 : 45;
     this.applyShift();
     this.applyLevel(false);
     this.onResize?.(w, h);
@@ -207,7 +209,7 @@ export class Stage {
     const L = LEVELS[this.level];
     const { w, h } = this.size;
     if (L.economy) return this.mobile ? 1 : Math.max(L.floor, Math.min(L.cap, Math.sqrt((L.mp * 1e6) / (w * h))));
-    let pr = Math.min(L.cap, Math.max(L.ss, window.devicePixelRatio || 1));
+    let pr = Math.min((this.mobile && L.phone) || L.cap, Math.max(L.ss, window.devicePixelRatio || 1));
     pr = Math.min(pr, Math.sqrt((L.mp * 1e6) / (w * h)));
     return Math.max(this.mobile ? 1 : 0.85, pr);
   }
@@ -254,6 +256,9 @@ export class Stage {
     else this.camera.setViewOffset(w, h, -this.shift.x * w, -this.shift.y * h, w, h);
     this.camera.updateProjectionMatrix();
   }
+
+  /** The next frame follows a deliberate pause: don't count the gap as a slow frame. */
+  skipInterval() { this.perf.lastNow = 0; }
 
   /** Pause the measurements (e.g. while new worlds compile and upload). */
   hold(sec = 2) {
@@ -318,8 +323,9 @@ export class Stage {
     const gpu = p.gpu.length >= 5 ? p.gpu.reduce((a, b) => a + b, 0) / p.gpu.length : null;
     p.intervals.length = 0; p.gpu.length = 0;
     this.stats = { fps: 1 / med, med, p90, gpu, refresh: p.refresh };
-    // aim for the display's refresh rate, up to 120 Hz (beyond that, quality matters more)
-    const R = Math.max(p.refresh, 1 / 120);
+    // aim for the display's refresh rate, up to 120 Hz (beyond that, quality matters more);
+    // phones aim for a steady 60, which also keeps them cool
+    const R = Math.max(p.refresh, this.mobile ? 1 / 60 : 1 / 120);
     const dropping = med > R * 1.15 || p90 > R * 1.6;
     // if the GPU is clearly idle, slow frames come from the CPU: lowering quality wouldn't help
     const gpuBound = gpu === null || gpu > R * 0.55;
@@ -327,8 +333,10 @@ export class Stage {
       p.fast = 0;
       if (++p.slow >= (p90 > R * 2.5 ? 1 : 2)) {
         // this level is too much for the device: don't climb back to it later
-        this.ceiling = Math.min(this.ceiling, Math.max(0, this.level - 1));
-        this.setLevel(this.level - 1);
+        // (far too much: skip a level, so a slow device is smooth in seconds, not half a minute)
+        const next = Math.max(0, this.level - (med > R * 2 && this.level > 2 ? 2 : 1));
+        this.ceiling = Math.min(this.ceiling, next);
+        this.setLevel(next);
       }
     } else if (!dropping && this.level < this.ceiling && gpu !== null && gpu < R * 0.35) {
       p.slow = 0;

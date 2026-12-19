@@ -110,6 +110,9 @@ export function setupRail(scrollTo) {
 }
 
 export function setupModal(lock) {
+  const tpl = $('#modal-tpl');
+  // at the end of the page, not inside <main>: there it covers the menu bar, the chapter rail and the hints
+  if (tpl) { document.body.append(tpl.content.cloneNode(true)); tpl.remove(); }
   const modal = $('#modal');
   if (!modal) return { open() {}, close() {}, isOpen: () => false };
   const img = $('#modal-img'), thumbs = $('#modal-thumbs');
@@ -122,11 +125,18 @@ export function setupModal(lock) {
     $('#modal-title').textContent = p.title;
     $('#modal-tag').textContent = L.tag;
     $('#modal-desc').textContent = L.desc;
-    $('#modal-link').href = p.url;
-    img.src = `/assets/work/${p.images[0]}`;
+    // no live site to visit: no button
+    const link = $('#modal-link');
+    link.style.display = p.url ? '' : 'none';
+    if (p.url) link.href = p.url; else link.removeAttribute('href');
+    // the project's own page: the link on its card already knows the address
+    $('#modal-case').href = $(`[data-open="${i}"]`).href;
+    const shots = Array.from({ length: p.shots }, (_, k) => `${p.key}/${k + 1}.webp`);
+    img.src = `/assets/work/${shots[0]}`;
     img.alt = `${p.title}`;
+    img.style.aspectRatio = p.ratio || '';   // 16:9 unless the project says otherwise
     thumbs.innerHTML = '';
-    p.images.forEach((src, k) => {
+    shots.forEach((src, k) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = k === 0 ? 'is-active' : '';
@@ -153,7 +163,12 @@ export function setupModal(lock) {
   };
   $$('[data-close]', modal).forEach((el) => el.addEventListener('click', close));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen) close(); });
-  $$('[data-open]').forEach((b) => b.addEventListener('click', () => open(+b.dataset.open)));
+  // plain links to the project's page; a normal click opens the gallery instead (ctrl/middle click still follow the link)
+  $$('[data-open]').forEach((b) => b.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    open(+b.dataset.open);
+  }));
   return { open, close, isOpen: () => isOpen };
 }
 

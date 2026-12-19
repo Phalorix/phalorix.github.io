@@ -4,16 +4,17 @@
 // down — every weft row shoots across as a streak of light and is beaten in with a small flash.
 // Once woven, the project is shown as the real screenshot at full resolution: it is drawn after
 // tone mapping and bloom (see Stage.overlays), so its colours and whites match the original
-// image exactly. Hovering magnifies it under a lens; clicking opens the gallery. Five beads on
-// the lower rod jump between projects.
+// image exactly. Hovering magnifies it under a lens; clicking opens the gallery. One bead per
+// project on the lower rod jumps between them.
 import * as THREE from 'three';
 import { threadMaterial, polylineGeometry, shared } from '../gl/ribbon.js';
 import { L } from './layout.js';
+import { PROJECTS } from '../i18n.js';
 
 export const CLOTH_W = 13.6, CLOTH_H = 7.2;
 const COLS = 228, ROWS = 120;
 const MARGIN = 0.75;          // bare warp between cloth and rods
-const KEYS = ['quellor', 'uplo', 'learnify', 'latin', 'dhebh'];
+const KEYS = PROJECTS.map((p) => p.key);
 const DURATION = 2.0;         // seconds for one unravel + weave
 
 function fitOf(tex) {

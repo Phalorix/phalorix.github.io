@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>المدونة | أورورا تك: الذكاء الاصطناعي والمواقع والنمو بلغة بسيطة</title>
+    <link>https://auroratech.me/ar/blog/</link>
+    <description>مقالات من أورورا تك بلغة بسيطة عن الذكاء الاصطناعي والمواقع والبيانات وتنمية أعمالك على الإنترنت. نصائح عملية وصريحة، بلا مصطلحات معقدة.</description>
+    <language>ar</language>
+    <lastBuildDate>Wed, 14 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://auroratech.me/ar/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>الذكاء الاصطناعي لن يأخذ وظيفتك، لكنه سيعيد تعريفها</title>
+      <link>https://auroratech.me/ar/blog/ai-will-not-take-your-job/</link>
+      <guid isPermaLink="true">https://auroratech.me/ar/blog/ai-will-not-take-your-job/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>أنظمة الذكاء الاصطناعي</category>
+      <description>سؤال الذعر هو السؤال الخطأ. الذكاء الاصطناعي لا يستبدل وظائف كاملة، بل يعيد تسعير المهام داخلها. إليك ما يعنيه ذلك لمسيرتك المهنية، بنظرة واقعية وواضحة.</description>
+    </item>
+    <item>
+      <title>لا أحد يقرأ لوحة البيانات: لماذا لم تجعل الرسوم البيانية أحدًا أذكى</title>
+      <link>https://auroratech.me/ar/blog/nobody-reads-the-dashboard/</link>
+      <guid isPermaLink="true">https://auroratech.me/ar/blog/nobody-reads-the-dashboard/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>البيانات والتحليلات</category>
+      <description>لوحة بياناتك تعرض لك أربعين رقمًا ولا تجيب عن أي سؤال من أسئلتك. إليك لماذا يحدث ذلك، وما الحلقة المفقودة فعلًا، وكيف تحصل عليها دون توظيف محلّل بيانات.</description>
+    </item>
+    <item>
+      <title>5 أسباب تجعل الموقع المصمّم جيدًا أنشط مندوب مبيعات لديك</title>
+      <link>https://auroratech.me/ar/blog/benefits-of-a-well-designed-website/</link>
+      <guid isPermaLink="true">https://auroratech.me/ar/blog/benefits-of-a-well-designed-website/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>تطوير المواقع</category>
+      <description>الموقع المصمّم جيدًا يعمل على مدار الساعة: يبني الثقة، ويؤتمت المبيعات، ويصل إلى عملاء لن تلتقيهم أبدًا خارج الإنترنت. إليك الفوائد الخمس التي تحرّك الإيرادات فعلًا.</description>
+    </item>
+    <item>
+      <title>التحوّل الرقمي للشركات الصغيرة: خريطة بداية بلا مصطلحات معقّدة</title>
+      <link>https://auroratech.me/ar/blog/digital-transformation-for-smbs/</link>
+      <guid isPermaLink="true">https://auroratech.me/ar/blog/digital-transformation-for-smbs/</guid>
+      <pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
+      <category>التحوّل الرقمي</category>
+      <description>التحوّل الرقمي ليس كلمة رنّانة ولا مشروعًا ضخمًا بميزانية كبيرة. إليك طريقًا عمليًا على مراحل للشركات الصغيرة والمتوسطة لتؤتمت أعمالها وتربط أنظمتها وتنمو.</description>
+    </item>
+  </channel>
+</rss>

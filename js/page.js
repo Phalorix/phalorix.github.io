@@ -1,9 +1,10 @@
-// AURORA TECH · sub pages (blog, articles, contact, 404)
+// AURORA TECH · sub pages (services, projects, blog, articles, contact, 404 …)
 // The same playable aurora as the home page, without the rest of the world: no downloads,
 // light on the GPU. On articles it fades away as you start reading, and stops rendering.
 import * as THREE from 'three';
 import Lenis from 'lenis';
 import { Stage } from './core/stage.js';
+import { isStacked } from './core/viewport.js';
 import { shared } from './gl/ribbon.js';
 import { Sky, Lake, Motes } from './world/atmosphere.js';
 import { AuroraCurtain, curtainZ } from './world/aurora.js';
@@ -13,7 +14,8 @@ import { setupReveals, setupAnchors, setupMenu, setupSound, setupForm, setupBlog
 
 const $ = (s) => document.querySelector(s);
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const isPost = document.body.classList.contains('page-post');
+// pages with a long text
+const isPost = document.body.matches('.page-post, .page-doc');
 
 document.body.classList.add('is-entered');
 const lenis = new Lenis({ lerp: 0.1, smoothWheel: true, autoRaf: false });
@@ -51,7 +53,6 @@ if (stage) {
   curtain.uniforms.uPart.value = 0;
   stage.onDpr = () => lake.resize(renderer);
   stage.onQuality = (q) => lake.setScale(q.refl);
-  const portrait = () => window.innerWidth / window.innerHeight < 0.9;
   const pos = new THREE.Vector3(), look = new THREE.Vector3();
   const pointer = new THREE.Vector2(), smooth = new THREE.Vector2();
   world = { scene, camera, curtain, sky, lake };
@@ -115,7 +116,7 @@ if (stage) {
     intro = Math.min(1, intro + dt / (REDUCED ? 0.4 : 2.2));
     curtain.uniforms.uIntro.value = intro;
     smooth.lerp(pointer, 1 - Math.exp(-dt * 2.5));
-    const p = portrait();
+    const p = isStacked();
     pos.set(smooth.x * 1.2, (p ? 3.4 : 4.6) + smooth.y * 0.6 + Math.sin(t * 0.4) * 0.1, p ? 44 : 34);
     look.set(0, p ? 15 : 13.5, 0);
     camera.position.copy(pos);

@@ -3,9 +3,12 @@
 // text sits on screen, so the 3D subject can be shifted into the free space beside it
 // (and the scrim darkens the side the text is on).
 import * as THREE from 'three';
+import { isStacked } from './viewport.js';
 
 const smoother = (t) => t * t * t * (t * (t * 6 - 15) + 10);
 const clamp = THREE.MathUtils.clamp;
+
+let NAV = 70;   // what the menu bar covers, px (measured: it is lower on small screens)
 
 export class Rig {
   constructor(camera, keys, stage) {
@@ -14,6 +17,7 @@ export class Rig {
     this.stage = stage;
     this.stops = [];
     this.zones = [];
+    this.touch = false;      // phones: sections rest with their top at the top of the screen
     this.pos = keys.hero.pos.clone();
     this.look = keys.hero.look.clone();
     this.tPos = this.pos.clone();
@@ -36,7 +40,7 @@ export class Rig {
     this._f = new THREE.Vector3();
   }
 
-  get portrait() { return window.innerWidth / window.innerHeight < 0.9; }
+  get portrait() { return isStacked(); }
 
   keyFor(raw) {
     if (!this.portrait) return raw;
@@ -46,8 +50,8 @@ export class Rig {
     return { pos: raw.look.clone().lerp(raw.pos, k), look: raw.look };
   }
 
-  /** Where the text block sits at this stop → lens shift + scrim weights. */
-  framing(el, a) {
+  /** Where the text block sits at this stop → lens shift, scrim weights and the part of the screen left free (px). */
+  framing(el, a, rail) {
     const frame = el.querySelector('[data-frame]');
     const W = window.innerWidth, H = window.innerHeight;
     const out = { shift: new THREE.Vector2(), scrim: [0, 0, 0] };
@@ -55,10 +59,10 @@ export class Rig {
     const r0 = frame.getBoundingClientRect();
     const dy = window.scrollY - a; // rect as it will be when the page rests on this stop
     const r = { left: r0.left, right: r0.right, top: Math.max(0, r0.top + dy), bottom: Math.min(H, r0.bottom + dy) };
-    const navH = 70;
+    const navH = NAV;
     const portrait = this.portrait;
     const freeL = r.left, freeR = W - r.right;
-    if (!portrait && Math.abs(freeL - freeR) > W * 0.2) {
+    if (!portrait && Math.abs(freeL - freeR) > W * 0.12) {
       const target = freeR > freeL ? r.right + freeR * 0.5 : freeL * 0.5;
       out.shift.x = clamp((target - W / 2) / W, -0.3, 0.3);
       out.scrim[freeR > freeL ? 0 : 1] = r.right - r.left > W * 0.6 ? 0.4 : 0.8;
@@ -70,30 +74,63 @@ export class Rig {
       if (freeT > freeB) out.scrim[2] = portrait ? 0.95 : 0.45;
     }
     if (portrait && !out.scrim[2]) out.scrim[2] = 0.6;
+    out.box = { l: r.left, r: r.right, t: r.top, b: r.bottom };
+    const edge = Math.max(16, W * 0.02), right = freeR > freeL;
+    out.free = portrait ? { l: edge, r: W - edge, t: navH, b: r.top - 8 }
+      : { l: right ? r.right + 24 : Math.max(edge, rail.l), r: right ? Math.min(W - edge, rail.r) : r.left - 24, t: navH, b: H };
     return out;
   }
 
   measure() {
     const vh = window.innerHeight;
+    NAV = (document.querySelector('.nav')?.offsetHeight || 78) - 8;
     const max = Math.max(1, document.documentElement.scrollHeight - vh);
     const aspect = window.innerWidth / vh;
     const fov = THREE.MathUtils.degToRad(this.camera.fov);
-    for (const k of Object.values(this.keys)) k.fit?.(aspect, fov);
-    const els = [...document.querySelectorAll('[data-cam]')];
+    // the chapter rail at the edge of wide screens isn't free space
+    const bar = document.querySelector('.rail')?.getBoundingClientRect(), W = window.innerWidth;
+    const rail = this.rail = { l: bar?.width && bar.left < W / 2 ? bar.right + 8 : 0, r: bar?.width && bar.left > W / 2 ? bar.left - 8 : W };
+    const els = [...document.querySelectorAll('[data-cam]')].filter((el) => el.offsetHeight > 0);
     let prev = -1;
     this.zones = [];
+    // On touch, a section slightly taller than the screen would get two resting places (its top and its
+    // bottom edge). If the extra height is only empty padding, the browser may ignore it: one stop.
+    if (this.touch) {
+      const trims = els.map((el) => {
+        const over = el.offsetHeight - vh;
+        if (over <= 0 || over > vh * 0.08 || over > parseFloat(getComputedStyle(el).paddingBottom)) return '';
+        return el.classList.contains('beat--short') ? `${-over / 2}px` : `0px ${-over}px`;   // short ones rest centred
+      });
+      els.forEach((el, i) => { el.style.scrollMarginBlock = trims[i]; });
+    }
     this.stops = els.map((el, i) => {
       const r = el.getBoundingClientRect();
       const top = r.top + window.scrollY;
       const h = el.offsetHeight;
-      let a = i === 0 ? 0 : top + (Math.min(h, vh * 1.35) - vh) / 2;
+      const centred = !this.touch || el.classList.contains('beat--short');
+      let a = i === 0 ? 0 : centred ? top + (h - vh) / 2 : top, fits = false;
+      const copy = !this.touch && h > vh && i > 0 && el.querySelector('[data-frame]')?.getBoundingClientRect();
+      if (copy) {
+        // taller than the screen (with a mouse; phones snap in CSS): the copy rests between the menu bar and
+        // the bottom edge, or starts right under the bar when it is too long for that
+        const t = copy.top + window.scrollY, spare = vh - NAV - copy.height, gap = Math.min(14, spare / 2);
+        fits = spare >= 0;
+        a = fits ? clamp(a, t + copy.height + gap - vh, t - NAV - gap) : t - NAV - 14;
+      }
       a = clamp(Math.max(a, prev + 1), 0, max);
       prev = a;
-      if (h > vh * 1.08) this.zones.push([Math.min(top, max), Math.min(top + h - vh, max), el.dataset.cam]);
+      // `from`…`to`: where the camera rests (the whole length of a section taller than the screen)
+      let from = a, to = a;
+      if (!fits && h > vh * 1.08) {
+        const zone = [Math.min(this.touch ? top : a, max), Math.min(top + h - vh, max), el.dataset.cam];
+        this.zones.push(zone);
+        from = Math.min(a, zone[0]); to = Math.max(a, zone[1]);
+      }
       const raw = this.keys[el.dataset.cam];
       if (!raw) console.warn('missing camera key', el.dataset.cam);
-      const { shift, scrim } = this.framing(el, a);
-      return { name: el.dataset.cam, el, a, key: this.keyFor(raw), shift, scrim };
+      const { shift, scrim, free, box } = this.framing(el, a, rail);
+      raw.fit?.(aspect, fov, free && { w: (free.r - free.l) / W, h: (free.b - free.t) / vh }, this.portrait);
+      return { name: el.dataset.cam, el, a, from, to, key: this.keyFor(raw), shift, scrim, free, box };
     });
   }
 
@@ -109,20 +146,31 @@ export class Rig {
     if (!s.length) return;
     let i = 0, e = 0;
     if (scroll <= s[0].a) { i = 0; e = 0; }
-    else if (scroll >= s[s.length - 1].a) { i = s.length - 1; e = 0; }
+    else if (scroll >= s[s.length - 1].from) { i = s.length - 1; e = 0; }
     else {
-      while (i < s.length - 2 && scroll >= s[i + 1].a) i++;
-      const t = (scroll - s[i].a) / Math.max(1, s[i + 1].a - s[i].a);
+      while (i < s.length - 2 && scroll >= s[i + 1].from) i++;
+      const t = clamp((scroll - s[i].to) / Math.max(1, s[i + 1].from - s[i].to), 0, 1);
       e = smoother(clamp((t - 0.06) / 0.88, 0, 1));
       this.nearest = (t < 0.5 ? s[i] : s[i + 1]).name;
       this.progress = i + t;
     }
     const A = s[i], B = s[Math.min(i + 1, s.length - 1)];
     if (e === 0) { this.nearest = A.name; this.progress = i; }
+    this.here = this.nearest === A.name ? A : B;
     this.tPos.lerpVectors(A.key.pos, B.key.pos, e);
     this.tLook.lerpVectors(A.key.look, B.key.look, e);
     this.tShift.lerpVectors(A.shift, B.shift, e);
     for (let k = 0; k < 3; k++) this.tScrim[k] = A.scrim[k] + (B.scrim[k] - A.scrim[k]) * e;
+  }
+
+  /** Jump straight to the view for this scroll position (no flight in between). */
+  cut(scroll) {
+    this.evaluate(scroll);
+    this.pos.copy(this.tPos);
+    this.look.copy(this.tLook);
+    this.shift.copy(this.tShift);
+    this.lastX = this.pos.x;
+    for (let i = 0; i < 3; i++) this.scrim[i] = this.tScrim[i];
   }
 
   update(dt, scroll) {

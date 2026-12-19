@@ -17,6 +17,7 @@ const STRINGS = {
     originParts: ['The program: a punched card', 'Each hole lifts a thread', 'Row by row, a picture'],
     more: ['Read more', 'Show less'],
     swipeHint: 'Swipe sideways to look around',
+    sections: 'Sections',
     originDesigns: { flower: 'a flower', logo: 'our logo', app: 'a mobile app', chat: 'an AI chat' },
     sound: {
       on: 'Sound is on. Run your cursor across the light', touch: 'Sound is on. Tap the light to play it',
@@ -43,6 +44,7 @@ const STRINGS = {
     originParts: ['البرنامج: بطاقة مثقوبة', 'كل ثقب يرفع خيطًا', 'صفًا بعد صف تظهر الصورة'],
     more: ['اقرأ المزيد', 'عرض أقل'],
     swipeHint: 'اسحب يمينًا أو يسارًا لتتجوّل حول المشهد',
+    sections: 'الأقسام',
     originDesigns: { flower: 'زهرة', logo: 'شعارنا', app: 'تطبيق موبايل', chat: 'محادثة ذكاء اصطناعي' },
     sound: {
       on: 'الصوت يعمل. حرّك المؤشر فوق الضوء', touch: 'الصوت يعمل. المس الضوء لتعزف عليه',
@@ -63,35 +65,42 @@ export const T = STRINGS[LANG];
 /** Prefix a site path with the language folder. */
 export const path = (p) => (LANG === 'ar' ? `/ar${p}` : p);
 
+/**
+ * The projects, in the order of the cards on the home page (data-open="0", "1", …).
+ * `key` is the folder in assets/work: cover.webp (woven on the frame, 1920×1016), cover-m.webp
+ * (the same, lighter, for phones) and 1.webp … <shots>.webp (gallery, 1600×900).
+ * Leave `url` out when there is no live site to visit: the gallery then shows no link.
+ */
 export const PROJECTS = [
   {
-    title: 'Quellor', url: 'https://quellor.net',
-    images: ['quellor/home.webp', 'quellor/search.webp', 'quellor/blog.webp', 'quellor/login.webp'],
-    en: { tag: 'Social platform · Web design & development', desc: 'A blogging social platform built for creators. Quellor gives people a home for longer thoughts, stories and news, as an alternative to endless short videos.' },
-    ar: { tag: 'منصة اجتماعية · تصميم وتطوير ويب', desc: 'منصة تدوين اجتماعية لصنّاع المحتوى. تمنح Quellor الناس مساحة للكتابة الطويلة والقصص والأخبار، كبديل للفيديوهات القصيرة التي لا تنتهي.' },
+    key: 'snapplyze', title: 'Snapplyze', url: 'https://www.snapplyze.ai/', shots: 4, ratio: '16 / 10',
+    en: { tag: 'Our own product · AI data analyst', desc: 'Most analytics tools show you numbers. Snapplyze tells you what they mean, and what to do next. Ask in plain words, and every answer explains its reasoning, shows its evidence and ends with a clear next step.' },
+    ar: { tag: 'منتجنا الخاص · تحليل بيانات بالذكاء الاصطناعي', desc: 'أغلب أدوات التحليل تعرض لك أرقامًا فقط. أما Snapplyze فيشرح لك ماذا تعني هذه الأرقام، وماذا تفعل بعدها. اسأل بأسلوبك العادي، وكل إجابة تشرح كيف وصلت إلى النتيجة، وتعرض الدليل، وتنتهي بخطوة واضحة.' },
   },
   {
-    title: 'Uplo', url: 'https://uplo-store.com',
-    images: ['uplo/about.webp', 'uplo/item.webp', 'uplo/cart.webp', 'uplo/info-1.webp'],
-    en: { tag: 'Online store · Web design & development', desc: 'A clean, minimal online store built around looks and ease of use, so the brand stays the star and shopping feels effortless.' },
-    ar: { tag: 'متجر إلكتروني · تصميم وتطوير ويب', desc: 'متجر إلكتروني بسيط وأنيق، يجمع بين الشكل الجميل وسهولة الاستخدام، فتبقى العلامة التجارية في الواجهة ويصبح الشراء سهلًا وممتعًا.' },
+    key: 'shutterstory', title: 'ShutterStory', url: 'https://shutterstory.net/', shots: 6,
+    en: { tag: 'Photography · Online shop · UAE', desc: 'A photography platform built as a navigable 3D museum. Visitors walk through themed exhibition rooms, each telling a story through its photographs, then buy a canvas print, restore an old photo or book a shoot.' },
+    ar: { tag: 'تصوير · متجر إلكتروني · الإمارات', desc: 'منصة تصوير فوتوغرافي مبنية كمتحف ثلاثي الأبعاد. يتجوّل الزوار في قاعات عرض بموضوعات مختلفة، تحكي كل منها قصة من خلال صورها، ثم يشترون مطبوعة على كانفاس أو يرمّمون صورة قديمة أو يحجزون جلسة تصوير.' },
   },
   {
-    title: 'Learnify.ai', url: 'https://learnify-ai-one.vercel.app',
-    images: ['learnify/login.webp', 'learnify/chat.webp', 'learnify/tasks.webp'],
-    en: { tag: 'AI · Education · Web design & development', desc: 'A modern learning platform for universities, with AI tools that help both students and professors.' },
-    ar: { tag: 'ذكاء اصطناعي · تعليم · تصميم وتطوير ويب', desc: 'منصة تعليمية حديثة للجامعات، بأدوات ذكاء اصطناعي تساعد الطلاب والأساتذة.' },
+    // no url: the shop pages of uplo-store.com only show placeholder products (checked 2026-12-18)
+    key: 'uplo', title: 'UPLO', shots: 4,
+    en: { tag: 'Fashion · Online store', desc: 'A minimal online store where the brand comes first. Shoppers are guided step by step: choose a colour (black, white or grey), pick a category, add to the cart and check out, in Arabic or English.' },
+    ar: { tag: 'أزياء · متجر إلكتروني', desc: 'متجر إلكتروني بسيط تأتي فيه العلامة التجارية أولًا. رحلة تسوّق موجّهة خطوة بخطوة: اختر لونك (أسود أو أبيض أو رمادي)، ثم الفئة، وأضف إلى السلة وأتمّ الطلب، بالعربية أو الإنجليزية.' },
   },
   {
-    title: 'Latin', url: 'https://latin-ten.vercel.app/',
-    images: ['latin/home.webp', 'latin/checkout.webp', 'latin/Login.webp'],
-    en: { tag: 'Beauty & fashion · Online store', desc: 'Latin is a beauty and fashion brand known for its lip gloss. To match a fantastic, stylish brand, we designed and built an elegant online store.' },
-    ar: { tag: 'تجميل وأزياء · متجر إلكتروني', desc: 'Latin علامة تجميل وأزياء تشتهر بمنتجات ملمّع الشفاه. صمّمنا وطوّرنا لها متجرًا إلكترونيًا راقيًا يليق بعلامة عصرية وأنيقة.' },
+    key: 'latin', title: 'Latin', url: 'https://latin-ten.vercel.app/', shots: 3,
+    en: { tag: 'Beauty · Online store', desc: 'Latin is a beauty brand known for its lip gloss. To match its chic, playful identity, we designed and built an online store that carries the brand\'s look into every step of shopping.' },
+    ar: { tag: 'تجميل · متجر إلكتروني', desc: 'Latin علامة تجميل تشتهر بملمّع الشفاه. ولتناسب هويتها الأنيقة والمرحة، صمّمنا وطوّرنا لها متجرًا إلكترونيًا ينقل روح العلامة إلى كل خطوة من خطوات التسوّق.' },
   },
   {
-    title: 'DHEBH', url: 'https://dhebh.vercel.app/',
-    images: ['dhebh/home.webp', 'dhebh/hospital.webp', 'dhebh/mission.webp', 'dhebh/reviews.webp', 'dhebh/contact.webp'],
-    en: { tag: 'Healthcare · Web design & development', desc: 'The website of a leading hospital in Saudi Arabia: modern, professional and as trustworthy as the hospital itself.' },
-    ar: { tag: 'رعاية صحية · تصميم وتطوير ويب', desc: 'موقع مستشفى رائد في السعودية: حديث واحترافي، ويعكس نفس الثقة التي يحملها اسم المستشفى.' },
+    key: 'physiorehab', title: 'PhysioRehab', shots: 2,
+    en: { tag: 'Healthcare · Website & mobile app', desc: 'A website and mobile app for a physical therapy clinic, designed to make every step between patient and doctor simple: booking by branch, doctor and time, treatment history, the doctor\'s instructions and direct chat.' },
+    ar: { tag: 'رعاية صحية · موقع وتطبيق موبايل', desc: 'موقع وتطبيق موبايل لعيادة علاج طبيعي، صُمّما لتبسيط كل خطوة بين المريض والطبيب: حجز المواعيد حسب الفرع والطبيب والوقت، وسجلّ الجلسات، وتعليمات الطبيب، ومحادثة مباشرة معه.' },
+  },
+  {
+    key: 'quellor', title: 'Quellor', url: 'https://quellor.net', shots: 4,
+    en: { tag: 'Social platform · Publishing', desc: 'A blogging social platform built for creators. Quellor gives people a home for longer thoughts, stories and news, as an alternative to endless short videos.' },
+    ar: { tag: 'منصة اجتماعية · نشر', desc: 'منصة تدوين اجتماعية لصنّاع المحتوى. تمنح Quellor الناس مساحة للكتابة الطويلة والقصص والأخبار، كبديل للفيديوهات القصيرة التي لا تنتهي.' },
   },
 ];

@@ -112,6 +112,12 @@ export class Lake {
     this.mirror.rotation.x = -Math.PI / 2;
     this.mirror.position.y = 0;
     this.mirror.renderOrder = -5;
+    // `every` = 2: redraw the reflection every other frame (it keeps its own camera, so it stays in
+    // place in between; on rippling water the difference can't be seen)
+    this.every = 1;
+    let n = 0;
+    const draw = this.mirror.onBeforeRender;
+    this.mirror.onBeforeRender = (...args) => { if (n++ % this.every === 0) draw.apply(this.mirror, args); };
     scene.add(this.mirror);
     // economy mode: a plain dark lake instead of a reflection (which redraws the whole scene)
     this.flat = new THREE.Mesh(new THREE.PlaneGeometry(2600, 2600), new THREE.MeshBasicMaterial({ color: 0x010509, fog: true }));

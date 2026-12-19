@@ -5,12 +5,14 @@
 // · Chapter cards: entering a new chapter flashes its number and name across the scene.
 // · Touch to explore: a sideways swipe orbits the camera around the subject (it springs back),
 //   and on phones that allow it without a prompt, tilting the phone shifts the view.
+// · Thumb rail: one mark per chapter along the edge of the screen. Tap one, or slide a thumb
+//   along it, to go straight to a chapter instead of swiping through every section.
 // · A light haptic tick when the page lands on a section (where the browser supports vibration).
 import { T, LANG } from '../i18n.js';
+import { isStacked as isPhoneLayout } from '../core/viewport.js';
 
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 export const isTouch = () => window.matchMedia('(pointer: coarse)').matches;
-export const isPhoneLayout = () => window.matchMedia('(max-width: 760px), (orientation: portrait) and (max-width: 1100px)').matches;
 
 /** Long cards show their beginning and a "Read more" button (phones / portrait tablets only). */
 export function setupCompactCards() {
@@ -70,6 +72,86 @@ export function setupChapterCards() {
   };
 }
 
+/**
+ * Far jumps on a phone (menu, thumb rail): a short dip to dark and you are there, instead of
+ * flying through every scene in between.
+ */
+export function setupVeil() {
+  const el = document.createElement('div');
+  el.className = 'veil';
+  el.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(el);
+  let busy = false;
+  return (jump) => {
+    if (busy) return;
+    busy = true;
+    el.classList.add('is-on');
+    setTimeout(() => {
+      jump();
+      // let the new view draw before showing it
+      requestAnimationFrame(() => requestAnimationFrame(() => { el.classList.remove('is-on'); busy = false; }));
+    }, 190);
+  };
+}
+
+/** One mark per chapter at the edge of the screen. Returns a setter for the current chapter. */
+export function setupThumbRail(goTo) {
+  const chapters = $$('.rail li').map((li) => ({ id: li.dataset.target, no: li.querySelector('b')?.textContent || '', name: li.querySelector('span')?.textContent || '' }));
+  if (!isTouch() || !chapters.length) return () => {};
+  const nav = document.createElement('nav');
+  nav.className = 'thumb-rail';
+  nav.setAttribute('aria-label', T.sections);
+  const tip = document.createElement('span');
+  tip.className = 'thumb-rail__tip';
+  tip.setAttribute('aria-hidden', 'true');
+  const marks = chapters.map((c) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', c.name);
+    nav.appendChild(b);
+    return b;
+  });
+  nav.appendChild(tip);
+  document.body.appendChild(nav);
+  const go = (i) => { const el = document.getElementById(chapters[i].id); if (el) goTo(el); };
+  let picked = -1, at = 0, sliding = false, usedPointer = 0;
+  const pick = (y) => {
+    const r = marks[0].getBoundingClientRect();
+    const i = Math.max(0, Math.min(marks.length - 1, Math.floor((y - r.top) / r.height)));
+    if (i === picked) return;
+    picked = i;
+    marks.forEach((m, k) => m.classList.toggle('is-picked', k === i));
+    tip.innerHTML = `<b>${chapters[i].no}</b>${chapters[i].name}`;
+    tip.style.transform = `translateY(${(i + 0.5) * r.height}px) translateY(-50%)`;
+    haptic(6);
+  };
+  const end = (commit) => {
+    if (!sliding) return;
+    sliding = false;
+    usedPointer = performance.now();
+    nav.classList.remove('is-live');
+    marks.forEach((m) => m.classList.remove('is-picked'));
+    if (commit && picked >= 0 && picked !== at) go(picked);
+    picked = -1;
+  };
+  nav.addEventListener('pointerdown', (e) => {
+    sliding = true;
+    try { nav.setPointerCapture(e.pointerId); } catch { /* already released */ }
+    nav.classList.add('is-live');
+    pick(e.clientY);
+  });
+  nav.addEventListener('pointermove', (e) => { if (sliding) pick(e.clientY); });
+  nav.addEventListener('pointerup', () => end(true));
+  nav.addEventListener('pointercancel', () => end(false));
+  // keyboards and screen readers press the buttons without a pointer
+  marks.forEach((m, i) => m.addEventListener('click', () => { if (performance.now() - usedPointer > 500) go(i); }));
+  return (id) => {
+    at = chapters.findIndex((c) => c.id === id);
+    marks.forEach((m, k) => { m.classList.toggle('is-active', k === at); if (k === at) m.setAttribute('aria-current', 'true'); else m.removeAttribute('aria-current'); });
+    nav.classList.toggle('is-on', at > 0);      // the opening screen stays clean
+  };
+}
+
 /** Sideways swipe → orbit; device tilt → parallax; a one-time hint. */
 export function setupTouchExplore(rig) {
   if (!isTouch()) return;
@@ -79,10 +161,17 @@ export function setupTouchExplore(rig) {
   hint.setAttribute('aria-hidden', 'true');
   hint.innerHTML = `<i></i>${T.swipeHint}`;
   document.body.appendChild(hint);
-  let hintShown = false;
+  let hintShown = false, shownAt = null;
   const showHint = () => {
     if (hintShown || used) return;
     hintShown = true;
+    shownAt = rig.here;
+    // beside the card, not on top of it, when text and scene stand side by side
+    const f = !isPhoneLayout() && shownAt?.free;
+    if (f && f.r - f.l > 160) {
+      hint.style.width = `${Math.min(hint.offsetWidth + 1, f.r - f.l)}px`;   // wraps on the smallest phones
+      hint.style.left = `${(f.l + f.r) / 2}px`;
+    }
     hint.classList.add('is-on');
     setTimeout(() => hint.classList.remove('is-on'), 3600);
   };
@@ -117,7 +206,9 @@ export function setupTouchExplore(rig) {
       rig.pointer.set(px, -py);
     });
   }
-  return { showHint };
+  // once per frame: the next section has its card on the other side, so the hint goes
+  const update = () => { if (shownAt && rig.here !== shownAt) { shownAt = null; hint.classList.remove('is-on'); } };
+  return { showHint, update };
 }
 
 /** A tiny tick under the thumb (Android browsers; ignored elsewhere). */

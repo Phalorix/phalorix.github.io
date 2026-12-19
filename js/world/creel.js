@@ -7,6 +7,7 @@ import { threadMaterial, polylineGeometry, shared } from '../gl/ribbon.js';
 import { L, spoolPos, SERVICE_COLORS } from './layout.js';
 import { ICONS } from './icons.js';
 import { T } from '../i18n.js';
+import { latheOf, fuse } from '../gl/lod.js';
 
 const EMBLEM_Y = 8.4, EMBLEM_S = 1.45, HELIX = 0.2;
 
@@ -143,13 +144,13 @@ export class Creel {
     const pedMat = new THREE.MeshStandardMaterial({ color: 0x0a0f15, roughness: 0.32, metalness: 0.3 });
     const ringGeo = new THREE.TorusGeometry(1.86, 0.035, 8, 96);
     const brass = frameParts.find((p) => p.material.name === 'M_Brass')?.material;
-    const threadLines = [];
+    const threadLines = [], pedestals = [], rings = [];
     for (let i = 0; i < 7; i++) {
       const P = spoolPos(i);
       const g = new THREE.Group();
       g.position.copy(P);
-      const ped = new THREE.Mesh(pedGeo, pedMat); ped.position.y = 0.25; g.add(ped);
-      const ring = new THREE.Mesh(ringGeo, brass); ring.rotation.x = Math.PI / 2; ring.position.y = 0.5; g.add(ring);
+      const ped = new THREE.Mesh(pedGeo, pedMat); ped.position.copy(P).y = 0.25; pedestals.push(ped);
+      const ring = new THREE.Mesh(ringGeo, brass); ring.rotation.x = Math.PI / 2; ring.position.copy(P).y = 0.5; rings.push(ring);
       const spool = new THREE.Group();
       spool.scale.setScalar(3.2);
       spool.position.y = 0.5 + 2.56;
@@ -226,17 +227,19 @@ export class Creel {
       this.heroes[i].emblem = eu;
     }
 
+    this.group.add(fuse(pedestals), fuse(rings));
+
     // ── background creel: small spools on curved brass shelves ──
     const ROWS = 6, COLS = 22, R = 31;
     const a0 = THREE.MathUtils.degToRad(-76), a1 = THREE.MathUtils.degToRad(76);
     const n = ROWS * COLS;
+    // a hundred spools, each only a few dozen pixels tall: same outline, a fraction of the triangles
     const inst = frameParts.map((p) => {
-      const im = new THREE.InstancedMesh(p.geometry, p.material, n);
+      const im = new THREE.InstancedMesh(latheOf(p.geometry), p.material, n);
       this.group.add(im);
       return im;
     });
-    const threadGeo = threadPart.geometry.clone();
-    const colAttr = new Float32Array(n * 3);
+    const threadGeo = latheOf(threadPart.geometry);
     const mini = new THREE.InstancedMesh(threadGeo, new THREE.MeshStandardMaterial({ roughness: 0.6, metalness: 0, vertexColors: false }), n);
     mini.material.onBeforeCompile = (sh) => {
       sh.fragmentShader = sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance += vColor.rgb * 0.22;');
@@ -267,7 +270,7 @@ export class Creel {
     for (const im of inst) im.count = k;
     mini.count = k;
     // shelves (two wings either side of the doorway) + posts
-    const shelfMat = brass;
+    const shelves = [], posts = [];
     for (let r = 0; r < ROWS; r++) {
       const y = 1.6 + r * 3.1 - 0.02;
       for (const [s0, s1] of [[a0 - 0.05, -GATE + 0.06], [GATE - 0.06, a1 + 0.05]]) {
@@ -277,7 +280,7 @@ export class Creel {
             return new THREE.Vector3(L.creel.c.x + Math.sin(a) * (R + 0.2), y, L.creel.c.z - Math.cos(a) * (R + 0.2));
           }),
         );
-        this.group.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 60, 0.07, 8), shelfMat));
+        shelves.push(new THREE.Mesh(new THREE.TubeGeometry(curve, 40, 0.07, 6), brass));
       }
     }
     const postGeo = new THREE.BoxGeometry(0.3, ROWS * 3.1 + 1.4, 0.3);
@@ -287,8 +290,9 @@ export class Creel {
       const post = new THREE.Mesh(postGeo, pedMat);
       post.position.set(L.creel.c.x + Math.sin(a) * (R + 0.9), (ROWS * 3.1 + 1.4) / 2, L.creel.c.z - Math.cos(a) * (R + 0.9));
       post.rotation.y = -a;
-      this.group.add(post);
+      posts.push(post);
     }
+    this.group.add(fuse(shelves), fuse(posts));
     // fine threads: every small spool feeds the eye
     for (const sp of small) {
       const start = sp.pos.clone().add(new THREE.Vector3(0, 0.6, 0));

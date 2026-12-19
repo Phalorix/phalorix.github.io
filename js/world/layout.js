@@ -3,6 +3,7 @@
 // so the subject sits beside the text, on whichever side the page layout leaves free.
 // That makes every composition mirror automatically in Arabic (RTL).
 import * as THREE from 'three';
+import { PROJECTS } from '../i18n.js';
 
 const deg = THREE.MathUtils.degToRad;
 const v = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -84,15 +85,14 @@ export function cameraKeys() {
   // the live loom: every project is framed on the same frame, from a slightly different side
   // (alternating with the text), at a distance that makes the frame fill the free half of the screen
   const C = L.hall.frame;
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < PROJECTS.length; i++) {
     const key = { pos: v(), look: C.clone().add(v(0, -0.5, 0)) };
     const ang = deg(i % 2 === 0 ? 8 : -8);
-    key.fit = (aspect, fov) => {
+    key.fit = (aspect, fov, free, stacked = false) => {   // free: the share of the screen beside (or above) the card
       const t = Math.tan(fov / 2);
-      const portrait = aspect < 0.9;
-      const share = portrait ? 0.94 : 0.52;
-      const byWidth = 16.6 / (2 * t * aspect * share);
-      const byHeight = 10.4 / (2 * t * (portrait ? 0.44 : 0.86));
+      const share = Math.min(stacked ? 0.94 : 0.52, free?.w ?? 1);
+      const byWidth = 17.6 / (2 * t * aspect * share);
+      const byHeight = 10.4 / (2 * t * (stacked ? Math.min(0.44, Math.max(0.16, free?.h ?? 1)) : 0.86));
       const dist = Math.max(12, byWidth, byHeight);
       key.pos.copy(C).add(v(Math.sin(ang) * dist, 0.4, Math.cos(ang) * dist));
     };

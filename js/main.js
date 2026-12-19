@@ -8,6 +8,7 @@ import Lenis from 'lenis';
 import { Stage } from './core/stage.js';
 import { model, textures, trackProgress } from './core/assets.js';
 import { Rig } from './core/rig.js';
+import { isStacked } from './core/viewport.js';
 import { Snapper } from './core/snap.js';
 import { LightPool } from './core/lights.js';
 import { shared } from './gl/ribbon.js';
@@ -25,12 +26,14 @@ import { Labels } from './ui/labels.js';
 import { Sound } from './ui/audio.js';
 import { ThreadCursor } from './ui/cursor.js';
 import { setupReveals, setupAnchors, setupMenu, setupSound, setupRail, setupModal, setupForm, setupSnapLinks } from './ui/ui.js';
-import { setupCompactCards, setupChapterCards, setupTouchExplore, haptic } from './ui/mobile.js';
+import { isTouch, setupCompactCards, setupChapterCards, setupTouchExplore, setupThumbRail, setupVeil, haptic } from './ui/mobile.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const PORTRAIT = () => window.innerWidth / window.innerHeight < 0.9;
+// phones and tablets: the browser snaps the page from section to section (see style.css)
+const TOUCH = isTouch();
+if (TOUCH) document.documentElement.classList.add('touch-snap');
 
 // ── the document layer: works with or without WebGL ─────────────────────
 document.body.classList.add('is-entered');
@@ -39,7 +42,13 @@ document.body.classList.add('is-entered');
 let snapHook = null;
 const lenis = new Lenis({ lerp: 0.12, wheelMultiplier: 1, smoothWheel: true, autoRaf: false, virtualScroll: (d) => (snapHook ? snapHook(d) : true) });
 const sound = new Sound();
-const scrollTo = (el) => lenis.scrollTo(el, { duration: 2.2 });
+let cut = () => {};       // places the 3D camera at once (set when the world is up)
+const veil = TOUCH ? setupVeil() : null;
+const scrollTo = (el) => {
+  const far = Math.abs(el.getBoundingClientRect().top) > innerHeight * 2.5;
+  if (veil && far) veil(() => { lenis.scrollTo(el, { immediate: true, force: true }); cut(); });
+  else lenis.scrollTo(el, { duration: TOUCH ? 0.9 : 2.2 });
+};
 let locked = false;
 const lock = (v) => { locked = v; v ? lenis.stop() : lenis.start(); };
 setupReveals();
@@ -51,6 +60,7 @@ setupSound(sound);
 setupAnchors(scrollTo);
 const menuOpen = setupMenu(lock);
 const railUpdate = setupRail(scrollTo);
+const thumbRail = setupThumbRail(scrollTo);
 const modal = setupModal(lock);
 
 function fallback(err) {
@@ -60,7 +70,7 @@ function fallback(err) {
   $('#gl').style.display = 'none';
   $('#weave-load')?.classList.add('is-done');
   document.querySelectorAll('.panel, .atlas, .chat').forEach((el) => el.classList.add('is-in'));
-  const loop = (now) => { lenis.raf(now); railUpdate(lenis.scroll); requestAnimationFrame(loop); };
+  const loop = (now) => { lenis.raf(now); railUpdate(lenis.scroll, (idx, id) => thumbRail(id)); requestAnimationFrame(loop); };
   requestAnimationFrame(loop);
 }
 
@@ -79,7 +89,8 @@ async function boot() {
   const lean = stage.software;
   if (lean) console.info('Aurora Tech: this browser is drawing 3D without the graphics card (hardware acceleration is off or unavailable), so a lighter version is shown.');
   new Motes(scene, lean ? 1200 : stage.mobile ? 2600 : 6000);
-  const lights = new LightPool(scene, { points: 8, spots: 2 });
+  // every lit pixel pays for every light: phones get the nearest few
+  const lights = new LightPool(scene, stage.mobile ? { points: 5, spots: 1 } : { points: 8, spots: 2 });
   scene.add(new THREE.HemisphereLight(0x2a4a5a, 0x02060c, 0.6));
   const rig = new Rig(camera, cameraKeys(), stage);
   const labels = new Labels($('#labels'), camera);
@@ -87,21 +98,38 @@ async function boot() {
   if (cursor) document.body.classList.add('has-thread');
 
   // ── the hero: needs no downloads, so it shows straight away ─────────────
-  const curtain = new AuroraCurtain(scene, { z: L.hero.z, count: lean ? 560 : stage.mobile ? 820 : 1300, segments: lean ? 40 : 72 });
+  const curtain = new AuroraCurtain(scene, { z: L.hero.z, count: lean ? 560 : stage.mobile ? 820 : 1300, segments: lean ? 40 : stage.mobile ? 56 : 72 });
   const heroLight = new THREE.PointLight(0x8ed8be, 120, 40, 1.4);
   heroLight.position.set(0, 16, 8);
   curtain.group.add(heroLight);
   lights.adopt(curtain.group, curtain.group);
   // the changing words live in a calm window of the curtain, sized to the free space beside
   // the headline (or above it, on phones)
-  const visW = 2 * (PORTRAIT() ? 40 : 33) * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * (innerWidth / innerHeight);
-  const words = new WordLoom(curtain, {
-    span: PORTRAIT() ? Math.min(9.5, visW * 0.43) : THREE.MathUtils.clamp(visW * 0.205, 7, 11),
-    cy: PORTRAIT() ? 16.2 : 14.9,
-  });
+  const words = new WordLoom(curtain);
+  const probe = new THREE.PerspectiveCamera(), probeRay = new THREE.Vector3();
+  const placeWords = () => {
+    const s = rig.stops.find((x) => x.name === 'hero');
+    if (!s?.free) return;
+    const W = window.innerWidth, H = window.innerHeight, { l, r, t } = s.free, b = isStacked() ? s.free.b : H * 0.77;
+    // the hero's resting view, without the pointer's sway
+    Object.assign(probe, { fov: camera.fov, aspect: W / H });
+    probe.setViewOffset(W, H, -s.shift.x * W, -s.shift.y * H, W, H);
+    probe.position.copy(s.key.pos);
+    probe.lookAt(s.key.look);
+    probe.updateMatrixWorld();
+    // the point of the curtain behind a pixel
+    const at = (x, y) => {
+      probeRay.set((x / W) * 2 - 1, 1 - (y / H) * 2, 0.5).unproject(probe).sub(probe.position);
+      return probeRay.multiplyScalar((L.hero.z - probe.position.z) / probeRay.z).add(probe.position).clone();
+    };
+    const x = (l + r) / 2, y = (t + b) / 2, mid = at(x, y);
+    const wide = (at(r, y).x - at(l, y).x) / 2, high = (at(x, t).y - at(x, b).y) / 2 / words.o.aspect;
+    words.place(mid.x, mid.y, THREE.MathUtils.clamp(Math.min(wide * 0.95, high * 0.9), 2.5, 11.5));
+  };
   words.onChange = (i) => { if (i > 0) sound.wordBell(i); };
   // `ahead`: how far in front of the camera a set piece starts to exist
-  const worlds = [{ range: L.hero.range, ahead: 90, group: curtain.group, update: (dt) => words.update(dt) }];
+  // `behind`: how far past its end the camera still needs it (it never looks back, except at the loom)
+  const worlds = [{ range: L.hero.range, ahead: 90, behind: 6, group: curtain.group, update: (dt) => words.update(dt) }];
   const W = { words };
 
   const load = $('#weave-load');
@@ -113,12 +141,15 @@ async function boot() {
   });
 
   // ── scroll, snapping, framing ──────────────────────────────────────────
-  const snapper = new Snapper(lenis, rig, { blocked: () => locked || menuOpen() || modal.isOpen() });
+  rig.touch = TOUCH;
+  cut = () => rig.cut(window.scrollY);
+  const snapper = new Snapper(lenis, rig, { nativeTouch: TOUCH, blocked: () => locked || menuOpen() || modal.isOpen() });
   const explore = setupTouchExplore(rig);
   snapHook = (d) => snapper.onVirtual(d);
   let measured = false;
   const measure = () => {
     rig.measure();
+    placeWords();
     railUpdate.measure();
     // each stop's chapter and its place in it (the sound of landing walks the chapter's melody)
     const count = {};
@@ -242,27 +273,27 @@ async function boot() {
       const o = new Origin(scene, labels, (word) => document.querySelectorAll('[data-card-word]').forEach((el) => { el.textContent = word; }));
       o.onFlip = () => sound.clack(0.45);
       o.onDone = (i) => sound.wordBell(i);
-      return { range: L.origin.range, ahead: 32, group: o.group, update: (dt) => o.update(dt), obj: o };
+      return { range: L.origin.range, ahead: 32, behind: 6, group: o.group, update: (dt) => o.update(dt), obj: o };
     });
     await addWorld('creel', async () => {
       const c = new Creel(scene, await model('spool'), labels);
       c.onActivate = (i) => sound.spool(i);
-      return { range: L.creel.range, ahead: 52, group: c.group, update: (dt, tt) => c.update(dt, tt), obj: c };
+      return { range: L.creel.range, ahead: 52, behind: 6, group: c.group, update: (dt, tt) => c.update(dt, tt), obj: c };
     });
     await addWorld('neural', async () => {
       const n = new NeuralWeave(scene, labels);
-      return { range: L.neural.range, ahead: 52, group: n.group, update: (dt, tt) => { n.focusOn(camera.position.z, dt); n.update(dt, tt); }, obj: n };
+      return { range: L.neural.range, ahead: 52, behind: 6, group: n.group, update: (dt, tt) => { n.focusOn(camera.position.z, dt); n.update(dt, tt); }, obj: n };
     });
     await addWorld('snap', async () => {
       const s = new Snap(scene, await model('ring'), labels);
-      return { range: L.snap.range, ahead: 46, group: s.group, update: (dt, tt) => s.update(dt, tt), obj: s };
+      return { range: L.snap.range, ahead: 46, behind: 6, group: s.group, update: (dt, tt) => s.update(dt, tt), obj: s };
     });
     await addWorld('hall', async () => {
       const [rod, tex] = await Promise.all([model('rod'), textures()]);
       const h = new Hall(scene, rod, tex);
       h.onWeave = (k) => sound.weave(k);
       stage.overlays.push(h.overlay);
-      return { range: L.hall.range, ahead: 40, group: h.group, update: (dt) => h.update(dt), obj: h };
+      return { range: L.hall.range, ahead: 40, behind: -30, group: h.group, update: (dt) => h.update(dt), obj: h };
     });
     await addWorld('loom', async () => {
       const [loomRoot, sh] = await Promise.all([model('loom'), model('shuttle')]);
@@ -271,7 +302,7 @@ async function boot() {
       return { range: L.loom.range, ahead: 44, group: lm.group, update: (dt) => lm.update(dt), obj: lm };
     });
     await addWorld('finale', async () => {
-      const f = new Finale(scene, await model('logo'));
+      const f = new Finale(scene, await model('logo'), { strands: stage.mobile ? 900 : 1500 });
       return { range: L.finale.range, ahead: 36, group: f.group, update: (dt, tt) => f.update(dt, tt), obj: f };
     });
   })();
@@ -284,6 +315,29 @@ async function boot() {
   document.documentElement.classList.add('choreo');
   let lastNow = performance.now();
   let first = true;
+  // ── pacing ──
+  // Phones: at most 60 frames a second, and 30 once nothing has been touched for a moment. The
+  // slow ambient motion looks the same, and a phone that stays cool doesn't slow itself down.
+  // Everywhere: while the menu or a project gallery covers the page, the 3D behind it rests.
+  let busyUntil = performance.now() + 6000;
+  const wake = (ms = 1600) => { busyUntil = Math.max(busyUntil, performance.now() + ms); };
+  if (stage.mobile) ['touchstart', 'touchmove', 'scroll', 'pointerdown', 'keydown', 'resize'].forEach((n) => window.addEventListener(n, () => wake(), { passive: true }));
+  const covered = () => menuOpen() || modal.isOpen();
+  let coveredSince = 0;
+  /** Should this frame be drawn? */
+  const due = (now) => {
+    if (covered()) {
+      coveredSince ||= now;
+      if (now - coveredSince > 900) { stage.skipInterval(); return false; }
+    } else coveredSince = 0;
+    if (!stage.mobile) return true;
+    const idle = now > busyUntil && !W.hall?.busy && !lenis.isScrolling;
+    lake.every = idle ? 1 : 2;
+    // (the margin lets a 90 or 100 Hz screen draw every frame, and a 120 Hz one every second frame)
+    if (now - lastNow < (idle ? 1000 / 30 : 1000 / 60) - 7) return false;
+    if (idle) stage.skipInterval();
+    return true;
+  };
   function tick(now) {
     const dt = Math.min(Math.max((now - lastNow) / 1000, 0), 1 / 20);
     lastNow = now;
@@ -302,7 +356,7 @@ async function boot() {
     curtain.uniforms.uPointerAmt.value = pointerAmt;
 
     for (const w of worlds) {
-      const vis = camera.position.z < w.range[1] + w.ahead && camera.position.z > w.range[0] - 45;
+      const vis = camera.position.z < w.range[1] + w.ahead && camera.position.z > w.range[0] - (w.behind ?? 45);
       w.group.visible = vis;
       if (vis) w.update?.(dt, t);
     }
@@ -324,7 +378,7 @@ async function boot() {
       const o = rig.scrim[i].toFixed(2);
       if (o !== scrimNow[i]) { scrimNow[i] = o; scrim[i].style.opacity = o; }
     }
-    railUpdate(lenis.scroll, (idx, id) => { sound.setMood(id); chapterCard(id); });
+    railUpdate(lenis.scroll, (idx, id) => { sound.setMood(id); chapterCard(id); thumbRail(id); });
     // the section you are on is "current": it comes forward, the others step back
     const yNow = lenis.scroll;
     const zone = rig.zones.find(([za, zb]) => yNow >= za - 2 && yNow <= zb + 2);
@@ -340,7 +394,7 @@ async function boot() {
     sound.motion(snapper.vel);
     if (Math.abs(snapper.vel) < 30 && !snapper.gliding && rig.stops.length) {
       const st = rig.stops[rig.indexAt(y)];
-      if (Math.abs(st.a - y) < 3 && st.name !== landed) {
+      if (Math.abs(st.a - y) < (TOUCH ? 12 : 3) && st.name !== landed) {
         if (landed !== null) {
           sound.arrive(st.chapter, st.index, !/^(svc|work)-\d/.test(st.name));
           haptic();
@@ -352,7 +406,8 @@ async function boot() {
     lights.update(camera.position);
     sky.update(camera);
     lake.update(camera, t);
-    labels.update(dt);
+    labels.update(dt, rig.here?.box, rig.rail);
+    explore?.update();
     cursor?.update(dt);
     stage.render(t, dt, now);
     if (first) {
@@ -368,7 +423,11 @@ async function boot() {
     alive = false;
     fallback(new Error('WebGL context lost'));
   });
-  const frame = (now) => { if (!alive) return; tick(now); requestAnimationFrame(frame); };
+  const frame = (now) => {
+    if (!alive) return;
+    if (due(now)) tick(now); else { lenis.raf(now); cursor?.update(1 / 60); }
+    requestAnimationFrame(frame);
+  };
   requestAnimationFrame(frame);
 
   if (params.has('debug')) {

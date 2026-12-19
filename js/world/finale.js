@@ -62,7 +62,7 @@ function logoMaterial(base, accent) {
 }
 
 export class Finale {
-  constructor(scene, logoRoot) {
+  constructor(scene, logoRoot, { strands = 1500 } = {}) {
     this.group = new THREE.Group();
     scene.add(this.group);
     const O = L.finale.logo;
@@ -138,7 +138,7 @@ export class Finale {
     this.group.add(mesh);
 
     // the second aurora, wide and high behind the mark
-    this.curtain = new AuroraCurtain(this.group, { z: O.z - 62, x0: -95, x1: 95, count: 1500, height: 64, phase: 37, segments: 64 });
+    this.curtain = new AuroraCurtain(this.group, { z: O.z - 62, x0: -95, x1: 95, count: strands, height: 64, phase: 37, segments: strands < 1200 ? 48 : 64 });
     this.curtain.uniforms.uIntro.value = 1;
     this.curtain.uniforms.uPart.value = 0;
 

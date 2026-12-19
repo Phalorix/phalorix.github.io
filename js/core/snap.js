@@ -4,8 +4,12 @@
 // raw position leads to: a short push away from a section carries on to the next one, a nudge
 // settles back, a long scroll finishes in its direction. There is no waiting for the wheel to go
 // quiet and no stop-then-go: the motion flows into the stop in one movement.
-// Touch: native scrolling (and its momentum) is kept; as the fling slows down, a glide takes
-// over at the same speed and eases into the stop.
+// Phones and tablets: the browser's own scroll snapping does the work (html.touch-snap in
+// style.css). One swipe moves exactly one section, however hard it is, and the page can never
+// rest between two. The browser runs it off the main thread, so it stays smooth even while the
+// 3D is busy. This class then only handles the keyboard and the glides started by the page.
+// Touch on a laptop (mouse is the main pointer): native scrolling; as the fling slows down, a
+// glide takes over at the same speed and eases into the stop.
 // Free areas (no snapping): inside tall blocks (forms, long lists) and everything below the last
 // stop (the footer).
 // Keyboard: ↓ / PageDown / Space = next stop, ↑ / PageUp = previous, Home / End.
@@ -13,7 +17,7 @@
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
 export class Snapper {
-  constructor(lenis, rig, { blocked = () => false } = {}) {
+  constructor(lenis, rig, { blocked = () => false, nativeTouch = false } = {}) {
     this.lenis = lenis;
     this.rig = rig;
     this.blocked = blocked;
@@ -34,13 +38,13 @@ export class Snapper {
     const begin = (mode) => {
       if (!this.gesture || this.gesture.mode !== mode) this.gesture = { start: this.anchorNear(lenis.scroll), mode };
     };
-    window.addEventListener('touchstart', () => {
+    if (!nativeTouch) window.addEventListener('touchstart', () => {
       if (this.gliding) { this.gliding = false; lenis.scrollTo(window.scrollY, { immediate: true, force: true }); }
       this.touching = true;
       begin('touch');
       this.lastInput = now();
     }, { passive: true });
-    window.addEventListener('touchend', () => { this.touching = false; this.lastInput = now(); this.released = now(); }, { passive: true });
+    if (!nativeTouch) window.addEventListener('touchend', () => { this.touching = false; this.lastInput = now(); this.released = now(); }, { passive: true });
     lenis.on('scroll', () => { this.lastScroll = now(); });
     window.addEventListener('keydown', (e) => this.onKey(e));
   }

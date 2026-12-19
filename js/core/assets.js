@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { PROJECTS } from '../i18n.js';
 
 // All models were made in Blender (see /blender/aurora_assets.blend) and exported meshopt-compressed.
 export const MODELS = {
@@ -12,13 +13,9 @@ export const MODELS = {
   logo: '/assets/models/logo.glb',
 };
 
-export const TEXTURES = {
-  quellor: '/assets/work/quellor/home.webp',
-  uplo: '/assets/work/uplo/about.webp',
-  learnify: '/assets/work/learnify/login.webp',
-  latin: '/assets/work/latin/home.webp',
-  dhebh: '/assets/work/dhebh/home.webp',
-};
+// the picture woven for each project; phones get a lighter one (a quarter of the GPU memory)
+const SMALL = window.matchMedia('(pointer: coarse)').matches && Math.min(window.innerWidth, window.innerHeight) < 600;
+export const TEXTURES = Object.fromEntries(PROJECTS.map((p) => [p.key, `/assets/work/${p.key}/${SMALL ? 'cover-m' : 'cover'}.webp`]));
 
 const gltf = new GLTFLoader();
 gltf.setMeshoptDecoder(MeshoptDecoder);
