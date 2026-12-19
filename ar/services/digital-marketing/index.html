@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/ar/services/digital-marketing/#webpage","url":"https://auroratech.me/ar/services/digital-marketing/","name":"شركة تسويق رقمي في مصر: SEO وإعلانات وسوشيال ميديا | أورورا تك","description":"أورورا تك تدير SEO وإعلانات جوجل وميتا والسوشيال ميديا والمحتوى للشركات في مصر والخليج، مع تتبّع واضح لكل نتيجة.","inLanguage":"ar","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-digital-marketing-ar.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/ar/services/digital-marketing/#service"}},{"@type":"Service","@id":"https://auroratech.me/ar/services/digital-marketing/#service","name":"التسويق الرقمي","serviceType":"التسويق الرقمي","description":"أورورا تك تدير SEO وإعلانات جوجل وميتا والسوشيال ميديا والمحتوى للشركات في مصر والخليج، مع تتبّع واضح لكل نتيجة.","url":"https://auroratech.me/ar/services/digital-marketing/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://auroratech.me/ar/"},{"@type":"ListItem","position":2,"name":"خدماتنا","item":"https://auroratech.me/ar/services/"},{"@type":"ListItem","position":3,"name":"التسويق الرقمي","item":"https://auroratech.me/ar/services/digital-marketing/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/ar/services/digital-marketing/#webpage","url":"https://auroratech.me/ar/services/digital-marketing/","name":"شركة تسويق رقمي في مصر: SEO وإعلانات وسوشيال ميديا | أورورا تك","description":"أورورا تك تدير SEO وإعلانات جوجل وميتا والسوشيال ميديا والمحتوى للشركات في مصر والخليج، مع تتبّع واضح لكل نتيجة.","inLanguage":"ar","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-digital-marketing-ar.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/ar/services/digital-marketing/#service"}},{"@type":"Service","@id":"https://auroratech.me/ar/services/digital-marketing/#service","name":"التسويق الرقمي","serviceType":"التسويق الرقمي","description":"أورورا تك تدير SEO وإعلانات جوجل وميتا والسوشيال ميديا والمحتوى للشركات في مصر والخليج، مع تتبّع واضح لكل نتيجة.","url":"https://auroratech.me/ar/services/digital-marketing/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://auroratech.me/ar/"},{"@type":"ListItem","position":2,"name":"خدماتنا","item":"https://auroratech.me/ar/services/"},{"@type":"ListItem","position":3,"name":"التسويق الرقمي","item":"https://auroratech.me/ar/services/digital-marketing/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-service">
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -124,44 +127,31 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#F0789E">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/services/">خدماتنا</a><span aria-hidden="true">/</span><span aria-current="page">التسويق الرقمي</span></nav>
-      <p class="kicker">الخدمة 05 · النمو</p>
-      <h1 class="h1">تسويق رقمي <em>يوضّح لك ماذا يعود عليك</em></h1>
-      <p class="lede">تدير أورورا تك تحسين الظهور في جوجل، وإعلانات جوجل وميتا، والسوشيال ميديا، والمحتوى للشركات التي تريد أن تنمو. كل شيء نقيسه، لتعرف ماذا يعود عليك من كل جنيه أو دولار.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/ar/contact/?service=marketing"><span>تحدّث معنا عن هذا</span></a><a class="btn btn--ghost" href="/ar/work/"><span>أعمالنا</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/services/">خدماتنا</a><span aria-hidden="true">/</span><span aria-current="page">التسويق الرقمي</span></nav>
+        <p class="kicker">الخدمة 05 · النمو</p>
+        <h1 class="h1">تسويق رقمي <em>يوضّح لك ماذا يعود عليك</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">تدير أورورا تك تحسين الظهور في جوجل، وإعلانات جوجل وميتا، والسوشيال ميديا، والمحتوى للشركات التي تريد أن تنمو. كل شيء نقيسه، لتعرف ماذا يعود عليك من كل جنيه أو دولار.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/ar/contact/?service=marketing"><span>تحدّث معنا عن هذا</span></a><a class="btn btn--ghost" href="/ar/work/"><span>أعمالنا</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="digital-marketing" aria-hidden="true"><img src="/assets/art/digital-marketing.svg?v=bde1e4dd19" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="في هذه الصفحة"><p class="post__toc-h">في هذه الصفحة</p><ol><li><a href="#ماذا-نقدّم؟">ماذا نقدّم؟</a></li><li><a href="#seo-أم-إعلانات-بماذا-تبدأ؟">SEO أم إعلانات: بماذا تبدأ؟</a></li><li><a href="#كيف-تظهر-شركتك-في-إجابات-الذكاء-الاصطناعي؟">كيف تظهر شركتك في إجابات الذكاء الاصطناعي؟</a></li><li><a href="#لماذا-نصلح-التتبّع-أولًا؟">لماذا نصلح التتبّع أولًا؟</a></li><li><a href="#أسئلة-شائعة">أسئلة شائعة</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="ماذا-نقدّم؟">ماذا نقدّم؟</h2>
-<ul><li><strong>SEO والمحتوى</strong>: صفحات ومقالات تجيب عمّا يبحث عنه عملاؤك.</li><li><strong>الظهور في إجابات الذكاء الاصطناعي (GEO)</strong>: نجعل شركتك سهلة الفهم والاقتباس في ChatGPT و Gemini و Perplexity وإجابات جوجل.</li><li><strong>إعلانات جوجل وميتا</strong>، بميزانية تتبع ما ينجح.</li><li><strong>السوشيال ميديا</strong>: تخطيط وتصميم وكتابة ونشر.</li><li><strong>تحويل الزوار إلى عملاء</strong>: مبيعات أكثر من الزيارات التي لديك بالفعل.</li><li><strong>البريد الإلكتروني الآلي</strong> لمن اقترب من الشراء ولم يكمل.</li><li><strong>تتبّع وتقارير</strong> تقرؤها في دقائق.</li></ul>
-<h2 id="seo-أم-إعلانات-بماذا-تبدأ؟">SEO أم إعلانات: بماذا تبدأ؟</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">SEO والمحتوى</th><th scope="col">الإعلانات المدفوعة</th></tr></thead><tbody><tr><th scope="row">أول النتائج</th><td data-label="SEO والمحتوى">غالبًا بعد أشهر</td><td data-label="الإعلانات المدفوعة">خلال أيام</td></tr><tr><th scope="row">عندما تتوقّف عن الدفع</th><td data-label="SEO والمحتوى">تستمر الصفحات الجيدة في جلب الزوار</td><td data-label="الإعلانات المدفوعة">تتوقّف الزيارات</td></tr><tr><th scope="row">الأنسب لـ</th><td data-label="SEO والمحتوى">نمو ثابت وثقة وتكلفة أقل مع الوقت</td><td data-label="الإعلانات المدفوعة">الإطلاق والمواسم وتجربة العروض</td></tr><tr><th scope="row">تحتاج إلى</th><td data-label="SEO والمحتوى">صفحات مفيدة وصبر</td><td data-label="الإعلانات المدفوعة">عرض واضح وتتبّع سليم</td></tr></tbody></table></div>
-<p>أغلب الشركات تحتاج إلى الاثنين بالترتيب الصحيح: الإعلانات لتعرف أي رسالة تبيع، ثم SEO ليستمر العائد منها.</p>
-<h2 id="كيف-تظهر-شركتك-في-إجابات-الذكاء-الاصطناعي؟">كيف تظهر شركتك في إجابات الذكاء الاصطناعي؟</h2>
-<p>يسأل الناس اليوم ChatGPT أو ذكاء جوجل بدلًا من فتح عشرة روابط. وهذه الأنظمة تقتبس من الصفحات الواضحة والمحدّدة والصادقة، ومن الشركات التي تتحدّث عنها مواقع أخرى. لا يوجد ملف سرّي يحقّق ذلك، بل SEO جيد، وخبرة حقيقية، ومعلومات متطابقة عن شركتك في كل مكان تظهر فيه.</p>
-<h2 id="لماذا-نصلح-التتبّع-أولًا؟">لماذا نصلح التتبّع أولًا؟</h2>
-<p>كثيرًا ما تختلف منصات الإعلانات وأدوات التحليل على عملية البيع نفسها. لذلك نضبط التتبّع جيدًا قبل زيادة الإنفاق، حتى تُبنى القرارات على أرقام تثق بها. ولهذا السبب أيضًا بنينا <a href="/ar/snapplyze/">Snapplyze</a> الذي يشرح هذه الاختلافات بلغة بسيطة.</p>
-<h2 id="أسئلة-شائعة">أسئلة شائعة</h2>
-<h3 id="هل-تضمنون-المركز-الأول-في-جوجل؟">هل تضمنون المركز الأول في جوجل؟</h3>
-<p>لا، ولا أحد يستطيع أن يضمن ذلك بصدق. ما نعدك به هو عمل واضح وتقارير منتظمة وقرارات مبنية على النتائج.</p>
-<h3 id="هل-تعملون-بالعربية-والإنجليزية؟">هل تعملون بالعربية والإنجليزية؟</h3>
-<p>نعم. نكتب لكل جمهور على حدة، لأن الناس يبحثون بطريقة مختلفة في كل لغة.</p>
-<h3 id="هل-يمكنكم-العمل-على-موقعنا-الحالي؟">هل يمكنكم العمل على موقعنا الحالي؟</h3>
-<p>نعم. نبدأ بفحص السرعة والهيكل والتتبّع، ثم نصلح ما يعطّله.</p>
-      <p class="doc__updated">آخر تحديث <time datetime="2026-12-18">18 ديسمبر 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--cards" aria-labelledby="ماذا-نقدّم؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ماذا-نقدّم؟">ماذا نقدّم؟</h2></div><div class="sec__body"><ul class="c-cards c-cards--7"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.0 10.5a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0"/><path class="ico__c" d="M15.5 15.5L20.5 20.5M7.5 10.5a3 3 0 0 1 3-3"/></svg><h3>SEO والمحتوى</h3><p>صفحات ومقالات تجيب عمّا يبحث عنه عملاؤك.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4c.7 4.5 2.5 6.3 7 7-4.5.7-6.3 2.5-7 7-.7-4.5-2.5-6.3-7-7 4.5-.7 6.3-2.5 7-7z"/><path class="ico__c" d="M18.5 15.5c.3 2 1 2.7 3 3-2 .3-2.7 1-3 3-.3-2-1-2.7-3-3 2-.3 2.7-1 3-3z"/></svg><h3>الظهور في إجابات الذكاء الاصطناعي (GEO)</h3><p>نجعل شركتك سهلة الفهم والاقتباس في ChatGPT و Gemini و Perplexity وإجابات جوجل.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"/><path class="ico__c" d="M7.5 12a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0M12 12h.01M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg><h3>إعلانات جوجل وميتا</h3><p>بميزانية تتبع ما ينجح.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M15.0 5.5a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M15.0 18.5a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"/><path class="ico__c" d="M8.3 10.8l7-4M8.3 13.2l7 4"/></svg><h3>السوشيال ميديا</h3><p>تخطيط وتصميم وكتابة ونشر.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17L14 12.5V20l-4-2.5v-5z"/><path class="ico__c" d="M7 8.7h10"/></svg><h3>تحويل الزوار إلى عملاء</h3><p>مبيعات أكثر من الزيارات التي لديك بالفعل.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3z"/><path class="ico__c" d="M3 7l9 6.5L21 7"/></svg><h3>البريد الإلكتروني الآلي</h3><p>لمن اقترب من الشراء ولم يكمل.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17h17"/><path class="ico__c" d="M8.5 16.5v-5M12.5 16.5v-9M16.5 16.5v-3.5M20 16.5V5"/></svg><h3>تتبّع وتقارير</h3><p>أرقام تقرؤها في دقائق.</p></li></ul></div></div></section>
+<section class="sec sec--table" aria-labelledby="seo-أم-إعلانات-بماذا-تبدأ؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="seo-أم-إعلانات-بماذا-تبدأ؟">SEO أم إعلانات: بماذا تبدأ؟</h2></div><div class="sec__body"><div class="c-table c-table--3"><table><thead><tr><td></td><th scope="col">SEO والمحتوى</th><th scope="col">الإعلانات المدفوعة</th></tr></thead><tbody><tr><th scope="row">أول النتائج</th><td data-label="SEO والمحتوى">غالبًا بعد أشهر</td><td data-label="الإعلانات المدفوعة">خلال أيام</td></tr><tr><th scope="row">عندما تتوقّف عن الدفع</th><td data-label="SEO والمحتوى">تستمر الصفحات الجيدة في جلب الزوار</td><td data-label="الإعلانات المدفوعة">تتوقّف الزيارات</td></tr><tr><th scope="row">الأنسب لـ</th><td data-label="SEO والمحتوى">نمو ثابت وثقة وتكلفة أقل مع الوقت</td><td data-label="الإعلانات المدفوعة">الإطلاق والمواسم وتجربة العروض</td></tr><tr><th scope="row">تحتاج إلى</th><td data-label="SEO والمحتوى">صفحات مفيدة وصبر</td><td data-label="الإعلانات المدفوعة">عرض واضح وتتبّع سليم</td></tr></tbody></table></div><div class="sec__note"><p>أغلب الشركات تحتاج إلى الاثنين بالترتيب الصحيح: الإعلانات لتعرف أي رسالة تبيع، ثم SEO ليستمر العائد منها.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="كيف-تظهر-شركتك-في-إجابات-الذكاء-الاصطناعي؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="كيف-تظهر-شركتك-في-إجابات-الذكاء-الاصطناعي؟">كيف تظهر شركتك في إجابات الذكاء الاصطناعي؟</h2></div><div class="sec__body"><div class="c-text"><p>يسأل الناس اليوم ChatGPT أو ذكاء جوجل بدلًا من فتح عشرة روابط. وهذه الأنظمة تقتبس من الصفحات الواضحة والمحدّدة والصادقة، ومن الشركات التي تتحدّث عنها مواقع أخرى. لا يوجد ملف سرّي يحقّق ذلك، بل SEO جيد، وخبرة حقيقية، ومعلومات متطابقة عن شركتك في كل مكان تظهر فيه.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="لماذا-نصلح-التتبّع-أولًا؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="لماذا-نصلح-التتبّع-أولًا؟">لماذا نصلح التتبّع أولًا؟</h2></div><div class="sec__body"><div class="c-text"><p>كثيرًا ما تختلف منصات الإعلانات وأدوات التحليل على عملية البيع نفسها. لذلك نضبط التتبّع جيدًا قبل زيادة الإنفاق، حتى تُبنى القرارات على أرقام تثق بها. ولهذا السبب أيضًا بنينا <a href="/ar/snapplyze/">Snapplyze</a> الذي يشرح هذه الاختلافات بلغة بسيطة.</p></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="أسئلة-شائعة"><div class="wrap"><div class="sec__head"><h2 class="h2" id="أسئلة-شائعة">أسئلة شائعة</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="هل-تضمنون-المركز-الأول-في-جوجل؟">هل تضمنون المركز الأول في جوجل؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>لا، ولا أحد يستطيع أن يضمن ذلك بصدق. ما نعدك به هو عمل واضح وتقارير منتظمة وقرارات مبنية على النتائج.</p></div></details><details class="c-qa__item"><summary><h3 id="هل-تعملون-بالعربية-والإنجليزية؟">هل تعملون بالعربية والإنجليزية؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>نعم. نكتب لكل جمهور على حدة، لأن الناس يبحثون بطريقة مختلفة في كل لغة.</p></div></details><details class="c-qa__item"><summary><h3 id="هل-يمكنكم-العمل-على-موقعنا-الحالي؟">هل يمكنكم العمل على موقعنا الحالي؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>نعم. نبدأ بفحص السرعة والهيكل والتتبّع، ثم نصلح ما يعطّله.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/ar/snapplyze/">
     <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -193,17 +183,22 @@
       <span class="post-card__more mono">اقرأ دراسة الحالة <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">خدماتنا الأخرى</h2></div><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/ar/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">الذكاء الاصطناعي وتعلّم الآلة</span><span class="svc-list__text">شات بوت، ومساعدون لمعلومات الشركة، ووكلاء ذكاء اصطناعي، وقراءة المستندات، وتوقّع المبيعات، بالعربية والإنجليزية.</span><i aria-hidden="true">→</i></a></li><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">تطوير المواقع</span><span class="svc-list__text">مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/ar/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">تطوير تطبيقات الموبايل</span><span class="svc-list__text">تطبيقات آيفون وأندرويد باستخدام Flutter و React Native، من أول تصميم حتى النشر على المتاجر.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">تصميم الواجهات وتجربة المستخدم</span><span class="svc-list__text">أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/ar/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">البيانات والتحليلات</span><span class="svc-list__text">بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/ar/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">السحابة والتشغيل والصيانة</span><span class="svc-list__text">استضافة على AWS، وتحديثات تلقائية، ومراقبة، وحماية، وباقات صيانة تبقيك متاحًا دائمًا.</span><i aria-hidden="true">→</i></a></li></ul></section>
+</article></div></div></div></section><section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">خدماتنا الأخرى</h2><a class="btn btn--ghost btn--sm" href="/ar/services/"><span>كل الخدمات</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#8ED8BE"><a href="/ar/services/ai/"><h3>الذكاء الاصطناعي وتعلّم الآلة <i aria-hidden="true">→</i></h3><p>شات بوت، ومساعدون لمعلومات الشركة، ووكلاء ذكاء اصطناعي، وقراءة المستندات، وتوقّع المبيعات، بالعربية والإنجليزية.</p></a></li><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><h3>تطوير المواقع <i aria-hidden="true">→</i></h3><p>مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</p></a></li><li style="--c:#4FD1C5"><a href="/ar/services/mobile-apps/"><h3>تطوير تطبيقات الموبايل <i aria-hidden="true">→</i></h3><p>تطبيقات آيفون وأندرويد باستخدام Flutter و React Native، من أول تصميم حتى النشر على المتاجر.</p></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><h3>تصميم الواجهات وتجربة المستخدم <i aria-hidden="true">→</i></h3><p>أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</p></a></li><li style="--c:#E8C77E"><a href="/ar/services/data-analytics/"><h3>البيانات والتحليلات <i aria-hidden="true">→</i></h3><p>بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.</p></a></li><li style="--c:#A8D8FF"><a href="/ar/services/cloud-devops/"><h3>السحابة والتشغيل والصيانة <i aria-hidden="true">→</i></h3><p>استضافة على AWS، وتحديثات تلقائية، ومراقبة، وحماية، وباقات صيانة تبقيك متاحًا دائمًا.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">لنبدأ مشروعك.</h2>
       <p>أخبرنا بهدفك في الأشهر الثلاثة القادمة، وسنقترح عليك أين تنفق أولًا.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/ar/contact/?service=marketing"><span>ابدأ مشروعك</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/ar/contact/?service=marketing"><span>ابدأ مشروعك</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -267,6 +262,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

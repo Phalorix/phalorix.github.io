@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -105,7 +108,7 @@
       <li><a href="/ar/"><span class="mono">00</span>الرئيسية</a></li>
       <li><a href="/ar/services/"><span class="mono">01</span>خدماتنا</a></li>
       <li><a href="/ar/services/ai/"><span class="mono">02</span>الذكاء الاصطناعي</a></li>
-      <li><a href="/ar/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
+      <li><a href="/ar/snapplyze/" aria-current="page"><span class="mono">03</span>Snapplyze</a></li>
       <li><a href="/ar/work/"><span class="mono">04</span>أعمالنا</a></li>
       <li><a href="/ar/about/"><span class="mono">05</span>من نحن</a></li>
       <li><a href="/ar/blog/"><span class="mono">06</span>المدونة</a></li>
@@ -124,47 +127,32 @@
 
 <main id="main">
 <article class="doc doc--product" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">Snapplyze</span></nav>
-      <p class="kicker">منتجنا · تجربة مجانية 14 يومًا</p>
-      <h1 class="h1">Snapplyze: <em>محلّل بياناتك الشخصي بالذكاء الاصطناعي</em></h1>
-      <p class="lede">Snapplyze محلّل بيانات بالذكاء الاصطناعي من تطوير أورورا تك. تربط بياناتك وتسأل بأسلوبك العادي، فيشرح لك ما الذي تغيّر ولماذا وما الخطوة التالية. ويمكنك تجربته مجانًا لمدة 14 يومًا، بدون بطاقة بنكية.</p>
-      <div class="hero__ctas"><a class="btn btn--light" data-snap-cta href="/ar/contact/?service=snapplyze"><span>احصل على تجربة مجانية</span></a><a class="btn btn--ghost" href="https://www.snapplyze.ai/" target="_blank" rel="noopener"><span>افتح snapplyze.ai ↗</span></a></div>
+  <header class="head head--wide">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">Snapplyze</span></nav>
+        <p class="kicker">منتجنا · تجربة مجانية 14 يومًا</p>
+        <h1 class="h1">Snapplyze: <em>محلّل بياناتك الشخصي بالذكاء الاصطناعي</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Snapplyze محلّل بيانات بالذكاء الاصطناعي من تطوير أورورا تك. تربط بياناتك وتسأل بأسلوبك العادي، فيشرح لك ما الذي تغيّر ولماذا وما الخطوة التالية. ويمكنك تجربته مجانًا لمدة 14 يومًا، بدون بطاقة بنكية.</p>
+        <div class="hero__ctas"><a class="btn btn--light" data-snap-cta href="/ar/contact/?service=snapplyze"><span>احصل على تجربة مجانية</span></a><a class="btn btn--ghost" href="https://www.snapplyze.ai/" target="_blank" rel="noopener"><span>افتح snapplyze.ai ↗</span></a></div>
+        
+      </div>
+      
     </div>
   </header>
   <figure class="doc__cover wrap"><img src="/assets/work/snapplyze/cover.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 1300px) 94vw, 76rem" alt="موقع Snapplyze، ولوحة البيانات على الكمبيوتر والموبايل" width="1920" height="1016" fetchpriority="high"></figure>
+  <div class="wrap"><dl class="c-facts c-facts--5" aria-label="نظرة سريعة"><div><dt>ما هو</dt><dd>محلّل بيانات بالذكاء الاصطناعي، تطبيق ويب</dd></div><div><dt>لمن</dt><dd>أصحاب الشركات والمسوّقون والمتاجر الإلكترونية والشركات الصغيرة</dd></div><div><dt>التجربة المجانية</dt><dd>14 يومًا، بدون بطاقة بنكية</dd></div><div><dt>يعمل مع</dt><dd>Google Analytics 4 وإعلانات ميتا</dd></div><div><dt>لاحقًا</dt><dd>Shopify و Google Ads وغيرهما</dd></div></dl></div>
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      <div class="doc__facts"><h2>نظرة سريعة</h2><dl><div><dt>ما هو</dt><dd>محلّل بيانات بالذكاء الاصطناعي، تطبيق ويب</dd></div><div><dt>لمن</dt><dd>أصحاب الشركات والمسوّقون والمتاجر الإلكترونية والشركات الصغيرة</dd></div><div><dt>التجربة المجانية</dt><dd>14 يومًا، بدون بطاقة بنكية</dd></div><div><dt>يعمل مع</dt><dd>Google Analytics 4 وإعلانات ميتا</dd></div><div><dt>لاحقًا</dt><dd>Shopify و Google Ads وغيرهما</dd></div></dl></div>
-      <nav class="post__toc" aria-label="في هذه الصفحة"><p class="post__toc-h">في هذه الصفحة</p><ol><li><a href="#المشكلة-التي-يحلّها">المشكلة التي يحلّها</a></li><li><a href="#كيف-يعمل-snapplyze؟">كيف يعمل Snapplyze؟</a></li><li><a href="#مقارنة-بين-snapplyze-ولوحة-البيانات-ومحلّل-البيانات">مقارنة بين Snapplyze ولوحة البيانات ومحلّل البيانات</a></li><li><a href="#ما-الذي-يميّزه؟">ما الذي يميّزه؟</a></li><li><a href="#أسئلة-شائعة">أسئلة شائعة</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="المشكلة-التي-يحلّها">المشكلة التي يحلّها</h2>
-<p>لوحات البيانات مصمّمة للمحلّلين، لكن أغلب من يفتحونها ليسوا محلّلين. يرى أصحاب الشركات والمسوّقون وأصحاب المتاجر عشرات الرسوم البيانية، ومع ذلك لا يعرفون ما الذي تغيّر، ولماذا، وماذا يفعلون.</p>
-<p>الحل المعتاد هو توظيف محلّل بيانات، لكن أغلب الشركات الصغيرة لا تقدر على تكلفته. فيضيع أهم جزء: فهم ما تقوله الأرقام. وهنا يأتي دور Snapplyze.</p>
-<h2 id="كيف-يعمل-snapplyze؟">كيف يعمل Snapplyze؟</h2>
-<ol><li><strong>اربط.</strong> اربط مصادر بياناتك عند التسجيل، بدون إعدادات معقّدة. أرقامك الحديثة جاهزة فورًا، وتُحمَّل بياناتك القديمة في الخلفية.</li><li><strong>اسأل.</strong> بأسلوبك العادي: «لماذا قلّت المبيعات الأسبوع الماضي؟» أو «أين أصرف الألف دولار القادمة؟»</li><li><strong>افهم.</strong> كل إجابة تشرح كيف وصلت إلى النتيجة، وتعرض الدليل، وتنتهي بخطوة واضحة.</li><li><strong>خذ ملخّصًا.</strong> لوحتك مرتّبة حسب أسئلة العمل، وبضغطة واحدة يتحوّل أي قسم إلى ملخّص مكتوب.</li></ol>
-<h2 id="مقارنة-بين-snapplyze-ولوحة-البيانات-ومحلّل-البيانات">مقارنة بين Snapplyze ولوحة البيانات ومحلّل البيانات</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">لوحة بيانات</th><th scope="col">Snapplyze</th><th scope="col">توظيف محلّل</th></tr></thead><tbody><tr><th scope="row">يعرض الأرقام</th><td data-label="لوحة بيانات">نعم</td><td data-label="Snapplyze">نعم</td><td data-label="توظيف محلّل">نعم</td></tr><tr><th scope="row">يشرح سبب التغيّر</th><td data-label="لوحة بيانات">لا</td><td data-label="Snapplyze">نعم</td><td data-label="توظيف محلّل">نعم</td></tr><tr><th scope="row">يقترح الخطوة التالية</th><td data-label="لوحة بيانات">لا</td><td data-label="Snapplyze">نعم</td><td data-label="توظيف محلّل">نعم</td></tr><tr><th scope="row">يجيب عن الأسئلة المتتابعة</th><td data-label="لوحة بيانات">لا</td><td data-label="Snapplyze">نعم، فورًا</td><td data-label="توظيف محلّل">نعم، حسب وقته</td></tr><tr><th scope="row">ينبّهك إلى أعطال التتبّع</th><td data-label="لوحة بيانات">نادرًا</td><td data-label="Snapplyze">نعم</td><td data-label="توظيف محلّل">نعم</td></tr><tr><th scope="row">التكلفة</th><td data-label="لوحة بيانات">غالبًا مجانية</td><td data-label="Snapplyze">تجربة مجانية 14 يومًا</td><td data-label="توظيف محلّل">راتب كامل</td></tr></tbody></table></div>
-<p>المحلّل الخبير يعرف شركتك أكثر من أي برنامج. أما Snapplyze فهو للشركات التي ليس لديها محلّل.</p>
-<h2 id="ما-الذي-يميّزه؟">ما الذي يميّزه؟</h2>
-<ul><li><strong>يشرح، لا يعرض فقط.</strong> كل إجابة تنتهي بتوصية، أو بشيء محدّد تراجعه، أو بصراحة: «لا يوجد ما يستدعي التدخّل».</li><li><strong>صادق في الأرقام.</strong> يتحقّق من البيانات أولًا، وينبّهك إذا كان التتبّع معطّلًا، ويوضّح ما هو مقيس وما هو تقدير.</li><li><strong>يعرف أي رقم تصدّق.</strong> عندما تختلف أرقام جوجل عن ميتا، يشرح لك السبب، وأي رقم تعتمد عليه في كل قرار.</li></ul>
-<h2 id="أسئلة-شائعة">أسئلة شائعة</h2>
-<h3 id="هل-يمكنني-تجربة-snapplyze-مجانًا؟">هل يمكنني تجربة Snapplyze مجانًا؟</h3>
-<p>نعم. لديك تجربة مجانية لمدة 14 يومًا، ولا تحتاج إلى بطاقة بنكية لتبدأ.</p>
-<h3 id="ما-مصادر-البيانات-التي-يدعمها-snapplyze؟">ما مصادر البيانات التي يدعمها Snapplyze؟</h3>
-<p>يعمل اليوم مع Google Analytics 4 وإعلانات ميتا، ثم Shopify و Google Ads وغيرهما لاحقًا.</p>
-<h3 id="هل-أحتاج-إلى-خبرة-في-التحليلات-لأستخدمه؟">هل أحتاج إلى خبرة في التحليلات لأستخدمه؟</h3>
-<p>لا. هو مصمّم لمن لديه بيانات وليس لديه محلّل. تسأله كما تسأل زميلًا في الفريق.</p>
-<h3 id="هل-يخترع-snapplyze-أرقامًا؟">هل يخترع Snapplyze أرقامًا؟</h3>
-<p>هو مصمّم لكي لا يفعل ذلك. يراجع البيانات قبل أن يجيب، ويفصل بين المقيس والمقدَّر، ويعرض الدليل خلف كل إجابة.</p>
-      <p class="doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
-    </div>
-  </div>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">نظرة أقرب</h2></div><div class="doc__gallery"><figure><img src="/assets/work/snapplyze/2.webp" alt="لوحة Snapplyze مع نافذة الأسئلة وهي تشرح لماذا تختلف أرقام المبيعات بين ميتا و Google Analytics" width="2000" height="1250" loading="lazy" decoding="async"><figcaption aria-hidden="true">لوحة Snapplyze مع نافذة الأسئلة وهي تشرح لماذا تختلف أرقام المبيعات بين ميتا و Google Analytics</figcaption></figure><figure><img src="/assets/work/snapplyze/3.webp" alt="لوحة Snapplyze بالوضع الفاتح: الإيرادات والطلبات والإنفاق الإعلاني وخطوات العميل حتى الشراء" width="2000" height="1250" loading="lazy" decoding="async"><figcaption aria-hidden="true">لوحة Snapplyze بالوضع الفاتح: الإيرادات والطلبات والإنفاق الإعلاني وخطوات العميل حتى الشراء</figcaption></figure><figure><img src="/assets/work/snapplyze/4.webp" alt="الصفحة الرئيسية لموقع Snapplyze، وفيها مثال يجيب عن سؤال: لماذا قلّت المبيعات يوم الثلاثاء؟" width="2000" height="1250" loading="lazy" decoding="async"><figcaption aria-hidden="true">الصفحة الرئيسية لموقع Snapplyze، وفيها مثال يجيب عن سؤال: لماذا قلّت المبيعات يوم الثلاثاء؟</figcaption></figure></div></section>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">هل تريد أن نبني لك شيئًا مشابهًا؟</h2></div><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/ar/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">الذكاء الاصطناعي وتعلّم الآلة</span><span class="svc-list__text">شات بوت، ومساعدون لمعلومات الشركة، ووكلاء ذكاء اصطناعي، وقراءة المستندات، وتوقّع المبيعات، بالعربية والإنجليزية.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/ar/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">البيانات والتحليلات</span><span class="svc-list__text">بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.</span><i aria-hidden="true">→</i></a></li></ul></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--text sec--split" aria-labelledby="المشكلة-التي-يحلّها"><div class="wrap"><div class="sec__head"><h2 class="h2" id="المشكلة-التي-يحلّها">المشكلة التي يحلّها</h2></div><div class="sec__body"><div class="c-text"><p>لوحات البيانات مصمّمة للمحلّلين، لكن أغلب من يفتحونها ليسوا محلّلين. يرى أصحاب الشركات والمسوّقون وأصحاب المتاجر عشرات الرسوم البيانية، ومع ذلك لا يعرفون ما الذي تغيّر، ولماذا، وماذا يفعلون.</p>
+<p>الحل المعتاد هو توظيف محلّل بيانات، لكن أغلب الشركات الصغيرة لا تقدر على تكلفته. فيضيع أهم جزء: فهم ما تقوله الأرقام. وهنا يأتي دور Snapplyze.</p></div></div></div></section>
+<section class="sec sec--flow" aria-labelledby="كيف-يعمل-snapplyze؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="كيف-يعمل-snapplyze؟">كيف يعمل Snapplyze؟</h2></div><div class="sec__body"><ol class="c-flow c-flow--4"><li><b aria-hidden="true">1</b><h3>اربط</h3><p>اربط مصادر بياناتك عند التسجيل، بدون إعدادات معقّدة. أرقامك الحديثة جاهزة فورًا، وتُحمَّل بياناتك القديمة في الخلفية.</p></li><li><b aria-hidden="true">2</b><h3>اسأل</h3><p>بأسلوبك العادي: «لماذا قلّت المبيعات الأسبوع الماضي؟» أو «أين أصرف الألف دولار القادمة؟»</p></li><li><b aria-hidden="true">3</b><h3>افهم</h3><p>كل إجابة تشرح كيف وصلت إلى النتيجة، وتعرض الدليل، وتنتهي بخطوة واضحة.</p></li><li><b aria-hidden="true">4</b><h3>خذ ملخّصًا</h3><p>لوحتك مرتّبة حسب أسئلة العمل، وبضغطة واحدة يتحوّل أي قسم إلى ملخّص مكتوب.</p></li></ol></div></div></section>
+<section class="sec sec--table" aria-labelledby="مقارنة-بين-snapplyze-ولوحة-البيانات-ومحلّل-البيانات"><div class="wrap"><div class="sec__head"><h2 class="h2" id="مقارنة-بين-snapplyze-ولوحة-البيانات-ومحلّل-البيانات">مقارنة بين Snapplyze ولوحة البيانات ومحلّل البيانات</h2></div><div class="sec__body"><div class="c-table c-table--4"><table><thead><tr><td></td><th scope="col">لوحة بيانات</th><th scope="col" class="is-hi">Snapplyze</th><th scope="col">توظيف محلّل</th></tr></thead><tbody><tr><th scope="row">يعرض الأرقام</th><td data-label="لوحة بيانات"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td><td data-label="Snapplyze" class="is-hi"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td><td data-label="توظيف محلّل"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td></tr><tr><th scope="row">يشرح سبب التغيّر</th><td data-label="لوحة بيانات"><span class="mark mark--no"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M7 7l10 10M17 7L7 17"/></svg><span>لا</span></span></td><td data-label="Snapplyze" class="is-hi"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td><td data-label="توظيف محلّل"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td></tr><tr><th scope="row">يقترح الخطوة التالية</th><td data-label="لوحة بيانات"><span class="mark mark--no"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M7 7l10 10M17 7L7 17"/></svg><span>لا</span></span></td><td data-label="Snapplyze" class="is-hi"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td><td data-label="توظيف محلّل"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td></tr><tr><th scope="row">يجيب عن الأسئلة المتتابعة</th><td data-label="لوحة بيانات"><span class="mark mark--no"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M7 7l10 10M17 7L7 17"/></svg><span>لا</span></span></td><td data-label="Snapplyze" class="is-hi"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم، فورًا</span></span></td><td data-label="توظيف محلّل"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم، حسب وقته</span></span></td></tr><tr><th scope="row">ينبّهك إلى أعطال التتبّع</th><td data-label="لوحة بيانات">نادرًا</td><td data-label="Snapplyze" class="is-hi"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td><td data-label="توظيف محلّل"><span class="mark mark--yes"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نعم</span></span></td></tr><tr><th scope="row">التكلفة</th><td data-label="لوحة بيانات">غالبًا مجانية</td><td data-label="Snapplyze" class="is-hi">تجربة مجانية 14 يومًا</td><td data-label="توظيف محلّل">راتب كامل</td></tr></tbody></table></div><div class="sec__note"><p>المحلّل الخبير يعرف شركتك أكثر من أي برنامج. أما Snapplyze فهو للشركات التي ليس لديها محلّل.</p></div></div></div></section>
+<section class="sec sec--cards" aria-labelledby="ما-الذي-يميّزه؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ما-الذي-يميّزه؟">ما الذي يميّزه؟</h2></div><div class="sec__body"><ul class="c-cards c-cards--3"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5c0-2-3-3.5-3-7.5a6 6 0 0 1 12 0c0 4-3 5.5-3 7.5z"/><path class="ico__c" d="M9.5 20.5h5M12 17.5v-5l-1.8-1.8M12 12.5l1.8-1.8"/></svg><h3>يشرح، لا يعرض فقط</h3><p>كل إجابة تنتهي بتوصية، أو بشيء محدّد تراجعه، أو بصراحة: «لا يوجد ما يستدعي التدخّل».</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12C5 7.7 8.3 5.5 12 5.5s7 2.2 9.5 6.5c-2.5 4.3-5.8 6.5-9.5 6.5S5 16.3 2.5 12z"/><path class="ico__c" d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/></svg><h3>صادق في الأرقام</h3><p>يتحقّق من البيانات أولًا، وينبّهك إذا كان التتبّع معطّلًا، ويوضّح ما هو مقيس وما هو تقدير.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20.5h10M5 7l7-1.5L19 7"/><path class="ico__c" d="M5 7l-2.8 7a3 3 0 0 0 5.6 0zM19 7l-2.8 7a3 3 0 0 0 5.6 0z"/></svg><h3>يعرف أي رقم تصدّق</h3><p>عندما تختلف أرقام جوجل عن ميتا، يشرح لك السبب، وأي رقم تعتمد عليه في كل قرار.</p></li></ul></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="أسئلة-شائعة"><div class="wrap"><div class="sec__head"><h2 class="h2" id="أسئلة-شائعة">أسئلة شائعة</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="هل-يمكنني-تجربة-snapplyze-مجانًا؟">هل يمكنني تجربة Snapplyze مجانًا؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>نعم. لديك تجربة مجانية لمدة 14 يومًا، ولا تحتاج إلى بطاقة بنكية لتبدأ.</p></div></details><details class="c-qa__item"><summary><h3 id="ما-مصادر-البيانات-التي-يدعمها-snapplyze؟">ما مصادر البيانات التي يدعمها Snapplyze؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>يعمل اليوم مع Google Analytics 4 وإعلانات ميتا، ثم Shopify و Google Ads وغيرهما لاحقًا.</p></div></details><details class="c-qa__item"><summary><h3 id="هل-أحتاج-إلى-خبرة-في-التحليلات-لأستخدمه؟">هل أحتاج إلى خبرة في التحليلات لأستخدمه؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>لا. هو مصمّم لمن لديه بيانات وليس لديه محلّل. تسأله كما تسأل زميلًا في الفريق.</p></div></details><details class="c-qa__item"><summary><h3 id="هل-يخترع-snapplyze-أرقامًا؟">هل يخترع Snapplyze أرقامًا؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>هو مصمّم لكي لا يفعل ذلك. يراجع البيانات قبل أن يجيب، ويفصل بين المقيس والمقدَّر، ويعرض الدليل خلف كل إجابة.</p></div></details></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="screens"><div class="wrap"><div class="sec__head"><h2 class="h2" id="screens">نظرة أقرب</h2></div><div class="sec__body"><div class="doc__gallery"><figure><img src="/assets/work/snapplyze/2.webp" alt="لوحة Snapplyze مع نافذة الأسئلة وهي تشرح لماذا تختلف أرقام المبيعات بين ميتا و Google Analytics" width="2000" height="1250" loading="lazy" decoding="async"><figcaption aria-hidden="true">لوحة Snapplyze مع نافذة الأسئلة وهي تشرح لماذا تختلف أرقام المبيعات بين ميتا و Google Analytics</figcaption></figure><figure><img src="/assets/work/snapplyze/3.webp" alt="لوحة Snapplyze بالوضع الفاتح: الإيرادات والطلبات والإنفاق الإعلاني وخطوات العميل حتى الشراء" width="2000" height="1250" loading="lazy" decoding="async"><figcaption aria-hidden="true">لوحة Snapplyze بالوضع الفاتح: الإيرادات والطلبات والإنفاق الإعلاني وخطوات العميل حتى الشراء</figcaption></figure><figure><img src="/assets/work/snapplyze/4.webp" alt="الصفحة الرئيسية لموقع Snapplyze، وفيها مثال يجيب عن سؤال: لماذا قلّت المبيعات يوم الثلاثاء؟" width="2000" height="1250" loading="lazy" decoding="async"><figcaption aria-hidden="true">الصفحة الرئيسية لموقع Snapplyze، وفيها مثال يجيب عن سؤال: لماذا قلّت المبيعات يوم الثلاثاء؟</figcaption></figure></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">هل تريد أن نبني لك شيئًا مشابهًا؟</h2></div><div class="sec__body"><ul class="c-svc c-svc--2"><li style="--c:#8ED8BE"><a href="/ar/services/ai/"><figure><img src="/assets/art/ai.svg?v=abbb7ff3d9" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>الذكاء الاصطناعي وتعلّم الآلة</h3><p>شات بوت، ومساعدون لمعلومات الشركة، ووكلاء ذكاء اصطناعي، وقراءة المستندات، وتوقّع المبيعات، بالعربية والإنجليزية.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#E8C77E"><a href="/ar/services/data-analytics/"><figure><img src="/assets/art/data-analytics.svg?v=2e8bc923d8" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>البيانات والتحليلات</h3><p>بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li></ul></div></div></section><section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/ar/work/shutterstory/">
     <figure class="post-card__img"><img src="/assets/work/shutterstory/cover-m.webp" srcset="/assets/work/shutterstory/cover-m.webp 1000w, /assets/work/shutterstory/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -196,17 +184,22 @@
       <span class="post-card__more mono">اقرأ دراسة الحالة <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section>
+</article></div></div></div></section>
+  <p class="wrap doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">لنبدأ مشروعك.</h2>
       <p>أخبرنا بما تريد بناءه. نردّ خلال يوم عمل واحد، وأول مكالمة مجانية.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/ar/contact/?service=snapplyze"><span>ابدأ مشروعك</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/ar/contact/?service=snapplyze"><span>ابدأ مشروعك</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -270,6 +263,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

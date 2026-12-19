@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/services/digital-marketing/#webpage","url":"https://auroratech.me/services/digital-marketing/","name":"Digital Marketing Agency in Egypt: SEO, Ads & Social | Aurora Tech","description":"Aurora Tech runs SEO, Google and Meta ads, social media, content and email for businesses in Egypt and the Gulf, with clear tracking of every result.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-digital-marketing-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/services/digital-marketing/#service"}},{"@type":"Service","@id":"https://auroratech.me/services/digital-marketing/#service","name":"Digital marketing","serviceType":"Digital marketing","description":"Aurora Tech runs SEO, Google and Meta ads, social media, content and email for businesses in Egypt and the Gulf, with clear tracking of every result.","url":"https://auroratech.me/services/digital-marketing/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://auroratech.me/services/"},{"@type":"ListItem","position":3,"name":"Digital marketing","item":"https://auroratech.me/services/digital-marketing/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/services/digital-marketing/#webpage","url":"https://auroratech.me/services/digital-marketing/","name":"Digital Marketing Agency in Egypt: SEO, Ads & Social | Aurora Tech","description":"Aurora Tech runs SEO, Google and Meta ads, social media, content and email for businesses in Egypt and the Gulf, with clear tracking of every result.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-digital-marketing-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/services/digital-marketing/#service"}},{"@type":"Service","@id":"https://auroratech.me/services/digital-marketing/#service","name":"Digital marketing","serviceType":"Digital marketing","description":"Aurora Tech runs SEO, Google and Meta ads, social media, content and email for businesses in Egypt and the Gulf, with clear tracking of every result.","url":"https://auroratech.me/services/digital-marketing/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://auroratech.me/services/"},{"@type":"ListItem","position":3,"name":"Digital marketing","item":"https://auroratech.me/services/digital-marketing/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-service">
 <a class="skip" href="#main">Skip to content</a>
@@ -124,44 +127,31 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#F0789E">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Digital marketing</span></nav>
-      <p class="kicker">Service 05 · Growth</p>
-      <h1 class="h1">Digital marketing that <em>shows what it brings back</em></h1>
-      <p class="lede">Aurora Tech runs SEO, Google and Meta ads, social media and content for businesses that want to grow. Everything is tracked, so you know what each pound or dollar brings back.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=marketing"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Digital marketing</span></nav>
+        <p class="kicker">Service 05 · Growth</p>
+        <h1 class="h1">Digital marketing that <em>shows what it brings back</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech runs SEO, Google and Meta ads, social media and content for businesses that want to grow. Everything is tracked, so you know what each pound or dollar brings back.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=marketing"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="digital-marketing" aria-hidden="true"><img src="/assets/art/digital-marketing.svg?v=bde1e4dd19" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#what-we-do">What we do</a></li><li><a href="#seo-or-ads-where-should-you-start">SEO or ads: where should you start?</a></li><li><a href="#being-found-by-ai-assistants">Being found by AI assistants</a></li><li><a href="#why-we-fix-tracking-first">Why we fix tracking first</a></li><li><a href="#common-questions">Common questions</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="what-we-do">What we do</h2>
-<ul><li><strong>SEO and content</strong>: pages and articles that answer what your customers search for.</li><li><strong>AI search visibility (GEO)</strong>: making your business easy for ChatGPT, Gemini, Perplexity and Google&#x27;s AI answers to understand and quote.</li><li><strong>Google and Meta ads</strong>, with a budget that follows what works.</li><li><strong>Social media</strong>: planning, design, writing and publishing.</li><li><strong>Conversion</strong>: more sales from the visitors you already have.</li><li><strong>Email automation</strong> for people who almost bought.</li><li><strong>Tracking and reports</strong> you can read in a few minutes.</li></ul>
-<h2 id="seo-or-ads-where-should-you-start">SEO or ads: where should you start?</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">SEO and content</th><th scope="col">Paid ads</th></tr></thead><tbody><tr><th scope="row">First results</th><td data-label="SEO and content">Usually takes months</td><td data-label="Paid ads">Within days</td></tr><tr><th scope="row">When you stop paying</th><td data-label="SEO and content">Good pages keep bringing visitors</td><td data-label="Paid ads">The visits stop</td></tr><tr><th scope="row">Best for</th><td data-label="SEO and content">Steady growth, trust and lower cost over time</td><td data-label="Paid ads">Launches, seasons and testing an offer</td></tr><tr><th scope="row">You need</th><td data-label="SEO and content">Useful pages and patience</td><td data-label="Paid ads">A clear offer and correct tracking</td></tr></tbody></table></div>
-<p>Most businesses need both, in the right order: ads to learn which message sells, then SEO to keep earning from it.</p>
-<h2 id="being-found-by-ai-assistants">Being found by AI assistants</h2>
-<p>More people now ask ChatGPT or Google&#x27;s AI instead of opening ten links. Those systems quote pages that are clear, specific and honest, and companies that other sites mention. There is no secret file that makes it happen. It&#x27;s good SEO, real expertise and consistent information about your business everywhere it appears.</p>
-<h2 id="why-we-fix-tracking-first">Why we fix tracking first</h2>
-<p>Ads managers and analytics tools often disagree about the same sale. We set up tracking carefully before spending more, so decisions rest on numbers you can trust. This is also why we built <a href="/snapplyze/">Snapplyze</a>, which explains such differences in plain language.</p>
-<h2 id="common-questions">Common questions</h2>
-<h3 id="can-you-guarantee-first-place-on-google">Can you guarantee first place on Google?</h3>
-<p>No, and nobody honestly can. We can promise clear work, regular reports and decisions based on results.</p>
-<h3 id="do-you-work-in-arabic-and-english">Do you work in Arabic and English?</h3>
-<p>Yes. We write for each audience separately, because people search differently in each language.</p>
-<h3 id="can-you-work-with-our-existing-website">Can you work with our existing website?</h3>
-<p>Yes. We start with a check of speed, structure and tracking, then fix what holds it back.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">More of our work</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--cards" aria-labelledby="what-we-do"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-do">What we do</h2></div><div class="sec__body"><ul class="c-cards c-cards--7"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.0 10.5a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0"/><path class="ico__c" d="M15.5 15.5L20.5 20.5M7.5 10.5a3 3 0 0 1 3-3"/></svg><h3>SEO and content</h3><p>Pages and articles that answer what your customers search for.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4c.7 4.5 2.5 6.3 7 7-4.5.7-6.3 2.5-7 7-.7-4.5-2.5-6.3-7-7 4.5-.7 6.3-2.5 7-7z"/><path class="ico__c" d="M18.5 15.5c.3 2 1 2.7 3 3-2 .3-2.7 1-3 3-.3-2-1-2.7-3-3 2-.3 2.7-1 3-3z"/></svg><h3>AI search visibility (GEO)</h3><p>Making your business easy for ChatGPT, Gemini, Perplexity and Google&#x27;s AI answers to understand and quote.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"/><path class="ico__c" d="M7.5 12a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0M12 12h.01M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg><h3>Google and Meta ads</h3><p>With a budget that follows what works.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M15.0 5.5a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M15.0 18.5a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0"/><path class="ico__c" d="M8.3 10.8l7-4M8.3 13.2l7 4"/></svg><h3>Social media</h3><p>Planning, design, writing and publishing.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17L14 12.5V20l-4-2.5v-5z"/><path class="ico__c" d="M7 8.7h10"/></svg><h3>Conversion</h3><p>More sales from the visitors you already have.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3z"/><path class="ico__c" d="M3 7l9 6.5L21 7"/></svg><h3>Email automation</h3><p>For people who almost bought.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17h17"/><path class="ico__c" d="M8.5 16.5v-5M12.5 16.5v-9M16.5 16.5v-3.5M20 16.5V5"/></svg><h3>Tracking and reports</h3><p>Numbers you can read in a few minutes.</p></li></ul></div></div></section>
+<section class="sec sec--table" aria-labelledby="seo-or-ads-where-should-you-start"><div class="wrap"><div class="sec__head"><h2 class="h2" id="seo-or-ads-where-should-you-start">SEO or ads: where should you start?</h2></div><div class="sec__body"><div class="c-table c-table--3"><table><thead><tr><td></td><th scope="col">SEO and content</th><th scope="col">Paid ads</th></tr></thead><tbody><tr><th scope="row">First results</th><td data-label="SEO and content">Usually takes months</td><td data-label="Paid ads">Within days</td></tr><tr><th scope="row">When you stop paying</th><td data-label="SEO and content">Good pages keep bringing visitors</td><td data-label="Paid ads">The visits stop</td></tr><tr><th scope="row">Best for</th><td data-label="SEO and content">Steady growth, trust and lower cost over time</td><td data-label="Paid ads">Launches, seasons and testing an offer</td></tr><tr><th scope="row">You need</th><td data-label="SEO and content">Useful pages and patience</td><td data-label="Paid ads">A clear offer and correct tracking</td></tr></tbody></table></div><div class="sec__note"><p>Most businesses need both, in the right order: ads to learn which message sells, then SEO to keep earning from it.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="being-found-by-ai-assistants"><div class="wrap"><div class="sec__head"><h2 class="h2" id="being-found-by-ai-assistants">Being found by AI assistants</h2></div><div class="sec__body"><div class="c-text"><p>More people now ask ChatGPT or Google&#x27;s AI instead of opening ten links. Those systems quote pages that are clear, specific and honest, and companies that other sites mention. There is no secret file that makes it happen. It&#x27;s good SEO, real expertise and consistent information about your business everywhere it appears.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="why-we-fix-tracking-first"><div class="wrap"><div class="sec__head"><h2 class="h2" id="why-we-fix-tracking-first">Why we fix tracking first</h2></div><div class="sec__body"><div class="c-text"><p>Ads managers and analytics tools often disagree about the same sale. We set up tracking carefully before spending more, so decisions rest on numbers you can trust. This is also why we built <a href="/snapplyze/">Snapplyze</a>, which explains such differences in plain language.</p></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="common-questions"><div class="wrap"><div class="sec__head"><h2 class="h2" id="common-questions">Common questions</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="can-you-guarantee-first-place-on-google">Can you guarantee first place on Google?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>No, and nobody honestly can. We can promise clear work, regular reports and decisions based on results.</p></div></details><details class="c-qa__item"><summary><h3 id="do-you-work-in-arabic-and-english">Do you work in Arabic and English?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We write for each audience separately, because people search differently in each language.</p></div></details><details class="c-qa__item"><summary><h3 id="can-you-work-with-our-existing-website">Can you work with our existing website?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We start with a check of speed, structure and tracking, then fix what holds it back.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">More of our work</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/snapplyze/">
     <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -193,17 +183,22 @@
       <span class="post-card__more mono">Read the case study <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Our other services</h2></div><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">AI &amp; machine learning</span><span class="svc-list__text">Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</span><i aria-hidden="true">→</i></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">Mobile app development</span><span class="svc-list__text">iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">Data &amp; analytics</span><span class="svc-list__text">Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">Cloud, DevOps &amp; maintenance</span><span class="svc-list__text">Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</span><i aria-hidden="true">→</i></a></li></ul></section>
+</article></div></div></div></section><section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">Our other services</h2><a class="btn btn--ghost btn--sm" href="/services/"><span>All services</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#8ED8BE"><a href="/services/ai/"><h3>AI &amp; machine learning <i aria-hidden="true">→</i></h3><p>Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</p></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><h3>Web development <i aria-hidden="true">→</i></h3><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><h3>Mobile app development <i aria-hidden="true">→</i></h3><p>iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</p></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><h3>UI/UX &amp; product design <i aria-hidden="true">→</i></h3><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><h3>Data &amp; analytics <i aria-hidden="true">→</i></h3><p>Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</p></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><h3>Cloud, DevOps &amp; maintenance <i aria-hidden="true">→</i></h3><p>Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us your goal for the next three months, and we&#x27;ll suggest where to spend first.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/?service=marketing"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/?service=marketing"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -267,6 +262,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

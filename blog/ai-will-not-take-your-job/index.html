@@ -37,27 +37,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -126,26 +129,26 @@
 </div>
 
 <main id="main">
-<article class="post">
-  <header class="post__head wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
-    <p class="post__meta"><span class="post__cat">AI Systems</span><span>3 min read</span><time datetime="2026-10-14">14 October 2026</time></p>
-    <h1 class="post__title">AI Will Not Take Your Job - But It Will Redefine It</h1>
-    <p class="post__desc">The panic question is the wrong question. AI is not replacing whole jobs. It is repricing the tasks inside them. Here is what that means for your career.</p>
-    <p class="post__by">By Aurora Tech</p>
-  </header>
-  <figure class="post__cover wrap"><img src="/assets/blog/ai-will-not-take-your-job.webp" alt="" width="1600" height="900" fetchpriority="high"></figure>
-  <div class="post__layout wrap">
-    <aside class="post__toc" aria-label="In this article">
-      <p class="post__toc-h">In this article</p>
-      <ol><li><a href="#jobs-are-bundles-of-tasks-not-single-things">Jobs are bundles of tasks, not single things</a></li><li><a href="#the-tasks-that-stay-expensive">The tasks that stay expensive</a></li><li><a href="#what-actually-happens-to-the-middle">What actually happens to the middle</a></li><li><a href="#the-practical-response">The practical response</a></li><li><a href="#the-part-nobody-says-out-loud">The part nobody says out loud</a></li></ol>
-      <div class="post__share">
-        <p class="post__toc-h">Share</p>
-        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://auroratech.me/blog/ai-will-not-take-your-job/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://twitter.com/intent/tweet?url=https://auroratech.me/blog/ai-will-not-take-your-job/&text=AI%20Will%20Not%20Take%20Your%20Job%20-%20But%20It%20Will%20Redefine%20It" target="_blank" rel="noopener">X</a>
-        <a href="https://wa.me/?text=https://auroratech.me/blog/ai-will-not-take-your-job/" target="_blank" rel="noopener">WhatsApp</a>
+<article class="post" style="--c:#8ED8BE">
+  <header class="head head--post">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+        <p class="post__meta"><span class="post__cat">AI Systems</span><span>3 min read</span><time datetime="2026-10-14">14 October 2026</time></p>
+        <h1 class="post__title">AI Will Not Take Your Job - But It Will Redefine It</h1>
       </div>
-    </aside>
+      <div class="head__b">
+        <p class="post__desc">The panic question is the wrong question. AI is not replacing whole jobs. It is repricing the tasks inside them. Here is what that means for your career.</p>
+        <p class="post__by">By Aurora Tech</p>
+      </div>
+      <figure class="post__cover"><img src="/assets/blog/ai-will-not-take-your-job.webp" alt="" width="1600" height="900" fetchpriority="high"></figure>
+    </div>
+  </header>
+  <div class="post__layout wrap">
+    <nav class="post__toc" aria-label="In this article">
+      <p class="post__h">In this article</p>
+      <ol><li><a href="#jobs-are-bundles-of-tasks-not-single-things">Jobs are bundles of tasks, not single things</a></li><li><a href="#the-tasks-that-stay-expensive">The tasks that stay expensive</a></li><li><a href="#what-actually-happens-to-the-middle">What actually happens to the middle</a></li><li><a href="#the-practical-response">The practical response</a></li><li><a href="#the-part-nobody-says-out-loud">The part nobody says out loud</a></li></ol>
+    </nav>
     <div class="prose">
 <p>&quot;AI is going to take your job.&quot; You have heard it a thousand times, delivered with total confidence and zero specificity. It is a great way to get attention and a terrible way to understand what is actually happening.</p>
 <p>Here is the more useful version of the sentence: <strong>AI is not replacing whole jobs. It is repricing the tasks inside them.</strong> That difference decides whether you are threatened or advantaged.</p>
@@ -169,16 +172,24 @@
 <p>The real risk is not that AI takes your job tomorrow. It is that you spend five years ignoring it while the people around you quietly learn to multiply their output - and then it looks sudden when really it was gradual.</p>
 <p>Adaptation is boring and it works. Panic is loud and it does not.</p>
 <p>At <strong>Aurora Tech</strong> we build AI systems for businesses, which gives us a front-row seat on what this technology actually does and does not do. If you want grounded analysis instead of doom and hype, follow along.</p>
-      <aside class="post__cta">
-        <p>Follow Aurora Tech for a grounded take on AI and work.</p>
-        <a class="btn btn--light" href="/contact/"><span>Talk to us</span></a>
-      </aside>
-      <p class="post__service">Related service: <a href="/services/ai/">AI &amp; machine learning</a></p>
     </div>
+    <aside class="post__side">
+      <div class="post__cta">
+        <p>Follow Aurora Tech for a grounded take on AI and work.</p>
+        <a class="btn btn--light btn--sm" href="/contact/"><span>Talk to us</span></a>
+      </div>
+      <a class="post__service" href="/services/ai/"><span class="post__h">Related service</span>AI &amp; machine learning <i aria-hidden="true">→</i></a>
+      <div class="post__share">
+        <p class="post__h">Share</p>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://auroratech.me/blog/ai-will-not-take-your-job/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com/intent/tweet?url=https://auroratech.me/blog/ai-will-not-take-your-job/&text=AI%20Will%20Not%20Take%20Your%20Job%20-%20But%20It%20Will%20Redefine%20It" target="_blank" rel="noopener">X</a>
+        <a href="https://wa.me/?text=https://auroratech.me/blog/ai-will-not-take-your-job/" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </aside>
   </div>
-  <footer class="post__foot wrap">
-    <div class="post__foot-head"><h2 class="h2">Keep reading</h2><a class="btn btn--ghost btn--sm" href="/blog/"><span>All articles</span></a></div>
-    <div class="blog-grid blog-grid--related"><article class="post-card">
+  <section class="sec sec--more" aria-labelledby="related"><div class="wrap">
+    <div class="sec__head"><h2 class="h2" id="related">Keep reading</h2><a class="btn btn--ghost btn--sm" href="/blog/"><span>All articles</span></a></div>
+    <div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/blog/nobody-reads-the-dashboard/" aria-label="Nobody Reads the Dashboard: Why More Charts Never Made Anyone Smarter">
     <figure class="post-card__img"><img src="/assets/blog/nobody-reads-the-dashboard.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -199,8 +210,19 @@
       <span class="post-card__more mono">Read the article <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div>
-  </footer>
+</article>
+<article class="post-card">
+  <a class="post-card__link" href="/blog/digital-transformation-for-smbs/" aria-label="Digital Transformation for Small Business: A No-Jargon Starting Map">
+    <figure class="post-card__img"><img src="/assets/blog/digital-transformation-for-smbs.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></figure>
+    <div class="post-card__body">
+      <p class="post-card__meta mono"><span>Digital Transformation</span><span>2 min read</span></p>
+      <h3 class="post-card__title">Digital Transformation for Small Business: A No-Jargon Starting Map</h3>
+      <p class="post-card__desc">Digital transformation is not a buzzword or a big-budget overhaul. Here is a practical, staged path for small and mid-sized businesses to automate, connect and grow.</p>
+      <span class="post-card__more mono">Read the article <i aria-hidden="true">→</i></span>
+    </div>
+  </a>
+</article></div></div>
+  </div></section>
 </article>
 
 </main>
@@ -264,6 +286,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

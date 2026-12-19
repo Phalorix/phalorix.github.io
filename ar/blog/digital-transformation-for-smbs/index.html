@@ -37,27 +37,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -126,26 +129,26 @@
 </div>
 
 <main id="main">
-<article class="post">
-  <header class="post__head wrap">
-    <nav class="crumbs" aria-label="مسار التنقل"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/blog/">المدونة</a></nav>
-    <p class="post__meta"><span class="post__cat">التحوّل الرقمي</span><span>3 دقائق قراءة</span><time datetime="2026-10-14">14 أكتوبر 2026</time></p>
-    <h1 class="post__title">التحوّل الرقمي للشركات الصغيرة: خريطة بداية بلا مصطلحات معقّدة</h1>
-    <p class="post__desc">التحوّل الرقمي ليس كلمة رنّانة ولا مشروعًا ضخمًا بميزانية كبيرة. إليك طريقًا عمليًا على مراحل للشركات الصغيرة والمتوسطة لتؤتمت أعمالها وتربط أنظمتها وتنمو.</p>
-    <p class="post__by">بقلم فريق أورورا تك</p>
-  </header>
-  <figure class="post__cover wrap"><img src="/assets/blog/digital-transformation-for-smbs.webp" alt="" width="1600" height="900" fetchpriority="high"></figure>
-  <div class="post__layout wrap">
-    <aside class="post__toc" aria-label="في هذا المقال">
-      <p class="post__toc-h">في هذا المقال</p>
-      <ol><li><a href="#لماذا-يهمّ-الشركات-الصغيرة-أكثر-من-الكبيرة">لماذا يهمّ الشركات الصغيرة أكثر من الكبيرة</a></li><li><a href="#المرحلة-الأولى-ارسم-الخريطة-قبل-أن-تؤتمت">المرحلة الأولى: ارسم الخريطة قبل أن تؤتمت</a></li><li><a href="#المرحلة-الثانية-اربط،-لا-تستبدل">المرحلة الثانية: اربط، لا تستبدل</a></li><li><a href="#المرحلة-الثالثة-أتمت-ما-يتكرّر">المرحلة الثالثة: أتمت ما يتكرّر</a></li><li><a href="#المرحلة-الرابعة-ابنِ-ما-يميّزك">المرحلة الرابعة: ابنِ ما يميّزك</a></li><li><a href="#كيف-تبدو-النتيجة-عندما-تنتهي">كيف تبدو النتيجة عندما تنتهي</a></li><li><a href="#ابدأ-بسير-عمل-واحد">ابدأ بسير عمل واحد</a></li></ol>
-      <div class="post__share">
-        <p class="post__toc-h">شارك</p>
-        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://auroratech.me/ar/blog/digital-transformation-for-smbs/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://twitter.com/intent/tweet?url=https://auroratech.me/ar/blog/digital-transformation-for-smbs/&text=%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%91%D9%84%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%20%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9%3A%20%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A8%D9%84%D8%A7%20%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA%20%D9%85%D8%B9%D9%82%D9%91%D8%AF%D8%A9" target="_blank" rel="noopener">X</a>
-        <a href="https://wa.me/?text=https://auroratech.me/ar/blog/digital-transformation-for-smbs/" target="_blank" rel="noopener">WhatsApp</a>
+<article class="post" style="--c:#8ED8BE">
+  <header class="head head--post">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار التنقل"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/blog/">المدونة</a></nav>
+        <p class="post__meta"><span class="post__cat">التحوّل الرقمي</span><span>3 دقائق قراءة</span><time datetime="2026-10-14">14 أكتوبر 2026</time></p>
+        <h1 class="post__title">التحوّل الرقمي للشركات الصغيرة: خريطة بداية بلا مصطلحات معقّدة</h1>
       </div>
-    </aside>
+      <div class="head__b">
+        <p class="post__desc">التحوّل الرقمي ليس كلمة رنّانة ولا مشروعًا ضخمًا بميزانية كبيرة. إليك طريقًا عمليًا على مراحل للشركات الصغيرة والمتوسطة لتؤتمت أعمالها وتربط أنظمتها وتنمو.</p>
+        <p class="post__by">بقلم فريق أورورا تك</p>
+      </div>
+      <figure class="post__cover"><img src="/assets/blog/digital-transformation-for-smbs.webp" alt="" width="1600" height="900" fetchpriority="high"></figure>
+    </div>
+  </header>
+  <div class="post__layout wrap">
+    <nav class="post__toc" aria-label="في هذا المقال">
+      <p class="post__h">في هذا المقال</p>
+      <ol><li><a href="#لماذا-يهمّ-الشركات-الصغيرة-أكثر-من-الكبيرة">لماذا يهمّ الشركات الصغيرة أكثر من الكبيرة</a></li><li><a href="#المرحلة-الأولى-ارسم-الخريطة-قبل-أن-تؤتمت">المرحلة الأولى: ارسم الخريطة قبل أن تؤتمت</a></li><li><a href="#المرحلة-الثانية-اربط،-لا-تستبدل">المرحلة الثانية: اربط، لا تستبدل</a></li><li><a href="#المرحلة-الثالثة-أتمت-ما-يتكرّر">المرحلة الثالثة: أتمت ما يتكرّر</a></li><li><a href="#المرحلة-الرابعة-ابنِ-ما-يميّزك">المرحلة الرابعة: ابنِ ما يميّزك</a></li><li><a href="#كيف-تبدو-النتيجة-عندما-تنتهي">كيف تبدو النتيجة عندما تنتهي</a></li><li><a href="#ابدأ-بسير-عمل-واحد">ابدأ بسير عمل واحد</a></li></ol>
+    </nav>
     <div class="prose">
 <p>«التحوّل الرقمي» كلمة استُهلكت كثيرًا، حتى صار معظم أصحاب الأعمال يتوقّفون عن الإنصات بمجرد سماعها. وهذا مؤسف، لأن الفكرة نفسها بسيطة ومفيدة.</p>
 <p>انزع عنها المصطلحات، وستجد أن التحوّل الرقمي يعني شيئًا واحدًا: <strong>نقل العمل الذي تنجزه شركتك يدويًا إلى أنظمة تنجزه بشكل موثوق.</strong> هذا كل شيء. لا شرط بالانتقال الكامل إلى السحابة، ولا هدم وإعادة بناء، ولا مستشار يعرض عليك شرائح عن «التكامل والتآزر».</p>
@@ -169,16 +172,24 @@
 <h2 id="ابدأ-بسير-عمل-واحد">ابدأ بسير عمل واحد</h2>
 <p>أكبر خطأ هو محاولة رقمنة كل شيء في وقت واحد. اختر سير العمل الأكثر إزعاجًا وتكرارًا وعرضة للأخطاء في شركتك. أصلحه أولًا، ثم استفد من الزخم.</p>
 <p>في <strong>أورورا تك</strong> نرافق الشركات الصغيرة والمتوسطة ورواد الأعمال في هذا الطريق نفسه، على مراحل: ارسم، اربط، أتمت، ابنِ، بحيث تموّل كل خطوة الخطوة التي تليها. وإن أردت أن تعرف أين يكمن أسرع مكسب لك، فابدأ بمحادثة معنا.</p>
-      <aside class="post__cta">
-        <p>احصل من أورورا تك على خريطة مجانية لفرص الأتمتة في عملك.</p>
-        <a class="btn btn--light" href="/ar/contact/"><span>تحدّث معنا</span></a>
-      </aside>
-      <p class="post__service">خدمة ذات صلة: <a href="/ar/services/">خدماتنا</a></p>
     </div>
+    <aside class="post__side">
+      <div class="post__cta">
+        <p>احصل من أورورا تك على خريطة مجانية لفرص الأتمتة في عملك.</p>
+        <a class="btn btn--light btn--sm" href="/ar/contact/"><span>تحدّث معنا</span></a>
+      </div>
+      <a class="post__service" href="/ar/services/"><span class="post__h">خدمة ذات صلة</span>خدماتنا <i aria-hidden="true">→</i></a>
+      <div class="post__share">
+        <p class="post__h">شارك</p>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://auroratech.me/ar/blog/digital-transformation-for-smbs/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://twitter.com/intent/tweet?url=https://auroratech.me/ar/blog/digital-transformation-for-smbs/&text=%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%91%D9%84%20%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%20%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9%3A%20%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9%20%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A8%D9%84%D8%A7%20%D9%85%D8%B5%D8%B7%D9%84%D8%AD%D8%A7%D8%AA%20%D9%85%D8%B9%D9%82%D9%91%D8%AF%D8%A9" target="_blank" rel="noopener">X</a>
+        <a href="https://wa.me/?text=https://auroratech.me/ar/blog/digital-transformation-for-smbs/" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </aside>
   </div>
-  <footer class="post__foot wrap">
-    <div class="post__foot-head"><h2 class="h2">مقالات أخرى</h2><a class="btn btn--ghost btn--sm" href="/ar/blog/"><span>كل المقالات</span></a></div>
-    <div class="blog-grid blog-grid--related"><article class="post-card">
+  <section class="sec sec--more" aria-labelledby="related"><div class="wrap">
+    <div class="sec__head"><h2 class="h2" id="related">مقالات أخرى</h2><a class="btn btn--ghost btn--sm" href="/ar/blog/"><span>كل المقالات</span></a></div>
+    <div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/ar/blog/ai-will-not-take-your-job/" aria-label="الذكاء الاصطناعي لن يأخذ وظيفتك، لكنه سيعيد تعريفها">
     <figure class="post-card__img"><img src="/assets/blog/ai-will-not-take-your-job.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -199,8 +210,19 @@
       <span class="post-card__more mono">اقرأ المقال <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div>
-  </footer>
+</article>
+<article class="post-card">
+  <a class="post-card__link" href="/ar/blog/benefits-of-a-well-designed-website/" aria-label="5 أسباب تجعل الموقع المصمّم جيدًا أنشط مندوب مبيعات لديك">
+    <figure class="post-card__img"><img src="/assets/blog/benefits-of-a-well-designed-website.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></figure>
+    <div class="post-card__body">
+      <p class="post-card__meta mono"><span>تطوير المواقع</span><span>3 دقائق قراءة</span></p>
+      <h3 class="post-card__title">5 أسباب تجعل الموقع المصمّم جيدًا أنشط مندوب مبيعات لديك</h3>
+      <p class="post-card__desc">الموقع المصمّم جيدًا يعمل على مدار الساعة: يبني الثقة، ويؤتمت المبيعات، ويصل إلى عملاء لن تلتقيهم أبدًا خارج الإنترنت. إليك الفوائد الخمس التي تحرّك الإيرادات فعلًا.</p>
+      <span class="post-card__more mono">اقرأ المقال <i aria-hidden="true">→</i></span>
+    </div>
+  </a>
+</article></div></div>
+  </div></section>
 </article>
 
 </main>
@@ -264,6 +286,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

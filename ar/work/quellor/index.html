@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/ar/work/quellor/#webpage","url":"https://auroratech.me/ar/work/quellor/","name":"Quellor: منصة اجتماعية للكتابة والتدوين | أورورا تك","description":"كيف بنت أورورا تك منصة Quellor للتدوين الاجتماعي: محرّر غني، واقتراحات شخصية، وأقسام، ومتابعة وتعليقات، وأدوات للإشراف.","inLanguage":"ar","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/work-quellor.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/ar/work/quellor/#project"}},{"@type":"CreativeWork","@id":"https://auroratech.me/ar/work/quellor/#project","name":"Quellor","description":"Quellor منصة تدوين اجتماعية بنتها أورورا تك. تمنح الناس مساحة لمشاركة أفكارهم وقصصهم وأخبارهم في مقالات طويلة، كبديل للفيديوهات القصيرة التي لا تنتهي.","url":"https://auroratech.me/ar/work/quellor/","creator":{"@id":"https://auroratech.me/#org"},"inLanguage":"ar","image":["https://auroratech.me/assets/work/quellor/cover.webp","https://auroratech.me/assets/work/quellor/2.webp","https://auroratech.me/assets/work/quellor/3.webp","https://auroratech.me/assets/work/quellor/4.webp"],"keywords":"منصة اجتماعية، نشر, ويب, التصميم والتطوير, Next.js, TypeScript, Supabase, PostgreSQL, Drizzle ORM, Trigger.dev","sameAs":"https://quellor.net"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://auroratech.me/ar/"},{"@type":"ListItem","position":2,"name":"أعمالنا","item":"https://auroratech.me/ar/work/"},{"@type":"ListItem","position":3,"name":"Quellor","item":"https://auroratech.me/ar/work/quellor/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/ar/work/quellor/#webpage","url":"https://auroratech.me/ar/work/quellor/","name":"Quellor: منصة اجتماعية للكتابة والتدوين | أورورا تك","description":"كيف بنت أورورا تك منصة Quellor للتدوين الاجتماعي: محرّر غني، واقتراحات شخصية، وأقسام، ومتابعة وتعليقات، وأدوات للإشراف.","inLanguage":"ar","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/work-quellor.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/ar/work/quellor/#project"}},{"@type":"CreativeWork","@id":"https://auroratech.me/ar/work/quellor/#project","name":"Quellor","description":"Quellor منصة تدوين اجتماعية بنتها أورورا تك. تمنح الناس مساحة لمشاركة أفكارهم وقصصهم وأخبارهم في مقالات طويلة، كبديل للفيديوهات القصيرة التي لا تنتهي.","url":"https://auroratech.me/ar/work/quellor/","creator":{"@id":"https://auroratech.me/#org"},"inLanguage":"ar","image":["https://auroratech.me/assets/work/quellor/cover.webp","https://auroratech.me/assets/work/quellor/2.webp","https://auroratech.me/assets/work/quellor/3.webp","https://auroratech.me/assets/work/quellor/4.webp"],"keywords":"منصة اجتماعية، نشر, ويب, التصميم والتطوير, Next.js, TypeScript, Supabase, PostgreSQL, Drizzle ORM, Trigger.dev","sameAs":"https://quellor.net"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://auroratech.me/ar/"},{"@type":"ListItem","position":2,"name":"أعمالنا","item":"https://auroratech.me/ar/work/"},{"@type":"ListItem","position":3,"name":"Quellor","item":"https://auroratech.me/ar/work/quellor/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-work">
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -124,34 +127,29 @@
 
 <main id="main">
 <article class="doc doc--work" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/work/">أعمالنا</a><span aria-hidden="true">/</span><span aria-current="page">Quellor</span></nav>
-      <p class="kicker">دراسة حالة · منصة اجتماعية</p>
-      <h1 class="h1">Quellor: <em>مساحة للأفكار الأطول</em></h1>
-      <p class="lede">Quellor منصة تدوين اجتماعية بنتها أورورا تك. تمنح الناس مساحة لمشاركة أفكارهم وقصصهم وأخبارهم في مقالات طويلة، كبديل للفيديوهات القصيرة التي لا تنتهي.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="https://quellor.net" target="_blank" rel="noopener"><span>زيارة الموقع ↗</span></a><a class="btn btn--ghost" href="/ar/contact/"><span>ابدأ مشروعك</span></a></div>
+  <header class="head head--wide">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/work/">أعمالنا</a><span aria-hidden="true">/</span><span aria-current="page">Quellor</span></nav>
+        <p class="kicker">دراسة حالة · منصة اجتماعية</p>
+        <h1 class="h1">Quellor: <em>مساحة للأفكار الأطول</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Quellor منصة تدوين اجتماعية بنتها أورورا تك. تمنح الناس مساحة لمشاركة أفكارهم وقصصهم وأخبارهم في مقالات طويلة، كبديل للفيديوهات القصيرة التي لا تنتهي.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="https://quellor.net" target="_blank" rel="noopener"><span>زيارة الموقع ↗</span></a><a class="btn btn--ghost" href="/ar/contact/"><span>ابدأ مشروعك</span></a></div>
+        
+      </div>
+      
     </div>
   </header>
   <figure class="doc__cover wrap"><img src="/assets/work/quellor/cover.webp" srcset="/assets/work/quellor/cover-m.webp 1000w, /assets/work/quellor/cover.webp 1920w" sizes="(max-width: 1300px) 94vw, 76rem" alt="الصفحة الرئيسية لـ Quellor بمقالات مقترحة لك" width="1920" height="1016" fetchpriority="high"></figure>
+  <div class="wrap"><dl class="c-facts c-facts--4" aria-label="نظرة سريعة"><div><dt>المجال</dt><dd>منصة اجتماعية، نشر</dd></div><div><dt>المنصة</dt><dd>ويب</dd></div><div><dt>دورنا</dt><dd>التصميم والتطوير</dd></div><div><dt>التقنيات</dt><dd>Next.js, TypeScript, Supabase, PostgreSQL, Drizzle ORM, Trigger.dev</dd></div></dl></div>
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      <div class="doc__facts"><h2>نظرة سريعة</h2><dl><div><dt>المجال</dt><dd>منصة اجتماعية، نشر</dd></div><div><dt>المنصة</dt><dd>ويب</dd></div><div><dt>دورنا</dt><dd>التصميم والتطوير</dd></div><div><dt>التقنيات</dt><dd>Next.js, TypeScript, Supabase, PostgreSQL, Drizzle ORM, Trigger.dev</dd></div></dl></div>
-      <nav class="post__toc" aria-label="في هذه الصفحة"><p class="post__toc-h">في هذه الصفحة</p><ol><li><a href="#الفكرة">الفكرة</a></li><li><a href="#ماذا-بنينا؟">ماذا بنينا؟</a></li><li><a href="#لماذا-صُمّم-بهذه-الطريقة؟">لماذا صُمّم بهذه الطريقة؟</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="الفكرة">الفكرة</h2>
-<p>تكافئ وسائل التواصل أقصر منشور وأعلاه صوتًا. أما Quellor فصُنع لمن لديه كلام أكثر مما يتّسع له تعليق على صورة، ولمن يشتاق إلى القراءة.</p>
-<h2 id="ماذا-بنينا؟">ماذا بنينا؟</h2>
-<ul><li><strong>محرّر غني</strong> للمقالات الطويلة، بالصور والأكواد.</li><li><strong>صفحة «لك» الشخصية</strong>، وصفحة للاستكشاف، وأقسام من التقنية إلى السفر.</li><li><strong>متابعة وإعجاب وتعليق وحفظ للمقالات</strong>، مع إشعارات.</li><li><strong>بحث</strong> في المقالات والأشخاص، مع سجلّ للقراءة.</li><li><strong>لوحة إدارة</strong> للإشراف على المحتوى.</li></ul>
-<h2 id="لماذا-صُمّم-بهذه-الطريقة؟">لماذا صُمّم بهذه الطريقة؟</h2>
-<p>الواجهة داكنة وهادئة ومبنية حول النص. ويعرض كل مقال وقت قراءته، فيختار القارئ مقالًا أطول وهو يعرف ما ينتظره.</p>
-      <p class="doc__updated">آخر تحديث <time datetime="2026-12-18">18 ديسمبر 2026</time></p>
-    </div>
-  </div>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">نظرة أقرب</h2></div><div class="doc__gallery"><figure><img src="/assets/work/quellor/2.webp" alt="مقال طويل مفتوح على Quellor" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">مقال طويل مفتوح على Quellor</figcaption></figure><figure><img src="/assets/work/quellor/3.webp" alt="البحث حسب القسم في Quellor" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">البحث حسب القسم في Quellor</figcaption></figure><figure><img src="/assets/work/quellor/4.webp" alt="صفحة تسجيل الدخول في Quellor" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">صفحة تسجيل الدخول في Quellor</figcaption></figure></div></section>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">الخدمات وراء هذا المشروع</h2></div><ul class="svc-list"><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">تطوير المواقع</span><span class="svc-list__text">مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">تصميم الواجهات وتجربة المستخدم</span><span class="svc-list__text">أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</span><i aria-hidden="true">→</i></a></li></ul></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--text sec--split" aria-labelledby="الفكرة"><div class="wrap"><div class="sec__head"><h2 class="h2" id="الفكرة">الفكرة</h2></div><div class="sec__body"><div class="c-text"><p>تكافئ وسائل التواصل أقصر منشور وأعلاه صوتًا. أما Quellor فصُنع لمن لديه كلام أكثر مما يتّسع له تعليق على صورة، ولمن يشتاق إلى القراءة.</p></div></div></div></section>
+<section class="sec sec--rows sec--split" aria-labelledby="ماذا-بنينا؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ماذا-بنينا؟">ماذا بنينا؟</h2></div><div class="sec__body"><ul class="c-rows"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4.5L16 4.5l3.5 3.5L8.5 19z"/><path class="ico__c" d="M13.5 7l3.5 3.5M13 20h7"/></svg><div><h3>محرّر غني</h3><p>للمقالات الطويلة، بالصور والأكواد.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l8.5 4.5-8.5 4.5L3.5 8z"/><path class="ico__c" d="M3.5 12l8.5 4.5 8.5-4.5M3.5 16l8.5 4.5 8.5-4.5"/></svg><div><h3>صفحة «لك» الشخصية</h3><p>مع صفحة للاستكشاف، وأقسام من التقنية إلى السفر.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3.5 15 3.5 9.2A4.7 4.7 0 0 1 12 6.7a4.7 4.7 0 0 1 8.5 2.5C20.5 15 12 20 12 20z"/><path class="ico__c" d="M8 8c-1 .3-1.5 1-1.5 2.2"/></svg><div><h3>متابعة وإعجاب وتعليق وحفظ للمقالات</h3><p>مع إشعارات.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.0 10.5a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0"/><path class="ico__c" d="M15.5 15.5L20.5 20.5M7.5 10.5a3 3 0 0 1 3-3"/></svg><div><h3>بحث</h3><p>في المقالات والأشخاص، مع سجلّ للقراءة.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.5 2 5 2.7 8 2.8 0 7-2.5 12-8 15.2-5.5-3.2-8-8.2-8-15.2 3-.1 5.5-.8 8-2.8z"/><path class="ico__c" d="M8.5 12l2.5 2.5 4.5-5"/></svg><div><h3>لوحة إدارة</h3><p>للإشراف على المحتوى.</p></div></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="لماذا-صُمّم-بهذه-الطريقة؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="لماذا-صُمّم-بهذه-الطريقة؟">لماذا صُمّم بهذه الطريقة؟</h2></div><div class="sec__body"><div class="c-text"><p>الواجهة داكنة وهادئة ومبنية حول النص. ويعرض كل مقال وقت قراءته، فيختار القارئ مقالًا أطول وهو يعرف ما ينتظره.</p></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="screens"><div class="wrap"><div class="sec__head"><h2 class="h2" id="screens">نظرة أقرب</h2></div><div class="sec__body"><div class="doc__gallery"><figure><img src="/assets/work/quellor/2.webp" alt="مقال طويل مفتوح على Quellor" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">مقال طويل مفتوح على Quellor</figcaption></figure><figure><img src="/assets/work/quellor/3.webp" alt="البحث حسب القسم في Quellor" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">البحث حسب القسم في Quellor</figcaption></figure><figure><img src="/assets/work/quellor/4.webp" alt="صفحة تسجيل الدخول في Quellor" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">صفحة تسجيل الدخول في Quellor</figcaption></figure></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">الخدمات وراء هذا المشروع</h2></div><div class="sec__body"><ul class="c-svc c-svc--2"><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><figure><img src="/assets/art/web-development.svg?v=0d11bb1a29" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>تطوير المواقع</h3><p>مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><figure><img src="/assets/art/ui-ux-design.svg?v=53f78870f2" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>تصميم الواجهات وتجربة المستخدم</h3><p>أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li></ul></div></div></section><section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/ar/snapplyze/">
     <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -183,17 +181,22 @@
       <span class="post-card__more mono">اقرأ دراسة الحالة <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section>
+</article></div></div></div></section>
+  <p class="wrap doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">لنبدأ مشروعك.</h2>
       <p>أخبرنا بما تريد بناءه. نردّ خلال يوم عمل واحد، وأول مكالمة مجانية.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/ar/contact/"><span>ابدأ مشروعك</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/ar/contact/"><span>ابدأ مشروعك</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -257,6 +260,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

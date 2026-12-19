@@ -1,6 +1,6 @@
 // AURORA TECH · sub pages (services, projects, blog, articles, contact, 404 …)
 // The same playable aurora as the home page, without the rest of the world: no downloads,
-// light on the GPU. On articles it fades away as you start reading, and stops rendering.
+// light on the GPU. It belongs to the header: it fades away as you scroll, and stops rendering.
 import * as THREE from 'three';
 import Lenis from 'lenis';
 import { Stage } from './core/stage.js';
@@ -10,23 +10,27 @@ import { Sky, Lake, Motes } from './world/atmosphere.js';
 import { AuroraCurtain, curtainZ } from './world/aurora.js';
 import { Sound } from './ui/audio.js';
 import { ThreadCursor } from './ui/cursor.js';
-import { setupReveals, setupAnchors, setupMenu, setupSound, setupForm, setupBlogFilter, setupToc, setupSnapLinks } from './ui/ui.js';
+import { setupDrawing } from './ui/drawing.js';
+import { setupReveals, setupAnchors, setupMenu, setupSound, setupForm, setupBlogFilter, setupToc, setupSections, setupSnapLinks } from './ui/ui.js';
 
 const $ = (s) => document.querySelector(s);
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-// pages with a long text
-const isPost = document.body.matches('.page-post, .page-doc');
+// these two are one screen: there the aurora stays
+const fades = !document.body.matches('.page-contact, .page-404');
 
 document.body.classList.add('is-entered');
 const lenis = new Lenis({ lerp: 0.1, smoothWheel: true, autoRaf: false });
 const sound = new Sound();
 sound.setMood(document.body.classList.contains('page-contact') ? 'contact' : 'journal');
 setupReveals();
+setupSections();
 setupSnapLinks();
 setupForm();
 setupBlogFilter();
 setupToc();
 setupSound(sound);
+let scrolled = false;
+lenis.on('scroll', ({ scroll }) => { if (scroll > 24 !== scrolled) { scrolled = !scrolled; document.body.classList.toggle('is-scrolled', scrolled); } });
 setupAnchors((el) => lenis.scrollTo(el, { duration: 1.4, offset: -90 }));
 setupMenu((open) => (open ? lenis.stop() : lenis.start()));
 
@@ -46,6 +50,7 @@ let world = null;
 if (stage) {
   const { scene, camera, renderer } = stage;
   const sky = new Sky(scene);
+  sky.mesh.material.uniforms.uSoft.value = 1;
   const lake = new Lake(scene, renderer, stage.refl);
   const lean = stage.software;
   new Motes(scene, lean ? 800 : stage.mobile ? 1500 : 3500);
@@ -90,6 +95,11 @@ if (stage) {
     lastHitX = h.x;
   });
 
+  // light along the threads of the page's drawing: computers only, phones keep the still picture
+  let drawLights = null;
+  const wide = window.matchMedia('(min-width: 901px)');
+  if (wide.matches && !REDUCED && !lean) setupDrawing($('.head .art')).then((draw) => { drawLights = draw; }).catch(() => {});
+
   let fade = 1, alive = true;
   const canvas = $('#gl');
   // a lost GPU context: hide the aurora, keep scrolling and everything else working
@@ -107,11 +117,10 @@ if (stage) {
     lastNow = now;
     t += dt;
     lenis.raf(now);
-    // on articles the aurora is only a header: fade it out as you scroll into the text
-    fade = isPost ? THREE.MathUtils.clamp(1 - lenis.scroll / (window.innerHeight * 0.9), 0, 1) : 1;
-    const op = (isPost ? 0.3 + fade * 0.7 : 1).toFixed(3);
+    fade = fades ? THREE.MathUtils.clamp(1 - lenis.scroll / (window.innerHeight * 0.9), 0, 1) : 1;
+    const op = fade.toFixed(3);
     if (op !== lastOpacity && document.body.classList.contains('gl-ready')) { lastOpacity = op; canvas.style.opacity = op; }
-    if (isPost && fade <= 0.001) { cursor?.update(dt); requestAnimationFrame(frame); return; }
+    if (fade <= 0.001) { cursor?.update(dt); requestAnimationFrame(frame); return; }
     shared.uTime.value = t;
     intro = Math.min(1, intro + dt / (REDUCED ? 0.4 : 2.2));
     curtain.uniforms.uIntro.value = intro;
@@ -127,6 +136,7 @@ if (stage) {
     sky.update(camera);
     lake.update(camera, t);
     stage.render(t, dt, now);
+    if (drawLights && wide.matches) drawLights(t);
     cursor?.update(dt);
     if (!document.body.classList.contains('gl-ready')) document.body.classList.add('gl-ready');
     requestAnimationFrame(frame);

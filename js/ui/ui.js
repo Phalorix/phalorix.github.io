@@ -74,7 +74,6 @@ export function setupSound(sound) {
 export function setupRail(scrollTo) {
   const chapters = $$('.chapter');
   const items = $$('.rail li');
-  const links = $$('[data-chapter-link]');
   const fill = $('#rail-fill');
   const prog = $('#progress-fill');
   items.forEach((li) => li.addEventListener('click', () => { const el = document.getElementById(li.dataset.target); if (el) scrollTo(el); }));
@@ -101,7 +100,6 @@ export function setupRail(scrollTo) {
       current = idx;
       items.forEach((li, i) => li.classList.toggle('is-active', i === idx));
       const id = chapters[idx].id;
-      links.forEach((a) => a.classList.toggle('is-active', a.dataset.chapterLink === id));
       onChange?.(idx, id);
     }
   }
@@ -250,12 +248,32 @@ export function setupBlogFilter() {
   const cards = $$('.blog-grid .post-card');
   chips.forEach((c) => c.addEventListener('click', () => {
     const f = c.dataset.filter;
-    chips.forEach((x) => x.classList.toggle('is-on', x === c));
+    chips.forEach((x) => { x.classList.toggle('is-on', x === c); x.setAttribute('aria-pressed', String(x === c)); });
     cards.forEach((card) => {
       const cat = card.querySelector('.post-card__meta span')?.textContent.trim();
       card.classList.toggle('is-hidden', f !== '*' && cat !== f);
     });
   }));
+}
+
+/** Inner pages: sections fade in as you reach them, and a link to a question opens it. */
+export function setupSections() {
+  const secs = $$('.sec');
+  if (secs.length && 'IntersectionObserver' in window) {
+    // whatever is on the first screen is simply there
+    secs.forEach((s) => { if (s.getBoundingClientRect().top < window.innerHeight * 0.96) s.classList.add('is-in'); });
+    document.documentElement.classList.add('can-reveal');
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+    }, { rootMargin: '0px 0px -9% 0px' });
+    secs.forEach((s) => io.observe(s));
+  }
+  const reveal = () => {
+    const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)))?.closest('details');
+    if (d) d.open = true;
+  };
+  reveal();
+  window.addEventListener('hashchange', reveal);
 }
 
 export function setupToc() {

@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -109,7 +112,7 @@
       <li><a href="/work/"><span class="mono">04</span>Work</a></li>
       <li><a href="/about/"><span class="mono">05</span>About us</a></li>
       <li><a href="/blog/"><span class="mono">06</span>Blog</a></li>
-      <li><a href="/faq/"><span class="mono">07</span>FAQ</a></li>
+      <li><a href="/faq/" aria-current="page"><span class="mono">07</span>FAQ</a></li>
       <li><a href="/contact/"><span class="mono">08</span>Contact</a></li>
     </ol>
     <div class="menu__aside">
@@ -124,71 +127,46 @@
 
 <main id="main">
 <article class="doc doc--page" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Questions and answers</span></nav>
-      <p class="kicker">FAQ</p>
-      <h1 class="h1">Questions people <em>ask before they start</em></h1>
-      <p class="lede">Short, honest answers to what people ask us most. If yours isn&#x27;t here, write to us and we&#x27;ll reply within one business day.</p>
-      
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Questions and answers</span></nav>
+        <p class="kicker">FAQ</p>
+        <h1 class="h1">Questions people <em>ask before they start</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Short, honest answers to what people ask us most. If yours isn&#x27;t here, write to us and we&#x27;ll reply within one business day.</p>
+        
+        <nav aria-label="On this page"><ul class="jump"><li><a class="chip" href="#about-aurora-tech">About Aurora Tech</a></li><li><a class="chip" href="#cost-and-time">Cost and time</a></li><li><a class="chip" href="#working-together">Working together</a></li><li><a class="chip" href="#ai">AI</a></li><li><a class="chip" href="#snapplyze">Snapplyze</a></li></ul></nav>
+      </div>
+      <figure class="art" data-art="faq" aria-hidden="true"><img src="/assets/art/faq.svg?v=33cdb65a50" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#about-aurora-tech">About Aurora Tech</a></li><li><a href="#cost-and-time">Cost and time</a></li><li><a href="#working-together">Working together</a></li><li><a href="#ai">AI</a></li><li><a href="#snapplyze">Snapplyze</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="about-aurora-tech">About Aurora Tech</h2>
-<h3 id="what-does-aurora-tech-do">What does Aurora Tech do?</h3>
-<p>Aurora Tech is an AI and software studio from Egypt. We design and build websites, online stores, mobile apps and AI systems, and help businesses grow with digital marketing, data and ongoing support. We also make <a href="/snapplyze/">Snapplyze</a>, an AI data analyst.</p>
-<h3 id="where-is-aurora-tech-based-and-do-you-work-with-clients-abro">Where is Aurora Tech based, and do you work with clients abroad?</h3>
-<p>We are based in Egypt and work with clients in Egypt, the Gulf and beyond. <a href="/work/shutterstory/">ShutterStory</a>, for example, serves customers across the UAE. Meetings, files and weekly updates all happen online.</p>
-<h3 id="which-languages-do-you-work-in">Which languages do you work in?</h3>
-<p>Arabic and English, for both our communication with you and the products we build.</p>
-<h2 id="cost-and-time">Cost and time</h2>
-<h3 id="how-much-does-a-website-an-app-or-an-ai-system-cost">How much does a website, an app or an AI system cost?</h3>
-<p>It depends on what it has to do: the number of screens, the languages, payments, connections to other systems and the content you already have. We don&#x27;t publish a price list, because it would mislead most people. After a free discovery call you get a written plan with a timeline and a price.</p>
-<h3 id="how-long-does-a-project-take">How long does a project take?</h3>
-<p>A landing page is far quicker than a store, and a store is quicker than a full platform. We give you a timeline with the proposal, and you see working progress every week.</p>
-<h3 id="is-the-first-consultation-free">Is the first consultation free?</h3>
-<p>Yes. The discovery call is free, and so is the first AI consultation.</p>
-<h2 id="working-together">Working together</h2>
-<h3 id="what-happens-after-i-contact-you">What happens after I contact you?</h3>
-<p>A real person reads your message and replies within one business day. Then we have a short discovery call about your goals, users and budget. After that you receive a clear proposal.</p>
-<h3 id="can-you-work-on-a-product-that-already-exists">Can you work on a product that already exists?</h3>
-<p>Yes. We redesign websites, improve apps, add AI features to current systems, fix tracking, and take over maintenance after a review.</p>
-<h3 id="what-happens-after-launch">What happens after launch?</h3>
-<p>We can stay with you for updates, monitoring, security, marketing and new features, for as long as you need. See <a href="/services/cloud-devops/">cloud and maintenance</a>.</p>
-<h2 id="ai">AI</h2>
-<h3 id="what-kinds-of-ai-do-you-build">What kinds of AI do you build?</h3>
-<p>Chatbots, knowledge assistants (RAG), AI agents, voice assistants, document and invoice reading, image recognition, forecasting, recommendations and custom models. See <a href="/services/ai/">AI development</a>.</p>
-<h3 id="can-your-chatbots-speak-arabic">Can your chatbots speak Arabic?</h3>
-<p>Yes. We build assistants that answer in Arabic and English, on your website, WhatsApp, Messenger or by phone.</p>
-<h3 id="is-our-data-safe-with-ai">Is our data safe with AI?</h3>
-<p>Systems can run on your own servers or cloud account, and they respect who is allowed to see what. Agents ask a person before doing anything important and keep a full log.</p>
-<h2 id="snapplyze">Snapplyze</h2>
-<h3 id="what-is-snapplyze">What is Snapplyze?</h3>
-<p><a href="/snapplyze/">Snapplyze</a> is an AI data analyst made by Aurora Tech. You connect your data, ask questions in plain words, and get an explanation and a next step.</p>
-<h3 id="can-i-try-snapplyze-for-free">Can I try Snapplyze for free?</h3>
-<p>Yes. You get a 14-day free trial, with no card needed. It works with Google Analytics 4 and Meta Ads.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
-    </div>
-  </div>
+  
+<section class="sec sec--qa sec--split" aria-labelledby="about-aurora-tech"><div class="wrap"><div class="sec__head"><h2 class="h2" id="about-aurora-tech">About Aurora Tech</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="what-does-aurora-tech-do">What does Aurora Tech do?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Aurora Tech is an AI and software studio from Egypt. We design and build websites, online stores, mobile apps and AI systems, and help businesses grow with digital marketing, data and ongoing support. We also make <a href="/snapplyze/">Snapplyze</a>, an AI data analyst.</p></div></details><details class="c-qa__item"><summary><h3 id="where-is-aurora-tech-based-and-do-you-work-with-clients-abro">Where is Aurora Tech based, and do you work with clients abroad?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>We are based in Egypt and work with clients in Egypt, the Gulf and beyond. <a href="/work/shutterstory/">ShutterStory</a>, for example, serves customers across the UAE. Meetings, files and weekly updates all happen online.</p></div></details><details class="c-qa__item"><summary><h3 id="which-languages-do-you-work-in">Which languages do you work in?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Arabic and English, for both our communication with you and the products we build.</p></div></details></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="cost-and-time"><div class="wrap"><div class="sec__head"><h2 class="h2" id="cost-and-time">Cost and time</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item"><summary><h3 id="how-much-does-a-website-an-app-or-an-ai-system-cost">How much does a website, an app or an AI system cost?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>It depends on what it has to do: the number of screens, the languages, payments, connections to other systems and the content you already have. We don&#x27;t publish a price list, because it would mislead most people. After a free discovery call you get a written plan with a timeline and a price.</p></div></details><details class="c-qa__item"><summary><h3 id="how-long-does-a-project-take">How long does a project take?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>A landing page is far quicker than a store, and a store is quicker than a full platform. We give you a timeline with the proposal, and you see working progress every week.</p></div></details><details class="c-qa__item"><summary><h3 id="is-the-first-consultation-free">Is the first consultation free?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. The discovery call is free, and so is the first AI consultation.</p></div></details></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="working-together"><div class="wrap"><div class="sec__head"><h2 class="h2" id="working-together">Working together</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item"><summary><h3 id="what-happens-after-i-contact-you">What happens after I contact you?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>A real person reads your message and replies within one business day. Then we have a short discovery call about your goals, users and budget. After that you receive a clear proposal.</p></div></details><details class="c-qa__item"><summary><h3 id="can-you-work-on-a-product-that-already-exists">Can you work on a product that already exists?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We redesign websites, improve apps, add AI features to current systems, fix tracking, and take over maintenance after a review.</p></div></details><details class="c-qa__item"><summary><h3 id="what-happens-after-launch">What happens after launch?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>We can stay with you for updates, monitoring, security, marketing and new features, for as long as you need. See <a href="/services/cloud-devops/">cloud and maintenance</a>.</p></div></details></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="ai"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ai">AI</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item"><summary><h3 id="what-kinds-of-ai-do-you-build">What kinds of AI do you build?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Chatbots, knowledge assistants (RAG), AI agents, voice assistants, document and invoice reading, image recognition, forecasting, recommendations and custom models. See <a href="/services/ai/">AI development</a>.</p></div></details><details class="c-qa__item"><summary><h3 id="can-your-chatbots-speak-arabic">Can your chatbots speak Arabic?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We build assistants that answer in Arabic and English, on your website, WhatsApp, Messenger or by phone.</p></div></details><details class="c-qa__item"><summary><h3 id="is-our-data-safe-with-ai">Is our data safe with AI?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Systems can run on your own servers or cloud account, and they respect who is allowed to see what. Agents ask a person before doing anything important and keep a full log.</p></div></details></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="snapplyze"><div class="wrap"><div class="sec__head"><h2 class="h2" id="snapplyze">Snapplyze</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item"><summary><h3 id="what-is-snapplyze">What is Snapplyze?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p><a href="/snapplyze/">Snapplyze</a> is an AI data analyst made by Aurora Tech. You connect your data, ask questions in plain words, and get an explanation and a next step.</p></div></details><details class="c-qa__item"><summary><h3 id="can-i-try-snapplyze-for-free">Can I try Snapplyze for free?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. You get a 14-day free trial, with no card needed. It works with Google Analytics 4 and Meta Ads.</p></div></details></div></div></div></section>
   
   
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us what you want to build. We reply within one business day, and the first call is free.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -252,6 +230,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

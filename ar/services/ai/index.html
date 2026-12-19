@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -104,7 +107,7 @@
     <ol class="menu__list">
       <li><a href="/ar/"><span class="mono">00</span>الرئيسية</a></li>
       <li><a href="/ar/services/"><span class="mono">01</span>خدماتنا</a></li>
-      <li><a href="/ar/services/ai/"><span class="mono">02</span>الذكاء الاصطناعي</a></li>
+      <li><a href="/ar/services/ai/" aria-current="page"><span class="mono">02</span>الذكاء الاصطناعي</a></li>
       <li><a href="/ar/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
       <li><a href="/ar/work/"><span class="mono">04</span>أعمالنا</a></li>
       <li><a href="/ar/about/"><span class="mono">05</span>من نحن</a></li>
@@ -124,71 +127,48 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/services/">خدماتنا</a><span aria-hidden="true">/</span><span aria-current="page">الذكاء الاصطناعي وتعلّم الآلة</span></nav>
-      <p class="kicker">الخدمة 01 · الذكاء الاصطناعي</p>
-      <h1 class="h1">حلول الذكاء الاصطناعي للشركات: <em>شات بوت ومساعدون ووكلاء</em></h1>
-      <p class="lede">أورورا تك شركة مصرية لتطوير حلول الذكاء الاصطناعي. نبني شات بوت يردّ على عملائك، ومساعدًا يعرف ملفات شركتك، ووكلاء ينجزون مهام كاملة، بالعربية والإنجليزية.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/ar/contact/?service=ai"><span>تحدّث معنا عن هذا</span></a><a class="btn btn--ghost" href="/ar/work/"><span>أعمالنا</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/services/">خدماتنا</a><span aria-hidden="true">/</span><span aria-current="page">الذكاء الاصطناعي وتعلّم الآلة</span></nav>
+        <p class="kicker">الخدمة 01 · الذكاء الاصطناعي</p>
+        <h1 class="h1">حلول الذكاء الاصطناعي للشركات: <em>شات بوت ومساعدون ووكلاء</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">أورورا تك شركة مصرية لتطوير حلول الذكاء الاصطناعي. نبني شات بوت يردّ على عملائك، ومساعدًا يعرف ملفات شركتك، ووكلاء ينجزون مهام كاملة، بالعربية والإنجليزية.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/ar/contact/?service=ai"><span>تحدّث معنا عن هذا</span></a><a class="btn btn--ghost" href="/ar/work/"><span>أعمالنا</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="ai" aria-hidden="true"><img src="/assets/art/ai.svg?v=abbb7ff3d9" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="في هذه الصفحة"><p class="post__toc-h">في هذه الصفحة</p><ol><li><a href="#ماذا-نبني؟">ماذا نبني؟</a></li><li><a href="#شات-بوت-أم-مساعد-أم-وكيل-أيها-تحتاج؟">شات بوت أم مساعد أم وكيل: أيها تحتاج؟</a></li><li><a href="#كيف-نضمن-أن-تكون-الإجابات-موثوقة؟">كيف نضمن أن تكون الإجابات موثوقة؟</a></li><li><a href="#عربية-يفهمها-الناس-فعلًا">عربية يفهمها الناس فعلًا</a></li><li><a href="#حلول-ذكاء-اصطناعي-نفّذناها">حلول ذكاء اصطناعي نفّذناها</a></li><li><a href="#الأدوات-التي-نستخدمها">الأدوات التي نستخدمها</a></li><li><a href="#أسئلة-شائعة">أسئلة شائعة</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="ماذا-نبني؟">ماذا نبني؟</h2>
-<p>نعمل في 14 مجالًا من مجالات الذكاء الاصطناعي، وأغلب المشاريع تبدأ بواحد من هذه الثلاثة:</p>
-<ul><li><strong>شات بوت لعملائك.</strong> يردّ على موقعك وواتساب وماسنجر وحتى على الهاتف. يتعلّم من معلومات شركتك، ويحوّل الأسئلة الصعبة إلى شخص من فريقك، ويعرض لك أكثر ما يسأل عنه الناس.</li><li><strong>مساعد لمعلومات الشركة.</strong> اسأله عن سياسة أو عقد أو عميل أو طلب دعم، وستصلك الإجابة في ثوانٍ. وكل موظف يرى ما يحقّ له أن يراه فقط.</li><li><strong>وكلاء ذكاء اصطناعي ينفّذون.</strong> يرتّبون طلبات الدعم، ويقيّمون العملاء المحتملين، ويطابقون الفواتير، ويكتبون التقارير، من خلال الأدوات التي تستخدمها فعلًا. وأي خطوة مهمة لا تتم إلا بموافقة شخص.</li></ul>
-<p>ونبني أيضًا أنظمة قراءة المستندات والفواتير (OCR)، والمساعدات الصوتية وتحويل الكلام إلى نص، والتعرّف على الصور، وتوقّع المبيعات والطلب، وأنظمة التوصية، والنماذج المخصّصة.</p>
-<h2 id="شات-بوت-أم-مساعد-أم-وكيل-أيها-تحتاج؟">شات بوت أم مساعد أم وكيل: أيها تحتاج؟</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">الأنسب لـ</th><th scope="col">يعتمد على</th><th scope="col">من يراجعه</th></tr></thead><tbody><tr><th scope="row">شات بوت العملاء</th><td data-label="الأنسب لـ">الأسئلة نفسها التي تتكرّر كل يوم</td><td data-label="يعتمد على">موقعك ومنتجاتك وسياساتك والأسئلة الشائعة</td><td data-label="من يراجعه">يحوّل المحادثة لفريقك إذا لم يكن متأكدًا</td></tr><tr><th scope="row">مساعد معلومات الشركة</th><td data-label="الأنسب لـ">موظفون يبحثون في ملفات وأنظمة كثيرة</td><td data-label="يعتمد على">المستندات والطلبات وقواعد البيانات (RAG)</td><td data-label="من يراجعه">كل إجابة مرتبطة بمصدرها</td></tr><tr><th scope="row">وكيل الذكاء الاصطناعي</th><td data-label="الأنسب لـ">عمل متكرّر خطواته واضحة</td><td data-label="يعتمد على">أنظمتك مثل CRM والبريد و ERP</td><td data-label="من يراجعه">شخص يوافق على الخطوات المهمة</td></tr></tbody></table></div>
-<p>إذا لم تكن متأكدًا، فابدأ بأصغر حل يزيل إزعاجًا حقيقيًا من يومك. سيكون أسهل في القياس وفي الثقة به، وسيوضّح لك ما الذي تؤتمته بعده.</p>
-<h2 id="كيف-نضمن-أن-تكون-الإجابات-موثوقة؟">كيف نضمن أن تكون الإجابات موثوقة؟</h2>
-<p>النماذج اللغوية قد تبدو واثقة وهي مخطئة، ولذلك نضع هذا في الحسبان من أول يوم:</p>
-<ul><li>الإجابات مبنية على محتوى شركتك، لا على ذاكرة النموذج.</li><li>نختبر النظام بأسئلة حقيقية من عملك قبل أن يراه أي شخص آخر.</li><li>يقول المساعد «لا أعرف» ويحوّلك إلى شخص عندما يلزم ذلك.</li><li>يحتفظ الوكلاء بسجلّ كامل، فتعرف ماذا حدث ولماذا.</li><li>يمكن تشغيل النظام بشكل خاص، على خوادمك أو على حسابك السحابي.</li></ul>
-<h2 id="عربية-يفهمها-الناس-فعلًا">عربية يفهمها الناس فعلًا</h2>
-<p>كثير من منتجات الذكاء الاصطناعي تتعامل مع العربية كإضافة متأخرة. نحن نبني بالعربية والإنجليزية من البداية: بالطريقة التي يكتب بها الناس فعلًا، وبواجهات مصمّمة من اليمين إلى اليسار، وبجمل تختلط فيها اللغتان والأرقام.</p>
-<h2 id="حلول-ذكاء-اصطناعي-نفّذناها">حلول ذكاء اصطناعي نفّذناها</h2>
-<ul><li><a href="/ar/snapplyze/">Snapplyze</a>، منتجنا الخاص: محلّل بيانات بالذكاء الاصطناعي يشرح لك أرقامك بلغة بسيطة، ويمكنك تجربته مجانًا لمدة 14 يومًا.</li><li><strong>Learnify.ai</strong>، منصة تعليمية للجامعات تعمل بالذكاء الاصطناعي.</li><li><strong>Curans</strong>، تطبيق تدريب طبي يتحدّث فيه الطلاب بالصوت مع مرضى افتراضيين، مع تحويل الكلام إلى نص وصور طبية مولّدة بالذكاء الاصطناعي.</li></ul>
-<h2 id="الأدوات-التي-نستخدمها">الأدوات التي نستخدمها</h2>
-<p>OpenAI و Anthropic Claude و Google Gemini و Llama و Mistral و Whisper و Hugging Face و PyTorch و TensorFlow و LangChain و LlamaIndex و pgvector و Pinecone و AWS Bedrock و Vertex AI. نختار النموذج بعد أن نفهم المهمة، لا قبل ذلك.</p>
-<h2 id="أسئلة-شائعة">أسئلة شائعة</h2>
-<h3 id="هل-يستطيع-الشات-بوت-الردّ-على-واتساب؟">هل يستطيع الشات بوت الردّ على واتساب؟</h3>
-<p>نعم. المساعد نفسه يردّ على واتساب وماسنجر وموقعك وعلى الهاتف، فيحصل العميل على الإجابة نفسها في كل مكان.</p>
-<h3 id="هل-تبقى-بيانات-شركتنا-خاصة؟">هل تبقى بيانات شركتنا خاصة؟</h3>
-<p>يمكن تشغيل النظام على خوادمك أو على حسابك السحابي، وهو يحترم صلاحيات فريقك كما هي. ونتّفق معك على مكان حفظ البيانات قبل أن نبدأ أي شيء.</p>
-<h3 id="هل-نحتاج-إلى-بيانات-كثيرة-لنبدأ؟">هل نحتاج إلى بيانات كثيرة لنبدأ؟</h3>
-<p>في الغالب لا. مساعد معلومات الشركة يكفيه ما لديك من مستندات. التوقّعات والنماذج المخصّصة فقط تحتاج إلى بيانات أقدم، ونراجع بياناتك أولًا.</p>
-      <p class="doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">مشاريع استخدمت هذه الخدمة</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card post-card--big">
-  <a class="post-card__link" href="/ar/snapplyze/">
-    <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 44rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
-    <div class="post-card__body">
-      <p class="post-card__meta mono"><span>تجربة مجانية 14 يومًا</span></p>
-      <h3 class="post-card__title" lang="en">Snapplyze</h3>
-      <p class="post-card__desc">محلّل بياناتك الشخصي بالذكاء الاصطناعي: اربط بياناتك، واسأل بأسلوبك، وخذ الإجابة والخطوة التالية.</p>
-      <span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span>
-    </div>
-  </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">خدماتنا الأخرى</h2></div><ul class="svc-list"><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">تطوير المواقع</span><span class="svc-list__text">مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/ar/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">تطوير تطبيقات الموبايل</span><span class="svc-list__text">تطبيقات آيفون وأندرويد باستخدام Flutter و React Native، من أول تصميم حتى النشر على المتاجر.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">تصميم الواجهات وتجربة المستخدم</span><span class="svc-list__text">أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</span><i aria-hidden="true">→</i></a></li><li style="--c:#F0789E"><a href="/ar/services/digital-marketing/"><b aria-hidden="true">05</b><span class="svc-list__name">التسويق الرقمي</span><span class="svc-list__text">تحسين الظهور في جوجل وفي إجابات الذكاء الاصطناعي، وإعلانات جوجل وميتا، والسوشيال ميديا، وكل نتيجة مقيسة.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/ar/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">البيانات والتحليلات</span><span class="svc-list__text">بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/ar/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">السحابة والتشغيل والصيانة</span><span class="svc-list__text">استضافة على AWS، وتحديثات تلقائية، ومراقبة، وحماية، وباقات صيانة تبقيك متاحًا دائمًا.</span><i aria-hidden="true">→</i></a></li></ul></section>
+<section class="sec sec--cards" aria-labelledby="ماذا-نبني؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ماذا-نبني؟">ماذا نبني؟</h2><div class="sec__intro"><p>نعمل في 14 مجالًا من مجالات الذكاء الاصطناعي، وأغلب المشاريع تبدأ بواحد من هذه الثلاثة:</p></div></div><div class="sec__body"><ul class="c-cards c-cards--3"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5h-8l-4.5 4v-4H4z"/><path class="ico__c" d="M8 9.2h8M8 12.3h5"/></svg><h3>شات بوت لعملائك</h3><p>يردّ على موقعك وواتساب وماسنجر وحتى على الهاتف. يتعلّم من معلومات شركتك، ويحوّل الأسئلة الصعبة إلى شخص من فريقك، ويعرض لك أكثر ما يسأل عنه الناس.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-2-1.6-5-2-8-2v13c3 0 6 .4 8 2 2-1.6 5-2 8-2v-13c-3 0-6 .4-8 2z"/><path class="ico__c" d="M12 6.5v13M7 8.5c1 .1 1.7.3 2.5.6M7 11.6c1 .1 1.7.3 2.5.6"/></svg><h3>مساعد لمعلومات الشركة</h3><p>اسأله عن سياسة أو عقد أو عميل أو طلب دعم، وستصلك الإجابة في ثوانٍ. وكل موظف يرى ما يحقّ له أن يراه فقط.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14v10H5zM2.5 12.5v3M21.5 12.5v3"/><path class="ico__c" d="M12 9V5.5M10.7 4.2a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0M8.4 13.2a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0M13.799999999999999 13.2a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0M9.5 16.3h5"/></svg><h3>وكلاء ذكاء اصطناعي ينفّذون</h3><p>يرتّبون طلبات الدعم، ويقيّمون العملاء المحتملين، ويطابقون الفواتير، ويكتبون التقارير، من خلال الأدوات التي تستخدمها فعلًا. وأي خطوة مهمة لا تتم إلا بموافقة شخص.</p></li></ul><div class="sec__note"><p>ونبني أيضًا أنظمة قراءة المستندات والفواتير (OCR)، والمساعدات الصوتية وتحويل الكلام إلى نص، والتعرّف على الصور، وتوقّع المبيعات والطلب، وأنظمة التوصية، والنماذج المخصّصة.</p></div></div></div></section>
+<section class="sec sec--table" aria-labelledby="شات-بوت-أم-مساعد-أم-وكيل-أيها-تحتاج؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="شات-بوت-أم-مساعد-أم-وكيل-أيها-تحتاج؟">شات بوت أم مساعد أم وكيل: أيها تحتاج؟</h2></div><div class="sec__body"><div class="c-table c-table--4"><table><thead><tr><td></td><th scope="col">الأنسب لـ</th><th scope="col">يعتمد على</th><th scope="col">من يراجعه</th></tr></thead><tbody><tr><th scope="row">شات بوت العملاء</th><td data-label="الأنسب لـ">الأسئلة نفسها التي تتكرّر كل يوم</td><td data-label="يعتمد على">موقعك ومنتجاتك وسياساتك والأسئلة الشائعة</td><td data-label="من يراجعه">يحوّل المحادثة لفريقك إذا لم يكن متأكدًا</td></tr><tr><th scope="row">مساعد معلومات الشركة</th><td data-label="الأنسب لـ">موظفون يبحثون في ملفات وأنظمة كثيرة</td><td data-label="يعتمد على">المستندات والطلبات وقواعد البيانات (RAG)</td><td data-label="من يراجعه">كل إجابة مرتبطة بمصدرها</td></tr><tr><th scope="row">وكيل الذكاء الاصطناعي</th><td data-label="الأنسب لـ">عمل متكرّر خطواته واضحة</td><td data-label="يعتمد على">أنظمتك مثل CRM والبريد و ERP</td><td data-label="من يراجعه">شخص يوافق على الخطوات المهمة</td></tr></tbody></table></div><div class="sec__note"><p>إذا لم تكن متأكدًا، فابدأ بأصغر حل يزيل إزعاجًا حقيقيًا من يومك. سيكون أسهل في القياس وفي الثقة به، وسيوضّح لك ما الذي تؤتمته بعده.</p></div></div></div></section>
+<section class="sec sec--checks sec--split" aria-labelledby="كيف-نضمن-أن-تكون-الإجابات-موثوقة؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="كيف-نضمن-أن-تكون-الإجابات-موثوقة؟">كيف نضمن أن تكون الإجابات موثوقة؟</h2><div class="sec__intro"><p>النماذج اللغوية قد تبدو واثقة وهي مخطئة، ولذلك نضع هذا في الحسبان من أول يوم:</p></div></div><div class="sec__body"><ul class="c-checks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>الإجابات مبنية على محتوى شركتك، لا على ذاكرة النموذج.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>نختبر النظام بأسئلة حقيقية من عملك قبل أن يراه أي شخص آخر.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يقول المساعد «لا أعرف» ويحوّلك إلى شخص عندما يلزم ذلك.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يحتفظ الوكلاء بسجلّ كامل، فتعرف ماذا حدث ولماذا.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>يمكن تشغيل النظام بشكل خاص، على خوادمك أو على حسابك السحابي.</span></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="عربية-يفهمها-الناس-فعلًا"><div class="wrap"><div class="sec__head"><h2 class="h2" id="عربية-يفهمها-الناس-فعلًا">عربية يفهمها الناس فعلًا</h2></div><div class="sec__body"><div class="c-text"><p>كثير من منتجات الذكاء الاصطناعي تتعامل مع العربية كإضافة متأخرة. نحن نبني بالعربية والإنجليزية من البداية: بالطريقة التي يكتب بها الناس فعلًا، وبواجهات مصمّمة من اليمين إلى اليسار، وبجمل تختلط فيها اللغتان والأرقام.</p></div></div></div></section>
+<section class="sec sec--built" aria-labelledby="حلول-ذكاء-اصطناعي-نفّذناها"><div class="wrap"><div class="sec__head"><h2 class="h2" id="حلول-ذكاء-اصطناعي-نفّذناها">حلول ذكاء اصطناعي نفّذناها</h2></div><div class="sec__body"><ul class="c-built c-built--1-2"><li class="post-card"><a class="post-card__link" href="/ar/snapplyze/"><figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure><div class="post-card__body"><h3 class="post-card__title" lang="en">Snapplyze</h3><p class="post-card__desc">منتجنا الخاص: محلّل بيانات بالذكاء الاصطناعي يشرح لك أرقامك بلغة بسيطة، ويمكنك تجربته مجانًا لمدة 14 يومًا.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li><li class="c-note"><h3 lang="en">Learnify.ai</h3><p>منصة تعليمية للجامعات تعمل بالذكاء الاصطناعي.</p></li><li class="c-note"><h3 lang="en">Curans</h3><p>تطبيق تدريب طبي يتحدّث فيه الطلاب بالصوت مع مرضى افتراضيين، مع تحويل الكلام إلى نص وصور طبية مولّدة بالذكاء الاصطناعي.</p></li></ul></div></div></section>
+<section class="sec sec--chips sec--split" aria-labelledby="الأدوات-التي-نستخدمها"><div class="wrap"><div class="sec__head"><h2 class="h2" id="الأدوات-التي-نستخدمها">الأدوات التي نستخدمها</h2></div><div class="sec__body"><ul class="c-chips"><li lang="en">OpenAI</li><li lang="en">Anthropic Claude</li><li lang="en">Google Gemini</li><li lang="en">Llama</li><li lang="en">Mistral</li><li lang="en">Whisper</li><li lang="en">Hugging Face</li><li lang="en">PyTorch</li><li lang="en">TensorFlow</li><li lang="en">LangChain</li><li lang="en">LlamaIndex</li><li lang="en">pgvector</li><li lang="en">Pinecone</li><li lang="en">AWS Bedrock</li><li lang="en">Vertex AI</li></ul><div class="sec__note"><p>نختار النموذج بعد أن نفهم المهمة، لا قبل ذلك.</p></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="أسئلة-شائعة"><div class="wrap"><div class="sec__head"><h2 class="h2" id="أسئلة-شائعة">أسئلة شائعة</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="هل-يستطيع-الشات-بوت-الردّ-على-واتساب؟">هل يستطيع الشات بوت الردّ على واتساب؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>نعم. المساعد نفسه يردّ على واتساب وماسنجر وموقعك وعلى الهاتف، فيحصل العميل على الإجابة نفسها في كل مكان.</p></div></details><details class="c-qa__item"><summary><h3 id="هل-تبقى-بيانات-شركتنا-خاصة؟">هل تبقى بيانات شركتنا خاصة؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>يمكن تشغيل النظام على خوادمك أو على حسابك السحابي، وهو يحترم صلاحيات فريقك كما هي. ونتّفق معك على مكان حفظ البيانات قبل أن نبدأ أي شيء.</p></div></details><details class="c-qa__item"><summary><h3 id="هل-نحتاج-إلى-بيانات-كثيرة-لنبدأ؟">هل نحتاج إلى بيانات كثيرة لنبدأ؟</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>في الغالب لا. مساعد معلومات الشركة يكفيه ما لديك من مستندات. التوقّعات والنماذج المخصّصة فقط تحتاج إلى بيانات أقدم، ونراجع بياناتك أولًا.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">خدماتنا الأخرى</h2><a class="btn btn--ghost btn--sm" href="/ar/services/"><span>كل الخدمات</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><h3>تطوير المواقع <i aria-hidden="true">→</i></h3><p>مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</p></a></li><li style="--c:#4FD1C5"><a href="/ar/services/mobile-apps/"><h3>تطوير تطبيقات الموبايل <i aria-hidden="true">→</i></h3><p>تطبيقات آيفون وأندرويد باستخدام Flutter و React Native، من أول تصميم حتى النشر على المتاجر.</p></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><h3>تصميم الواجهات وتجربة المستخدم <i aria-hidden="true">→</i></h3><p>أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</p></a></li><li style="--c:#F0789E"><a href="/ar/services/digital-marketing/"><h3>التسويق الرقمي <i aria-hidden="true">→</i></h3><p>تحسين الظهور في جوجل وفي إجابات الذكاء الاصطناعي، وإعلانات جوجل وميتا، والسوشيال ميديا، وكل نتيجة مقيسة.</p></a></li><li style="--c:#E8C77E"><a href="/ar/services/data-analytics/"><h3>البيانات والتحليلات <i aria-hidden="true">→</i></h3><p>بيانات مترابطة، ولوحات واضحة، وإعداد GA4، وتقارير تلقائية، لتبني قراراتك على حقائق.</p></a></li><li style="--c:#A8D8FF"><a href="/ar/services/cloud-devops/"><h3>السحابة والتشغيل والصيانة <i aria-hidden="true">→</i></h3><p>استضافة على AWS، وتحديثات تلقائية، ومراقبة، وحماية، وباقات صيانة تبقيك متاحًا دائمًا.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">لنبدأ مشروعك.</h2>
       <p>أخبرنا بالمهمة التي تأخذ أكبر وقت من فريقك، وسنقول لك بصراحة هل الذكاء الاصطناعي هو الحل المناسب لها.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/ar/contact/?service=ai"><span>ابدأ مشروعك</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/ar/contact/?service=ai"><span>ابدأ مشروعك</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -252,6 +232,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

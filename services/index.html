@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -103,7 +106,7 @@
   <div class="menu__inner">
     <ol class="menu__list">
       <li><a href="/"><span class="mono">00</span>Home</a></li>
-      <li><a href="/services/"><span class="mono">01</span>Services</a></li>
+      <li><a href="/services/" aria-current="page"><span class="mono">01</span>Services</a></li>
       <li><a href="/services/ai/"><span class="mono">02</span>AI</a></li>
       <li><a href="/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
       <li><a href="/work/"><span class="mono">04</span>Work</a></li>
@@ -124,46 +127,45 @@
 
 <main id="main">
 <article class="doc doc--index" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span></nav>
-      <p class="kicker">Services</p>
-      <h1 class="h1">Seven services. <em>One team.</em></h1>
-      <p class="lede">Aurora Tech covers the whole life of a digital product with one team: strategy, design, development, AI, marketing and care after launch. Pick the service you need, or start from your problem below.</p>
-      
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span></nav>
+        <p class="kicker">Services</p>
+        <h1 class="h1">Seven services. <em>One team.</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech covers the whole life of a digital product with one team: strategy, design, development, AI, marketing and care after launch. Pick the service you need, or start from your problem below.</p>
+        
+        
+      </div>
+      <figure class="art" data-art="services" aria-hidden="true"><img src="/assets/art/services.svg?v=8b92deb416" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
-  <section class="wrap doc__list" aria-label="Services"><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">AI &amp; machine learning</span><span class="svc-list__text">Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</span><i aria-hidden="true">→</i></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">Mobile app development</span><span class="svc-list__text">iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><b aria-hidden="true">05</b><span class="svc-list__name">Digital marketing</span><span class="svc-list__text">SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">Data &amp; analytics</span><span class="svc-list__text">Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">Cloud, DevOps &amp; maintenance</span><span class="svc-list__text">Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</span><i aria-hidden="true">→</i></a></li></ul></section>
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#start-from-your-problem">Start from your problem</a></li><li><a href="#why-one-team-matters">Why one team matters</a></li><li><a href="#how-every-project-runs">How every project runs</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="start-from-your-problem">Start from your problem</h2>
-<div class="table"><table><thead><tr><th scope="col">If this sounds familiar</th><th scope="col">Start with</th></tr></thead><tbody><tr><th scope="row">We answer the same questions all day</th><td data-label="Start with"><a href="/services/ai/">AI &amp; machine learning</a></td></tr><tr><th scope="row">Our website is slow, old or hard to update</th><td data-label="Start with"><a href="/services/web-development/">Web development</a></td></tr><tr><th scope="row">Our customers come back often and want it on their phone</th><td data-label="Start with"><a href="/services/mobile-apps/">Mobile app development</a></td></tr><tr><th scope="row">People get lost in our product</th><td data-label="Start with"><a href="/services/ui-ux-design/">UI/UX &amp; product design</a></td></tr><tr><th scope="row">Nobody finds us, or ads cost too much</th><td data-label="Start with"><a href="/services/digital-marketing/">Digital marketing</a></td></tr><tr><th scope="row">Our reports don&#x27;t agree with each other</th><td data-label="Start with"><a href="/services/data-analytics/">Data &amp; analytics</a></td></tr><tr><th scope="row">We worry every time something goes offline</th><td data-label="Start with"><a href="/services/cloud-devops/">Cloud, DevOps &amp; maintenance</a></td></tr></tbody></table></div>
-<h2 id="why-one-team-matters">Why one team matters</h2>
-<p>Most companies sell you one piece and leave you to find the rest. The designer hands files to a developer who never met your customers, and the marketer arrives when the website is already finished. We plan those parts together. The people who design your product work with the people who build it and the people who will bring it visitors.</p>
-<p>You can also take one service on its own.</p>
-<h2 id="how-every-project-runs">How every project runs</h2>
-<ol><li><strong>Discover and plan.</strong> A free discovery call, then a written plan with a timeline and a price.</li><li><strong>Design.</strong> Every screen, tested with real people before we build.</li><li><strong>Build.</strong> Short cycles, with working progress to see every week.</li><li><strong>Launch and grow.</strong> Updates, marketing and support for as long as you need.</li></ol>
-<p>More answers about cost, time and working together are on our <a href="/faq/">questions page</a>.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
-    </div>
-  </div>
+  
+  <section class="wrap doc__list" aria-label="Services"><ul class="c-svc c-svc--7"><li style="--c:#8ED8BE"><a href="/services/ai/"><figure><img src="/assets/art/ai.svg?v=abbb7ff3d9" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>AI &amp; machine learning</h2><p>Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><figure><img src="/assets/art/web-development.svg?v=0d11bb1a29" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>Web development</h2><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><figure><img src="/assets/art/mobile-apps.svg?v=d2d82f1356" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>Mobile app development</h2><p>iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><figure><img src="/assets/art/ui-ux-design.svg?v=53f78870f2" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>UI/UX &amp; product design</h2><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><figure><img src="/assets/art/digital-marketing.svg?v=bde1e4dd19" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>Digital marketing</h2><p>SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><figure><img src="/assets/art/data-analytics.svg?v=2e8bc923d8" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>Data &amp; analytics</h2><p>Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><figure><img src="/assets/art/cloud-devops.svg?v=0b1ddcec24" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h2>Cloud, DevOps &amp; maintenance</h2><p>Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li></ul></section>
+<section class="sec sec--pick" aria-labelledby="start-from-your-problem"><div class="wrap"><div class="sec__head"><h2 class="h2" id="start-from-your-problem">Start from your problem</h2></div><div class="sec__body"><p class="c-pick__head">If this sounds familiar</p><ul class="c-pick"><li style="--c:#8ED8BE"><a href="/services/ai/"><span class="c-pick__q">We answer the same questions all day</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> AI &amp; machine learning <i aria-hidden="true">→</i></span></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><span class="c-pick__q">Our website is slow, old or hard to update</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> Web development <i aria-hidden="true">→</i></span></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><span class="c-pick__q">Our customers come back often and want it on their phone</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> Mobile app development <i aria-hidden="true">→</i></span></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><span class="c-pick__q">People get lost in our product</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> UI/UX &amp; product design <i aria-hidden="true">→</i></span></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><span class="c-pick__q">Nobody finds us, or ads cost too much</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> Digital marketing <i aria-hidden="true">→</i></span></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><span class="c-pick__q">Our reports don&#x27;t agree with each other</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> Data &amp; analytics <i aria-hidden="true">→</i></span></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><span class="c-pick__q">We worry every time something goes offline</span><span class="c-pick__a"><span class="c-pick__to">Start with</span> Cloud, DevOps &amp; maintenance <i aria-hidden="true">→</i></span></a></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="why-one-team-matters"><div class="wrap"><div class="sec__head"><h2 class="h2" id="why-one-team-matters">Why one team matters</h2></div><div class="sec__body"><div class="c-text"><p>Most companies sell you one piece and leave you to find the rest. The designer hands files to a developer who never met your customers, and the marketer arrives when the website is already finished. We plan those parts together. The people who design your product work with the people who build it and the people who will bring it visitors.</p>
+<p>You can also take one service on its own.</p></div></div></div></section>
+<section class="sec sec--flow" aria-labelledby="how-every-project-runs"><div class="wrap"><div class="sec__head"><h2 class="h2" id="how-every-project-runs">How every project runs</h2></div><div class="sec__body"><ol class="c-flow c-flow--4"><li><b aria-hidden="true">1</b><h3>Discover and plan</h3><p>A free discovery call, then a written plan with a timeline and a price.</p></li><li><b aria-hidden="true">2</b><h3>Design</h3><p>Every screen, tested with real people before we build.</p></li><li><b aria-hidden="true">3</b><h3>Build</h3><p>Short cycles, with working progress to see every week.</p></li><li><b aria-hidden="true">4</b><h3>Launch and grow</h3><p>Updates, marketing and support for as long as you need.</p></li></ol><div class="sec__note"><p>More answers about cost, time and working together are on our <a href="/faq/">questions page</a>.</p></div></div></div></section>
   
   
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Not sure where to begin? Describe the problem in your own words, and we&#x27;ll suggest the smallest useful first step.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -227,6 +229,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

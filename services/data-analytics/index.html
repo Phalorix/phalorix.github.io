@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -124,42 +127,31 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#E8C77E">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Data &amp; analytics</span></nav>
-      <p class="kicker">Service 06 · Data</p>
-      <h1 class="h1">Data and analytics that <em>answer your questions</em></h1>
-      <p class="lede">Aurora Tech brings scattered business numbers together into clear dashboards and automatic reports. We connect your tools, check that the data is right, and show you the few numbers that matter.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=data"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Data &amp; analytics</span></nav>
+        <p class="kicker">Service 06 · Data</p>
+        <h1 class="h1">Data and analytics that <em>answer your questions</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech brings scattered business numbers together into clear dashboards and automatic reports. We connect your tools, check that the data is right, and show you the few numbers that matter.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=data"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="data-analytics" aria-hidden="true"><img src="/assets/art/data-analytics.svg?v=2e8bc923d8" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#what-we-do">What we do</a></li><li><a href="#signs-your-data-needs-attention">Signs your data needs attention</a></li><li><a href="#why-numbers-from-google-and-meta-never-match">Why numbers from Google and Meta never match</a></li><li><a href="#custom-dashboard-or-snapplyze">Custom dashboard or Snapplyze?</a></li><li><a href="#common-questions">Common questions</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="what-we-do">What we do</h2>
-<ul><li><strong>Connect your data</strong>: website, store, ads, CRM, accounting and spreadsheets in one place.</li><li><strong>Dashboards</strong> built around business questions, not around whatever the tool can draw.</li><li><strong>GA4 and conversion tracking</strong>, set up and tested properly.</li><li><strong>Data quality checks</strong>, so a broken tag doesn&#x27;t look like a bad month.</li><li><strong>Automatic reports</strong> that arrive without anyone preparing them.</li><li><strong>Data warehouses</strong> for companies that have outgrown spreadsheets.</li></ul>
-<h2 id="signs-your-data-needs-attention">Signs your data needs attention</h2>
-<ul><li>Two tools show two different totals for the same week.</li><li>Someone spends every Monday copying numbers into a spreadsheet.</li><li>A number drops, and nobody can say whether it&#x27;s the business or the tracking.</li><li>The dashboard has forty charts, and no one opens it.</li></ul>
-<p>We wrote more about that last one in <a href="/blog/nobody-reads-the-dashboard/">Nobody Reads the Dashboard</a>.</p>
-<h2 id="why-numbers-from-google-and-meta-never-match">Why numbers from Google and Meta never match</h2>
-<p>Each platform counts in its own way. Meta can credit a sale to an ad someone only saw. GA4 works from the visits it recorded on your website, so it often misses that view. Neither is lying: they answer different questions. We help you choose one number for revenue and use the others for comparing campaigns.</p>
-<h2 id="custom-dashboard-or-snapplyze">Custom dashboard or Snapplyze?</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">Custom analytics project</th><th scope="col">Snapplyze</th></tr></thead><tbody><tr><th scope="row">Best for</th><td data-label="Custom analytics project">Several systems, special rules, larger teams</td><td data-label="Snapplyze">Founders, marketers and small shops without an analyst</td></tr><tr><th scope="row">You get</th><td data-label="Custom analytics project">Dashboards, pipelines and reports built for you</td><td data-label="Snapplyze">Answers in plain language, ready after you connect</td></tr><tr><th scope="row">Data sources today</th><td data-label="Custom analytics project">Whatever you use</td><td data-label="Snapplyze">Google Analytics 4 and Meta Ads</td></tr><tr><th scope="row">Cost</th><td data-label="Custom analytics project">Priced per project</td><td data-label="Snapplyze">Free to try for 14 days</td></tr></tbody></table></div>
-<h2 id="common-questions">Common questions</h2>
-<h3 id="we-only-have-spreadsheets-is-that-a-problem">We only have spreadsheets. Is that a problem?</h3>
-<p>No. Many projects start there. We clean them, connect them, and move you to something stronger only when it pays off.</p>
-<h3 id="can-you-fix-our-google-analytics-setup">Can you fix our Google Analytics setup?</h3>
-<p>Yes. We check what is recorded now, repair what is missing or counted twice, and test the important steps, such as purchases and form submissions.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Projects that used this service</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card post-card--big">
+<section class="sec sec--cards" aria-labelledby="what-we-do"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-do">What we do</h2></div><div class="sec__body"><ul class="c-cards c-cards--6"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8.5h10v3a5 5 0 0 1-10 0zM9.5 8.5v-5M14.5 8.5v-5"/><path class="ico__c" d="M12 16.5V19c0 1.5 1 2.5 2.5 2.5H19"/></svg><h3>Connect your data</h3><p>Website, store, ads, CRM, accounting and spreadsheets in one place.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17h17"/><path class="ico__c" d="M8.5 16.5v-5M12.5 16.5v-9M16.5 16.5v-3.5M20 16.5V5"/></svg><h3>Dashboards</h3><p>Built around business questions, not around whatever the tool can draw.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"/><path class="ico__c" d="M7.5 12a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0M12 12h.01M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg><h3>GA4 and conversion tracking</h3><p>Set up and tested properly.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H5v16h14V5h-3M8 3.5h8V7H8z"/><path class="ico__c" d="M8.5 13.5l2.5 2.5 4.5-5"/></svg><h3>Data quality checks</h3><p>So a broken tag doesn&#x27;t look like a bad month.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"/><path class="ico__c" d="M12 7v5l3.5 2.5"/></svg><h3>Automatic reports</h3><p>They arrive without anyone preparing them.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6c0-1.7 3.3-3 7.5-3s7.5 1.3 7.5 3-3.3 3-7.5 3-7.5-1.3-7.5-3zM4.5 6v12c0 1.7 3.3 3 7.5 3s7.5-1.3 7.5-3V6"/><path class="ico__c" d="M4.5 10c0 1.7 3.3 3 7.5 3s7.5-1.3 7.5-3M4.5 14c0 1.7 3.3 3 7.5 3s7.5-1.3 7.5-3"/></svg><h3>Data warehouses</h3><p>For companies that have outgrown spreadsheets.</p></li></ul></div></div></section>
+<section class="sec sec--checks sec--split" aria-labelledby="signs-your-data-needs-attention"><div class="wrap"><div class="sec__head"><h2 class="h2" id="signs-your-data-needs-attention">Signs your data needs attention</h2></div><div class="sec__body"><ul class="c-checks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Two tools show two different totals for the same week.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Someone spends every Monday copying numbers into a spreadsheet.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>A number drops, and nobody can say whether it&#x27;s the business or the tracking.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The dashboard has forty charts, and no one opens it.</span></li></ul><div class="sec__note"><p>We wrote more about that last one in <a href="/blog/nobody-reads-the-dashboard/">Nobody Reads the Dashboard</a>.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="why-numbers-from-google-and-meta-never-match"><div class="wrap"><div class="sec__head"><h2 class="h2" id="why-numbers-from-google-and-meta-never-match">Why numbers from Google and Meta never match</h2></div><div class="sec__body"><div class="c-text"><p>Each platform counts in its own way. Meta can credit a sale to an ad someone only saw. GA4 works from the visits it recorded on your website, so it often misses that view. Neither is lying: they answer different questions. We help you choose one number for revenue and use the others for comparing campaigns.</p></div></div></div></section>
+<section class="sec sec--table" aria-labelledby="custom-dashboard-or-snapplyze"><div class="wrap"><div class="sec__head"><h2 class="h2" id="custom-dashboard-or-snapplyze">Custom dashboard or Snapplyze?</h2></div><div class="sec__body"><div class="c-table c-table--3"><table><thead><tr><td></td><th scope="col">Custom analytics project</th><th scope="col">Snapplyze</th></tr></thead><tbody><tr><th scope="row">Best for</th><td data-label="Custom analytics project">Several systems, special rules, larger teams</td><td data-label="Snapplyze">Founders, marketers and small shops without an analyst</td></tr><tr><th scope="row">You get</th><td data-label="Custom analytics project">Dashboards, pipelines and reports built for you</td><td data-label="Snapplyze">Answers in plain language, ready after you connect</td></tr><tr><th scope="row">Data sources today</th><td data-label="Custom analytics project">Whatever you use</td><td data-label="Snapplyze">Google Analytics 4 and Meta Ads</td></tr><tr><th scope="row">Cost</th><td data-label="Custom analytics project">Priced per project</td><td data-label="Snapplyze">Free to try for 14 days</td></tr></tbody></table></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="common-questions"><div class="wrap"><div class="sec__head"><h2 class="h2" id="common-questions">Common questions</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="we-only-have-spreadsheets-is-that-a-problem">We only have spreadsheets. Is that a problem?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>No. Many projects start there. We clean them, connect them, and move you to something stronger only when it pays off.</p></div></details><details class="c-qa__item"><summary><h3 id="can-you-fix-our-google-analytics-setup">Can you fix our Google Analytics setup?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We check what is recorded now, repair what is missing or counted twice, and test the important steps, such as purchases and form submissions.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">Projects that used this service</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card post-card--big">
   <a class="post-card__link" href="/snapplyze/">
     <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 44rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -169,17 +161,22 @@
       <span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Our other services</h2></div><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">AI &amp; machine learning</span><span class="svc-list__text">Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</span><i aria-hidden="true">→</i></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">Mobile app development</span><span class="svc-list__text">iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><b aria-hidden="true">05</b><span class="svc-list__name">Digital marketing</span><span class="svc-list__text">SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">Cloud, DevOps &amp; maintenance</span><span class="svc-list__text">Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</span><i aria-hidden="true">→</i></a></li></ul></section>
+</article></div></div></div></section><section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">Our other services</h2><a class="btn btn--ghost btn--sm" href="/services/"><span>All services</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#8ED8BE"><a href="/services/ai/"><h3>AI &amp; machine learning <i aria-hidden="true">→</i></h3><p>Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</p></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><h3>Web development <i aria-hidden="true">→</i></h3><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><h3>Mobile app development <i aria-hidden="true">→</i></h3><p>iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</p></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><h3>UI/UX &amp; product design <i aria-hidden="true">→</i></h3><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><h3>Digital marketing <i aria-hidden="true">→</i></h3><p>SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</p></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><h3>Cloud, DevOps &amp; maintenance <i aria-hidden="true">→</i></h3><p>Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us the one question your reports never answer. We&#x27;ll start there.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/?service=data"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/?service=data"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -243,6 +240,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

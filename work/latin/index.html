@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/work/latin/#webpage","url":"https://auroratech.me/work/latin/","name":"Latin Case Study: An Illustrated Beauty Online Store | Aurora Tech","description":"How Aurora Tech designed and built Latin, an illustrated online store for a beauty brand, with flavour and texture options, customer accounts and checkout.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/work-latin.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/work/latin/#project"}},{"@type":"CreativeWork","@id":"https://auroratech.me/work/latin/#project","name":"Latin","description":"Latin is a beauty brand known for its lip gloss. Aurora Tech designed and built its online store, carrying the brand's chic, playful look into every step of shopping.","url":"https://auroratech.me/work/latin/","creator":{"@id":"https://auroratech.me/#org"},"inLanguage":"en","image":["https://auroratech.me/assets/work/latin/cover.webp","https://auroratech.me/assets/work/latin/2.webp","https://auroratech.me/assets/work/latin/3.webp"],"keywords":"Beauty, e-commerce, Web, UI/UX design and e-commerce development","sameAs":"https://latin-ten.vercel.app/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Our work","item":"https://auroratech.me/work/"},{"@type":"ListItem","position":3,"name":"Latin","item":"https://auroratech.me/work/latin/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/work/latin/#webpage","url":"https://auroratech.me/work/latin/","name":"Latin Case Study: An Illustrated Beauty Online Store | Aurora Tech","description":"How Aurora Tech designed and built Latin, an illustrated online store for a beauty brand, with flavour and texture options, customer accounts and checkout.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/work-latin.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/work/latin/#project"}},{"@type":"CreativeWork","@id":"https://auroratech.me/work/latin/#project","name":"Latin","description":"Latin is a beauty brand known for its lip gloss. Aurora Tech designed and built its online store, carrying the brand's chic, playful look into every step of shopping.","url":"https://auroratech.me/work/latin/","creator":{"@id":"https://auroratech.me/#org"},"inLanguage":"en","image":["https://auroratech.me/assets/work/latin/cover.webp","https://auroratech.me/assets/work/latin/2.webp","https://auroratech.me/assets/work/latin/3.webp"],"keywords":"Beauty, e-commerce, Web, UI/UX design and e-commerce development","sameAs":"https://latin-ten.vercel.app/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Our work","item":"https://auroratech.me/work/"},{"@type":"ListItem","position":3,"name":"Latin","item":"https://auroratech.me/work/latin/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-work">
 <a class="skip" href="#main">Skip to content</a>
@@ -124,34 +127,29 @@
 
 <main id="main">
 <article class="doc doc--work" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/work/">Our work</a><span aria-hidden="true">/</span><span aria-current="page">Latin</span></nav>
-      <p class="kicker">Case study · Beauty · Online store</p>
-      <h1 class="h1">Latin: <em>an online store as chic as the brand</em></h1>
-      <p class="lede">Latin is a beauty brand known for its lip gloss. Aurora Tech designed and built its online store, carrying the brand&#x27;s chic, playful look into every step of shopping.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="https://latin-ten.vercel.app/" target="_blank" rel="noopener"><span>Visit the live site ↗</span></a><a class="btn btn--ghost" href="/contact/"><span>Start a project</span></a></div>
+  <header class="head head--wide">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/work/">Our work</a><span aria-hidden="true">/</span><span aria-current="page">Latin</span></nav>
+        <p class="kicker">Case study · Beauty · Online store</p>
+        <h1 class="h1">Latin: <em>an online store as chic as the brand</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Latin is a beauty brand known for its lip gloss. Aurora Tech designed and built its online store, carrying the brand&#x27;s chic, playful look into every step of shopping.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="https://latin-ten.vercel.app/" target="_blank" rel="noopener"><span>Visit the live site ↗</span></a><a class="btn btn--ghost" href="/contact/"><span>Start a project</span></a></div>
+        
+      </div>
+      
     </div>
   </header>
   <figure class="doc__cover wrap"><img src="/assets/work/latin/cover.webp" srcset="/assets/work/latin/cover-m.webp 1000w, /assets/work/latin/cover.webp 1920w" sizes="(max-width: 1300px) 94vw, 76rem" alt="Latin store home page with a hand-drawn illustration and new lip gloss arrivals" width="1920" height="1016" fetchpriority="high"></figure>
+  <div class="wrap"><dl class="c-facts c-facts--3" aria-label="At a glance"><div><dt>Industry</dt><dd>Beauty, e-commerce</dd></div><div><dt>Platform</dt><dd>Web</dd></div><div><dt>Our work</dt><dd>UI/UX design and e-commerce development</dd></div></dl></div>
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      <div class="doc__facts"><h2>At a glance</h2><dl><div><dt>Industry</dt><dd>Beauty, e-commerce</dd></div><div><dt>Platform</dt><dd>Web</dd></div><div><dt>Our work</dt><dd>UI/UX design and e-commerce development</dd></div></dl></div>
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#the-idea">The idea</a></li><li><a href="#what-we-built">What we built</a></li><li><a href="#why-it-works-this-way">Why it works this way</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="the-idea">The idea</h2>
-<p>Beauty is bought with the eyes first. Latin already had a chic, playful identity, so the store had to feel like the brand, not like a template with its logo on top.</p>
-<h2 id="what-we-built">What we built</h2>
-<ul><li><strong>An illustrated storefront</strong> with categories for lip care, body care and candles.</li><li><strong>New arrivals, on-sale and full-collection</strong> sections.</li><li><strong>Product pages with real choices</strong>: flavour, texture and pigmentation, so every gloss can be made personal.</li><li><strong>Customer accounts, a cart and a clear checkout.</strong></li></ul>
-<h2 id="why-it-works-this-way">Why it works this way</h2>
-<p>The illustrations do the work that stock photos usually do, and they belong only to Latin. Options are shown as simple menus on one page, so personalising a product never feels like filling in a form.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
-    </div>
-  </div>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">A closer look</h2></div><div class="doc__gallery"><figure><img src="/assets/work/latin/2.webp" alt="Latin product page with flavour, texture and pigmentation options" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">Latin product page with flavour, texture and pigmentation options</figcaption></figure><figure><img src="/assets/work/latin/3.webp" alt="Latin checkout page with order details and payment method" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">Latin checkout page with order details and payment method</figcaption></figure></div></section>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Services behind this project</h2></div><ul class="svc-list"><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li></ul></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">More of our work</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--text sec--split" aria-labelledby="the-idea"><div class="wrap"><div class="sec__head"><h2 class="h2" id="the-idea">The idea</h2></div><div class="sec__body"><div class="c-text"><p>Beauty is bought with the eyes first. Latin already had a chic, playful identity, so the store had to feel like the brand, not like a template with its logo on top.</p></div></div></div></section>
+<section class="sec sec--rows sec--split" aria-labelledby="what-we-built"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-built">What we built</h2></div><div class="sec__body"><ul class="c-rows"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.7 0 2.1-1 1.7-2.2-.5-1.4.2-2.8 2-2.8H18c1.6 0 2.5-1 2.5-3 0-5-3.8-9-8.5-9z"/><path class="ico__c" d="M7 10a1 1 0 1 0 2 0a1 1 0 1 0 -2 0M11 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0M15 10a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/></svg><div><h3>An illustrated storefront</h3><p>Categories for lip care, body care and candles.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4h8L21 13.5 13.5 21 3.5 11.5z"/><path class="ico__c" d="M6.6 8.3a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"/></svg><div><h3>Sections for new arrivals, sales and the full collection</h3></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8M17 7h3M4 17h3M12 17h8"/><path class="ico__c" d="M12.2 7a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M7.2 17a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"/></svg><div><h3>Product pages with real choices</h3><p>Flavour, texture and pigmentation, so every gloss can be made personal.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path class="ico__c" d="M4.5 20.5c0-4 3.2-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/></svg><div><h3>Customer accounts, a cart and a clear checkout</h3></div></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="why-it-works-this-way"><div class="wrap"><div class="sec__head"><h2 class="h2" id="why-it-works-this-way">Why it works this way</h2></div><div class="sec__body"><div class="c-text"><p>The illustrations do the work that stock photos usually do, and they belong only to Latin. Options are shown as simple menus on one page, so personalising a product never feels like filling in a form.</p></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="screens"><div class="wrap"><div class="sec__head"><h2 class="h2" id="screens">A closer look</h2></div><div class="sec__body"><div class="doc__gallery"><figure><img src="/assets/work/latin/2.webp" alt="Latin product page with flavour, texture and pigmentation options" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">Latin product page with flavour, texture and pigmentation options</figcaption></figure><figure><img src="/assets/work/latin/3.webp" alt="Latin checkout page with order details and payment method" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">Latin checkout page with order details and payment method</figcaption></figure></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">Services behind this project</h2></div><div class="sec__body"><ul class="c-svc c-svc--2"><li style="--c:#7BA4F0"><a href="/services/web-development/"><figure><img src="/assets/art/web-development.svg?v=0d11bb1a29" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>Web development</h3><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><figure><img src="/assets/art/ui-ux-design.svg?v=53f78870f2" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>UI/UX &amp; product design</h3><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li></ul></div></div></section><section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">More of our work</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/work/physiorehab/">
     <figure class="post-card__img"><img src="/assets/work/physiorehab/cover-m.webp" srcset="/assets/work/physiorehab/cover-m.webp 1000w, /assets/work/physiorehab/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -183,17 +181,22 @@
       <span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section>
+</article></div></div></div></section>
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us what you want to build. We reply within one business day, and the first call is free.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -257,6 +260,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

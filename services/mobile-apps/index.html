@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/services/mobile-apps/#webpage","url":"https://auroratech.me/services/mobile-apps/","name":"Mobile App Development in Egypt: iOS & Android | Aurora Tech","description":"Aurora Tech builds iOS and Android apps with Flutter and React Native: design, development, payments, notifications and publishing on the app stores.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-mobile-apps-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/services/mobile-apps/#service"}},{"@type":"Service","@id":"https://auroratech.me/services/mobile-apps/#service","name":"Mobile app development","serviceType":"Mobile app development","description":"Aurora Tech builds iOS and Android apps with Flutter and React Native: design, development, payments, notifications and publishing on the app stores.","url":"https://auroratech.me/services/mobile-apps/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://auroratech.me/services/"},{"@type":"ListItem","position":3,"name":"Mobile app development","item":"https://auroratech.me/services/mobile-apps/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/services/mobile-apps/#webpage","url":"https://auroratech.me/services/mobile-apps/","name":"Mobile App Development in Egypt: iOS & Android | Aurora Tech","description":"Aurora Tech builds iOS and Android apps with Flutter and React Native: design, development, payments, notifications and publishing on the app stores.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-mobile-apps-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/services/mobile-apps/#service"}},{"@type":"Service","@id":"https://auroratech.me/services/mobile-apps/#service","name":"Mobile app development","serviceType":"Mobile app development","description":"Aurora Tech builds iOS and Android apps with Flutter and React Native: design, development, payments, notifications and publishing on the app stores.","url":"https://auroratech.me/services/mobile-apps/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://auroratech.me/services/"},{"@type":"ListItem","position":3,"name":"Mobile app development","item":"https://auroratech.me/services/mobile-apps/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-service">
 <a class="skip" href="#main">Skip to content</a>
@@ -124,64 +127,46 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#4FD1C5">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Mobile app development</span></nav>
-      <p class="kicker">Service 03 · Mobile apps</p>
-      <h1 class="h1">Mobile app development for <em>iPhone and Android</em></h1>
-      <p class="lede">Aurora Tech builds mobile apps for iPhone and Android, usually from one shared codebase in Flutter or React Native. We take care of the design, the development, the server behind it and the release on the App Store and Google Play.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=mobile"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Mobile app development</span></nav>
+        <p class="kicker">Service 03 · Mobile apps</p>
+        <h1 class="h1">Mobile app development for <em>iPhone and Android</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech builds mobile apps for iPhone and Android, usually from one shared codebase in Flutter or React Native. We take care of the design, the development, the server behind it and the release on the App Store and Google Play.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=mobile"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="mobile-apps" aria-hidden="true"><img src="/assets/art/mobile-apps.svg?v=d2d82f1356" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#what-s-included">What&#x27;s included</a></li><li><a href="#flutter-react-native-or-native">Flutter, React Native or native?</a></li><li><a href="#do-you-need-an-app-or-a-website">Do you need an app or a website?</a></li><li><a href="#apps-we-ve-built">Apps we&#x27;ve built</a></li><li><a href="#common-questions">Common questions</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="what-s-included">What&#x27;s included</h2>
-<ul><li><strong>Design first.</strong> You click through the whole app as a prototype before we write code.</li><li><strong>One team for app and server.</strong> Accounts, databases, admin panels and the connections between them.</li><li><strong>Payments and subscriptions</strong>, inside the app or through local and international providers.</li><li><strong>Notifications</strong> that people are glad to receive.</li><li><strong>Working offline</strong>, so a weak connection doesn&#x27;t lose anyone&#x27;s work.</li><li><strong>Release and updates</strong> on the App Store and Google Play.</li></ul>
-<h2 id="flutter-react-native-or-native">Flutter, React Native or native?</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">Flutter</th><th scope="col">React Native</th><th scope="col">Fully native</th></tr></thead><tbody><tr><th scope="row">Codebase</th><td data-label="Flutter">One for both phones</td><td data-label="React Native">One for both phones</td><td data-label="Fully native">Two separate ones</td></tr><tr><th scope="row">Strong at</th><td data-label="Flutter">Custom design that looks identical everywhere</td><td data-label="React Native">Teams that already use React on the web</td><td data-label="Fully native">Heavy use of one phone&#x27;s newest features</td></tr><tr><th scope="row">Time to launch on both</th><td data-label="Flutter">Shorter</td><td data-label="React Native">Shorter</td><td data-label="Fully native">Longer</td></tr></tbody></table></div>
-<p>For most business apps we recommend one shared codebase. You pay for each feature once, and both versions stay in step. We suggest native only when the app truly needs it, and we tell you why.</p>
-<h2 id="do-you-need-an-app-or-a-website">Do you need an app or a website?</h2>
-<p>An app makes sense when people come back often, when you need notifications, the camera or offline use, or when the app is the product itself. If customers visit once or twice a year, a fast <a href="/services/web-development/">website</a> usually gives you more for less. We&#x27;ll say so if that&#x27;s your case.</p>
-<h2 id="apps-we-ve-built">Apps we&#x27;ve built</h2>
-<ul><li><a href="/work/physiorehab/">PhysioRehab</a>: a clinic app where patients book by branch, doctor and time, follow their sessions and message their doctor.</li><li><strong>Curans</strong>: the app for a medical training platform, built from one Flutter codebase for iOS and Android. It includes real-time conversations with virtual patients, voice input and in-app subscriptions.</li></ul>
-<h2 id="common-questions">Common questions</h2>
-<h3 id="do-you-publish-the-app-for-us">Do you publish the app for us?</h3>
-<p>Yes. We prepare the store pages, screenshots and review details, and handle the submission to the App Store and Google Play.</p>
-<h3 id="can-the-app-work-in-arabic-and-english">Can the app work in Arabic and English?</h3>
-<p>Yes. We design both directions from the start, so the Arabic version feels made for Arabic rather than mirrored at the end.</p>
-<h3 id="what-happens-after-launch">What happens after launch?</h3>
-<p>Phones and app stores change every year, so apps need care. We offer ongoing updates, monitoring and support for as long as you need it.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Projects that used this service</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card post-card--big">
-  <a class="post-card__link" href="/work/physiorehab/">
-    <figure class="post-card__img"><img src="/assets/work/physiorehab/cover-m.webp" srcset="/assets/work/physiorehab/cover-m.webp 1000w, /assets/work/physiorehab/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 44rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
-    <div class="post-card__body">
-      <p class="post-card__meta mono"><span>Healthcare · Egypt</span></p>
-      <h3 class="post-card__title" lang="en">PhysioRehab</h3>
-      <p class="post-card__desc">A website and mobile app for a physical therapy clinic: booking, sessions and doctor chat.</p>
-      <span class="post-card__more mono">Read the case study <i aria-hidden="true">→</i></span>
-    </div>
-  </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Our other services</h2></div><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">AI &amp; machine learning</span><span class="svc-list__text">Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</span><i aria-hidden="true">→</i></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><b aria-hidden="true">05</b><span class="svc-list__name">Digital marketing</span><span class="svc-list__text">SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">Data &amp; analytics</span><span class="svc-list__text">Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">Cloud, DevOps &amp; maintenance</span><span class="svc-list__text">Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</span><i aria-hidden="true">→</i></a></li></ul></section>
+<section class="sec sec--cards" aria-labelledby="what-s-included"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-s-included">What&#x27;s included</h2></div><div class="sec__body"><ul class="c-cards c-cards--6"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l13 6-5.5 2L10.5 18z"/><path class="ico__c" d="M14 14l5.5 5.5"/></svg><h3>Design first</h3><p>You click through the whole app as a prototype before we write code.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 6c0-1.7 3.3-3 7.5-3s7.5 1.3 7.5 3-3.3 3-7.5 3-7.5-1.3-7.5-3zM4.5 6v12c0 1.7 3.3 3 7.5 3s7.5-1.3 7.5-3V6"/><path class="ico__c" d="M4.5 10c0 1.7 3.3 3 7.5 3s7.5-1.3 7.5-3M4.5 14c0 1.7 3.3 3 7.5 3s7.5-1.3 7.5-3"/></svg><h3>One team for app and server</h3><p>Accounts, databases, admin panels and the connections between them.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18v13H3z"/><path class="ico__c" d="M3 9.5h18M6.5 14.5h4"/></svg><h3>Payments and subscriptions</h3><p>Inside the app or through local and international providers.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V10.5a6 6 0 0 1 12 0v6l1.5 1.5h-15z"/><path class="ico__c" d="M10 20.5c.5.7 1.2 1 2 1s1.5-.3 2-1"/></svg><h3>Notifications</h3><p>The kind people are glad to receive.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a13 13 0 0 1 4-2.6M21 9a13 13 0 0 0-10-3.8M6.5 12.8a8 8 0 0 1 3-1.9M17.5 12.8c-.7-.7-1.5-1.2-2.3-1.6M10 16.3a3 3 0 0 1 4 0"/><path class="ico__c" d="M4.5 3.5l15 16M12 19.5h.01"/></svg><h3>Working offline</h3><p>So a weak connection doesn&#x27;t lose anyone&#x27;s work.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15v5h16v-5"/><path class="ico__c" d="M12 16V4M7.5 8.5L12 4l4.5 4.5"/></svg><h3>Release and updates</h3><p>On the App Store and Google Play.</p></li></ul></div></div></section>
+<section class="sec sec--table" aria-labelledby="flutter-react-native-or-native"><div class="wrap"><div class="sec__head"><h2 class="h2" id="flutter-react-native-or-native">Flutter, React Native or native?</h2></div><div class="sec__body"><div class="c-table c-table--4"><table><thead><tr><td></td><th scope="col">Flutter</th><th scope="col">React Native</th><th scope="col">Fully native</th></tr></thead><tbody><tr><th scope="row">Codebase</th><td data-label="Flutter">One for both phones</td><td data-label="React Native">One for both phones</td><td data-label="Fully native">Two separate ones</td></tr><tr><th scope="row">Strong at</th><td data-label="Flutter">Custom design that looks identical everywhere</td><td data-label="React Native">Teams that already use React on the web</td><td data-label="Fully native">Heavy use of one phone&#x27;s newest features</td></tr><tr><th scope="row">Time to launch on both</th><td data-label="Flutter">Shorter</td><td data-label="React Native">Shorter</td><td data-label="Fully native">Longer</td></tr></tbody></table></div><div class="sec__note"><p>For most business apps we recommend one shared codebase. You pay for each feature once, and both versions stay in step. We suggest native only when the app truly needs it, and we tell you why.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="do-you-need-an-app-or-a-website"><div class="wrap"><div class="sec__head"><h2 class="h2" id="do-you-need-an-app-or-a-website">Do you need an app or a website?</h2></div><div class="sec__body"><div class="c-text"><p>An app makes sense when people come back often, when you need notifications, the camera or offline use, or when the app is the product itself. If customers visit once or twice a year, a fast <a href="/services/web-development/">website</a> usually gives you more for less. We&#x27;ll say so if that&#x27;s your case.</p></div></div></div></section>
+<section class="sec sec--built" aria-labelledby="apps-we-ve-built"><div class="wrap"><div class="sec__head"><h2 class="h2" id="apps-we-ve-built">Apps we&#x27;ve built</h2></div><div class="sec__body"><ul class="c-built c-built--1-1"><li class="post-card"><a class="post-card__link" href="/work/physiorehab/"><figure class="post-card__img"><img src="/assets/work/physiorehab/cover-m.webp" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure><div class="post-card__body"><h3 class="post-card__title" lang="en">PhysioRehab</h3><p class="post-card__desc">A clinic app where patients book by branch, doctor and time, follow their sessions and message their doctor.</p><span class="post-card__more mono">Read the case study <i aria-hidden="true">→</i></span></div></a></li><li class="c-note"><h3 lang="en">Curans</h3><p>The app for a medical training platform, built from one Flutter codebase for iOS and Android. It includes real-time conversations with virtual patients, voice input and in-app subscriptions.</p></li></ul></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="common-questions"><div class="wrap"><div class="sec__head"><h2 class="h2" id="common-questions">Common questions</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="do-you-publish-the-app-for-us">Do you publish the app for us?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We prepare the store pages, screenshots and review details, and handle the submission to the App Store and Google Play.</p></div></details><details class="c-qa__item"><summary><h3 id="can-the-app-work-in-arabic-and-english">Can the app work in Arabic and English?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. We design both directions from the start, so the Arabic version feels made for Arabic rather than mirrored at the end.</p></div></details><details class="c-qa__item"><summary><h3 id="what-happens-after-launch">What happens after launch?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Phones and app stores change every year, so apps need care. We offer ongoing updates, monitoring and support for as long as you need it.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">Our other services</h2><a class="btn btn--ghost btn--sm" href="/services/"><span>All services</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#8ED8BE"><a href="/services/ai/"><h3>AI &amp; machine learning <i aria-hidden="true">→</i></h3><p>Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</p></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><h3>Web development <i aria-hidden="true">→</i></h3><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><h3>UI/UX &amp; product design <i aria-hidden="true">→</i></h3><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><h3>Digital marketing <i aria-hidden="true">→</i></h3><p>SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</p></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><h3>Data &amp; analytics <i aria-hidden="true">→</i></h3><p>Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</p></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><h3>Cloud, DevOps &amp; maintenance <i aria-hidden="true">→</i></h3><p>Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Describe your app in two sentences. That&#x27;s enough to start a useful conversation.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/?service=mobile"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/?service=mobile"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -245,6 +230,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512},"description":"Aurora Tech is an AI and software studio from Egypt. It designs and builds websites, online stores, mobile apps and AI systems for businesses in Egypt, the Gulf and beyond, and makes Snapplyze, an AI data analyst.","image":"https://auroratech.me/assets/og/home-en.jpg","email":"info@auroratech.me","telephone":"+201033573845","contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"info@auroratech.me","availableLanguage":["Arabic","English"],"telephone":"+201033573845"},{"@type":"ContactPoint","contactType":"sales","email":"info@auroratech.me","availableLanguage":["Arabic","English"],"telephone":"+201069965752"}],"address":{"@type":"PostalAddress","addressCountry":"EG"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Gulf countries"},{"@type":"Place","name":"Worldwide"}],"knowsLanguage":["ar","en"],"knowsAbout":["Artificial intelligence","Chatbots","AI agents","Retrieval-augmented generation","Web development","E-commerce","Mobile app development","User interface design","Digital marketing","Search engine optimization","Data analytics","Cloud computing"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Software, AI and growth services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/ai/#service","name":"AI & machine learning","description":"Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.","url":"https://auroratech.me/services/ai/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/web-development/#service","name":"Web development","description":"Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.","url":"https://auroratech.me/services/web-development/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/mobile-apps/#service","name":"Mobile app development","description":"iPhone and Android apps built with Flutter and React Native, from first design to the app stores.","url":"https://auroratech.me/services/mobile-apps/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/ui-ux-design/#service","name":"UI/UX & product design","description":"User research, prototypes, design systems and brand identity that make complex products feel simple.","url":"https://auroratech.me/services/ui-ux-design/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/digital-marketing/#service","name":"Digital marketing","description":"SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.","url":"https://auroratech.me/services/digital-marketing/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/data-analytics/#service","name":"Data & analytics","description":"Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.","url":"https://auroratech.me/services/data-analytics/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/cloud-devops/#service","name":"Cloud, DevOps & maintenance","description":"Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.","url":"https://auroratech.me/services/cloud-devops/"}}]},"sameAs":["https://www.linkedin.com/company/aurora-software-tech/","https://www.instagram.com/auroratech.me/","https://www.facebook.com/profile.php?id=61551227603812"]},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"AboutPage","@id":"https://auroratech.me/about/#webpage","url":"https://auroratech.me/about/","name":"About Aurora Tech: AI & Software Studio from Egypt","description":"Aurora Tech is an AI and software studio from Egypt. One team for strategy, design, web, mobile, AI, data and marketing, and the makers of Snapplyze.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/about-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"About us","item":"https://auroratech.me/about/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512},"description":"Aurora Tech is an AI and software studio from Egypt. It designs and builds websites, online stores, mobile apps and AI systems for businesses in Egypt, the Gulf and beyond, and makes Snapplyze, an AI data analyst.","image":"https://auroratech.me/assets/og/home-en.jpg","email":"info@auroratech.me","telephone":"+201033573845","contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"info@auroratech.me","availableLanguage":["Arabic","English"],"telephone":"+201033573845"},{"@type":"ContactPoint","contactType":"sales","email":"info@auroratech.me","availableLanguage":["Arabic","English"],"telephone":"+201069965752"}],"address":{"@type":"PostalAddress","addressCountry":"EG"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Gulf countries"},{"@type":"Place","name":"Worldwide"}],"knowsLanguage":["ar","en"],"knowsAbout":["Artificial intelligence","Chatbots","AI agents","Retrieval-augmented generation","Web development","E-commerce","Mobile app development","User interface design","Digital marketing","Search engine optimization","Data analytics","Cloud computing"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Software, AI and growth services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/ai/#service","name":"AI & machine learning","description":"Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.","url":"https://auroratech.me/services/ai/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/web-development/#service","name":"Web development","description":"Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.","url":"https://auroratech.me/services/web-development/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/mobile-apps/#service","name":"Mobile app development","description":"iPhone and Android apps built with Flutter and React Native, from first design to the app stores.","url":"https://auroratech.me/services/mobile-apps/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/ui-ux-design/#service","name":"UI/UX & product design","description":"User research, prototypes, design systems and brand identity that make complex products feel simple.","url":"https://auroratech.me/services/ui-ux-design/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/digital-marketing/#service","name":"Digital marketing","description":"SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.","url":"https://auroratech.me/services/digital-marketing/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/data-analytics/#service","name":"Data & analytics","description":"Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.","url":"https://auroratech.me/services/data-analytics/"}},{"@type":"Offer","itemOffered":{"@type":"Service","@id":"https://auroratech.me/services/cloud-devops/#service","name":"Cloud, DevOps & maintenance","description":"Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.","url":"https://auroratech.me/services/cloud-devops/"}}]},"sameAs":["https://www.linkedin.com/company/aurora-software-tech/","https://www.instagram.com/auroratech.me/","https://www.facebook.com/profile.php?id=61551227603812"]},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"AboutPage","@id":"https://auroratech.me/about/#webpage","url":"https://auroratech.me/about/","name":"About Aurora Tech: AI & Software Studio from Egypt","description":"Aurora Tech is an AI and software studio from Egypt. One team for strategy, design, web, mobile, AI, data and marketing, and the makers of Snapplyze.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/about-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"About us","item":"https://auroratech.me/about/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -107,7 +110,7 @@
       <li><a href="/services/ai/"><span class="mono">02</span>AI</a></li>
       <li><a href="/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
       <li><a href="/work/"><span class="mono">04</span>Work</a></li>
-      <li><a href="/about/"><span class="mono">05</span>About us</a></li>
+      <li><a href="/about/" aria-current="page"><span class="mono">05</span>About us</a></li>
       <li><a href="/blog/"><span class="mono">06</span>Blog</a></li>
       <li><a href="/faq/"><span class="mono">07</span>FAQ</a></li>
       <li><a href="/contact/"><span class="mono">08</span>Contact</a></li>
@@ -124,53 +127,49 @@
 
 <main id="main">
 <article class="doc doc--page" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About us</span></nav>
-      <p class="kicker">About Aurora Tech</p>
-      <h1 class="h1">An AI and software studio <em>from Egypt, for the world</em></h1>
-      <p class="lede">Aurora Tech is an AI and software studio from Egypt. We design and build websites, mobile apps and AI systems for businesses in Egypt, the Gulf and beyond, then help them grow.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/contact/"><span>Start a project</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About us</span></nav>
+        <p class="kicker">About Aurora Tech</p>
+        <h1 class="h1">An AI and software studio <em>from Egypt, for the world</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech is an AI and software studio from Egypt. We design and build websites, mobile apps and AI systems for businesses in Egypt, the Gulf and beyond, then help them grow.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/contact/"><span>Start a project</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="about" aria-hidden="true"><img src="/assets/art/about.svg?v=5e086fed56" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
+  <div class="wrap"><dl class="c-facts c-facts--8" aria-label="At a glance"><div><dt>Company</dt><dd>Aurora Tech</dd></div><div><dt>In Arabic</dt><dd>أورورا تك</dd></div><div><dt>Based in</dt><dd>Egypt</dd></div><div><dt>Works with</dt><dd>Clients in Egypt, the Gulf and worldwide</dd></div><div><dt>Languages</dt><dd>Arabic and English</dd></div><div><dt>Services</dt><dd>Seven, with one team</dd></div><div><dt>Own product</dt><dd>Snapplyze, AI data analyst</dd></div><div><dt>Email</dt><dd>info@auroratech.me</dd></div></dl></div>
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      <div class="doc__facts"><h2>At a glance</h2><dl><div><dt>Company</dt><dd>Aurora Tech</dd></div><div><dt>In Arabic</dt><dd>أورورا تك</dd></div><div><dt>Based in</dt><dd>Egypt</dd></div><div><dt>Works with</dt><dd>Clients in Egypt, the Gulf and worldwide</dd></div><div><dt>Languages</dt><dd>Arabic and English</dd></div><div><dt>Services</dt><dd>Seven, with one team</dd></div><div><dt>Own product</dt><dd>Snapplyze, AI data analyst</dd></div><div><dt>Email</dt><dd>info@auroratech.me</dd></div></dl></div>
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#what-we-do">What we do</a></li><li><a href="#our-mission-and-vision">Our mission and vision</a></li><li><a href="#what-we-value">What we value</a></li><li><a href="#how-we-work">How we work</a></li><li><a href="#why-the-loom">Why the loom?</a></li><li><a href="#see-our-work">See our work</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="what-we-do">What we do</h2>
-<p>We offer <a href="/services/">seven services</a> with one team: AI and machine learning, web development, mobile apps, UI/UX and product design, digital marketing, data and analytics, and cloud, DevOps and maintenance.</p>
+<section class="sec sec--text sec--split" aria-labelledby="what-we-do"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-do">What we do</h2></div><div class="sec__body"><div class="c-text"><p>We offer <a href="/services/">seven services</a> with one team: AI and machine learning, web development, mobile apps, UI/UX and product design, digital marketing, data and analytics, and cloud, DevOps and maintenance.</p>
 <p>Most companies sell you one piece and leave you to find the rest. With us, strategy, design, development, AI and marketing sit under one roof, so nothing gets lost between teams and every part of your product fits together.</p>
-<p>We also build our own product, <a href="/snapplyze/">Snapplyze</a>, an AI data analyst for businesses that have data but no analyst.</p>
-<h2 id="our-mission-and-vision">Our mission and vision</h2>
-<p><strong>Mission:</strong> to elevate businesses through digital transformation.</p>
-<p><strong>Vision:</strong> to become the most trusted and globally influential software company in the Middle East and beyond.</p>
-<h2 id="what-we-value">What we value</h2>
-<ul><li><strong>Honesty.</strong> We tell you what we know, what we don&#x27;t, and what it will really take.</li><li><strong>Effectiveness.</strong> We judge our work by what it changes for your business.</li><li><strong>Competence.</strong> Strong skills in design, engineering and AI, always kept current.</li><li><strong>Integrity.</strong> Your data, your code and your trust, handled with care.</li><li><strong>Accountability.</strong> Clear plans, visible progress, and we own the outcome.</li></ul>
-<h2 id="how-we-work">How we work</h2>
-<ol><li><strong>Discover and plan.</strong> We learn your goals, your users and your limits, then agree on a clear plan you can hold us to.</li><li><strong>Design.</strong> We design the structure, the user journey and every screen, and test them with real people before we build.</li><li><strong>Build.</strong> We work in short cycles and show you working progress every week.</li><li><strong>Launch and grow.</strong> We launch, then keep improving with updates, marketing and support for as long as you need.</li></ol>
-<h2 id="why-the-loom">Why the loom?</h2>
-<p>In 1804, Joseph-Marie Jacquard built a loom that followed instructions punched as holes into cards. Ada Lovelace saw that the same idea could work with numbers. We like that story: code and craft were connected from the very beginning. It&#x27;s why our website is woven from light.</p>
-<h2 id="see-our-work">See our work</h2>
-<p>Look through <a href="/work/">our projects</a>, or download the company portfolio in <a href="/assets/docs/Aurora-Tech-Portfolio-2026.pdf">English (PDF)</a> or <a href="/assets/docs/Aurora-Tech-Portfolio-2026-AR.pdf">Arabic (PDF)</a>.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
-    </div>
-  </div>
+<p>We also build our own product, <a href="/snapplyze/">Snapplyze</a>, an AI data analyst for businesses that have data but no analyst.</p></div></div></div></section>
+<section class="sec sec--pair sec--split" aria-labelledby="our-mission-and-vision"><div class="wrap"><div class="sec__head"><h2 class="h2" id="our-mission-and-vision">Our mission and vision</h2></div><div class="sec__body"><div class="c-pair"><div><h3>Mission</h3><p>To elevate businesses through digital transformation.</p></div><div><h3>Vision</h3><p>To become the most trusted and globally influential software company in the Middle East and beyond.</p></div></div></div></div></section>
+<section class="sec sec--cards" aria-labelledby="what-we-value"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-value">What we value</h2></div><div class="sec__body"><ul class="c-cards c-cards--5"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12C5 7.7 8.3 5.5 12 5.5s7 2.2 9.5 6.5c-2.5 4.3-5.8 6.5-9.5 6.5S5 16.3 2.5 12z"/><path class="ico__c" d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/></svg><h3>Honesty</h3><p>We tell you what we know, what we don&#x27;t, and what it will really take.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"/><path class="ico__c" d="M7.5 12a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0M12 12h.01M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg><h3>Effectiveness</h3><p>We judge our work by what it changes for your business.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4c.7 4.5 2.5 6.3 7 7-4.5.7-6.3 2.5-7 7-.7-4.5-2.5-6.3-7-7 4.5-.7 6.3-2.5 7-7z"/><path class="ico__c" d="M18.5 15.5c.3 2 1 2.7 3 3-2 .3-2.7 1-3 3-.3-2-1-2.7-3-3 2-.3 2.7-1 3-3z"/></svg><h3>Competence</h3><p>Strong skills in design, engineering and AI, always kept current.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10.5h14V21H5z"/><path class="ico__c" d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg><h3>Integrity</h3><p>Your data, your code and your trust, handled with care.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5H5v16h14V5h-3M8 3.5h8V7H8z"/><path class="ico__c" d="M8.5 13.5l2.5 2.5 4.5-5"/></svg><h3>Accountability</h3><p>Clear plans, visible progress, and we own the outcome.</p></li></ul></div></div></section>
+<section class="sec sec--flow" aria-labelledby="how-we-work"><div class="wrap"><div class="sec__head"><h2 class="h2" id="how-we-work">How we work</h2></div><div class="sec__body"><ol class="c-flow c-flow--4"><li><b aria-hidden="true">1</b><h3>Discover and plan</h3><p>We learn your goals, your users and your limits, then agree on a clear plan you can hold us to.</p></li><li><b aria-hidden="true">2</b><h3>Design</h3><p>We design the structure, the user journey and every screen, and test them with real people before we build.</p></li><li><b aria-hidden="true">3</b><h3>Build</h3><p>We work in short cycles and show you working progress every week.</p></li><li><b aria-hidden="true">4</b><h3>Launch and grow</h3><p>We launch, then keep improving with updates, marketing and support for as long as you need.</p></li></ol></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="why-the-loom"><div class="wrap"><div class="sec__head"><h2 class="h2" id="why-the-loom">Why the loom?</h2></div><div class="sec__body"><div class="c-text"><p>In 1804, Joseph-Marie Jacquard built a loom that followed instructions punched as holes into cards. Ada Lovelace saw that the same idea could work with numbers. We like that story: code and craft were connected from the very beginning. It&#x27;s why our website is woven from light.</p></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="see-our-work"><div class="wrap"><div class="sec__head"><h2 class="h2" id="see-our-work">See our work</h2></div><div class="sec__body"><div class="c-text"><p>Look through <a href="/work/">our projects</a>, or download the company portfolio in <a href="/assets/docs/Aurora-Tech-Portfolio-2026.pdf">English (PDF)</a> or <a href="/assets/docs/Aurora-Tech-Portfolio-2026-AR.pdf">Arabic (PDF)</a>.</p></div></div></div></section>
   
   
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us what you want to build. We reply within one business day, and the first call is free.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -234,6 +233,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

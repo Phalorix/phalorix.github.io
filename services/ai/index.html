@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -104,7 +107,7 @@
     <ol class="menu__list">
       <li><a href="/"><span class="mono">00</span>Home</a></li>
       <li><a href="/services/"><span class="mono">01</span>Services</a></li>
-      <li><a href="/services/ai/"><span class="mono">02</span>AI</a></li>
+      <li><a href="/services/ai/" aria-current="page"><span class="mono">02</span>AI</a></li>
       <li><a href="/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
       <li><a href="/work/"><span class="mono">04</span>Work</a></li>
       <li><a href="/about/"><span class="mono">05</span>About us</a></li>
@@ -124,71 +127,48 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">AI &amp; machine learning</span></nav>
-      <p class="kicker">Service 01 · Artificial intelligence</p>
-      <h1 class="h1">AI development for businesses: <em>chatbots, assistants and agents</em></h1>
-      <p class="lede">Aurora Tech is an AI development studio from Egypt. We build chatbots that answer your customers, assistants that know your company&#x27;s documents, and agents that finish whole tasks, all in Arabic and English.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=ai"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">AI &amp; machine learning</span></nav>
+        <p class="kicker">Service 01 · Artificial intelligence</p>
+        <h1 class="h1">AI development for businesses: <em>chatbots, assistants and agents</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech is an AI development studio from Egypt. We build chatbots that answer your customers, assistants that know your company&#x27;s documents, and agents that finish whole tasks, all in Arabic and English.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=ai"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="ai" aria-hidden="true"><img src="/assets/art/ai.svg?v=abbb7ff3d9" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#what-we-build">What we build</a></li><li><a href="#chatbot-assistant-or-agent-which-one-do-you-need">Chatbot, assistant or agent: which one do you need?</a></li><li><a href="#how-we-keep-ai-reliable">How we keep AI reliable</a></li><li><a href="#arabic-that-sounds-like-arabic">Arabic that sounds like Arabic</a></li><li><a href="#ai-we-ve-already-built">AI we&#x27;ve already built</a></li><li><a href="#tools-we-use">Tools we use</a></li><li><a href="#common-questions">Common questions</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="what-we-build">What we build</h2>
-<p>We work across 14 kinds of AI, and most projects start with one of these three:</p>
-<ul><li><strong>Chatbots for your customers.</strong> They answer on your website, WhatsApp, Messenger or by phone. They learn from your own information, pass difficult questions to a person, and show you what people keep asking.</li><li><strong>Knowledge assistants for your team.</strong> Ask about a policy, a contract, a customer or a ticket and get an answer in seconds. Everyone sees only what they are allowed to see.</li><li><strong>AI agents that act.</strong> They sort support tickets, qualify leads, match invoices and write reports, using the tools you already have. A person approves anything important.</li></ul>
-<p>We also build document and invoice reading (OCR), voice assistants and speech to text, image recognition, sales and demand forecasting, recommendations, and custom or fine-tuned models.</p>
-<h2 id="chatbot-assistant-or-agent-which-one-do-you-need">Chatbot, assistant or agent: which one do you need?</h2>
-<div class="table"><table><thead><tr><td></td><th scope="col">Best for</th><th scope="col">What it uses</th><th scope="col">Who checks it</th></tr></thead><tbody><tr><th scope="row">Customer chatbot</th><td data-label="Best for">The same questions, asked many times a day</td><td data-label="What it uses">Your website, FAQs, products and policies</td><td data-label="Who checks it">Hands over to your team when unsure</td></tr><tr><th scope="row">Knowledge assistant</th><td data-label="Best for">Staff searching through files and systems</td><td data-label="What it uses">Documents, tickets and databases (RAG)</td><td data-label="Who checks it">The answer links back to its source</td></tr><tr><th scope="row">AI agent</th><td data-label="Best for">Repeated work with clear steps</td><td data-label="What it uses">Your CRM, email, ERP and other tools</td><td data-label="Who checks it">A person approves important actions</td></tr></tbody></table></div>
-<p>If you&#x27;re not sure, start with the smallest one that removes a real daily annoyance. It&#x27;s easier to trust, easier to measure, and it teaches you what to automate next.</p>
-<h2 id="how-we-keep-ai-reliable">How we keep AI reliable</h2>
-<p>Language models can sound certain and still be wrong. So we design for that from the first day:</p>
-<ul><li>Answers are based on your own content, not on the model&#x27;s memory.</li><li>We test with real questions from your business before anyone else sees it.</li><li>The assistant says &quot;I don&#x27;t know&quot; and calls a person when it should.</li><li>Agents keep a full activity log, so you can see what was done and why.</li><li>It can run privately, on your own servers or your own cloud account.</li></ul>
-<h2 id="arabic-that-sounds-like-arabic">Arabic that sounds like Arabic</h2>
-<p>Many AI products treat Arabic as an afterthought. We build in Arabic and English from the start: how people really write, right-to-left layouts, and names and numbers that mix both languages in one sentence.</p>
-<h2 id="ai-we-ve-already-built">AI we&#x27;ve already built</h2>
-<ul><li><a href="/snapplyze/">Snapplyze</a>, our own product: an AI data analyst that explains your numbers in plain language. You can try it free for 14 days.</li><li><strong>Learnify.ai</strong>, an AI-powered learning platform for universities.</li><li><strong>Curans</strong>, a medical training app where students interview virtual patients by voice, with in-app transcription and AI-generated medical images.</li></ul>
-<h2 id="tools-we-use">Tools we use</h2>
-<p>OpenAI, Anthropic Claude, Google Gemini, Llama, Mistral, Whisper, Hugging Face, PyTorch, TensorFlow, LangChain, LlamaIndex, pgvector, Pinecone, AWS Bedrock and Vertex AI. We choose the model after we understand the job, not before.</p>
-<h2 id="common-questions">Common questions</h2>
-<h3 id="can-the-chatbot-answer-on-whatsapp">Can the chatbot answer on WhatsApp?</h3>
-<p>Yes. The same assistant can answer on WhatsApp, Messenger, your website and by phone, so customers get the same answer everywhere.</p>
-<h3 id="will-our-company-data-stay-private">Will our company data stay private?</h3>
-<p>It can run on your own servers or in your own cloud account, and it respects the access rights your team already has. We agree on where data is stored before building anything.</p>
-<h3 id="do-we-need-a-lot-of-data-to-start">Do we need a lot of data to start?</h3>
-<p>Usually not. A knowledge assistant needs the documents you already have. Only forecasting and custom models need a longer history, and we check yours first.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Projects that used this service</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card post-card--big">
-  <a class="post-card__link" href="/snapplyze/">
-    <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 44rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
-    <div class="post-card__body">
-      <p class="post-card__meta mono"><span>14-day free trial</span></p>
-      <h3 class="post-card__title" lang="en">Snapplyze</h3>
-      <p class="post-card__desc">Your personal AI data analyst: connect your data, ask in plain words, get an answer and a next step.</p>
-      <span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span>
-    </div>
-  </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Our other services</h2></div><ul class="svc-list"><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">Mobile app development</span><span class="svc-list__text">iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><b aria-hidden="true">05</b><span class="svc-list__name">Digital marketing</span><span class="svc-list__text">SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">Data &amp; analytics</span><span class="svc-list__text">Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</span><i aria-hidden="true">→</i></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><b aria-hidden="true">07</b><span class="svc-list__name">Cloud, DevOps &amp; maintenance</span><span class="svc-list__text">Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</span><i aria-hidden="true">→</i></a></li></ul></section>
+<section class="sec sec--cards" aria-labelledby="what-we-build"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-build">What we build</h2><div class="sec__intro"><p>We work across 14 kinds of AI, and most projects start with one of these three:</p></div></div><div class="sec__body"><ul class="c-cards c-cards--3"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h16v10.5h-8l-4.5 4v-4H4z"/><path class="ico__c" d="M8 9.2h8M8 12.3h5"/></svg><h3>Chatbots for your customers</h3><p>They answer on your website, WhatsApp, Messenger or by phone. They learn from your own information, pass difficult questions to a person, and show you what people keep asking.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5c-2-1.6-5-2-8-2v13c3 0 6 .4 8 2 2-1.6 5-2 8-2v-13c-3 0-6 .4-8 2z"/><path class="ico__c" d="M12 6.5v13M7 8.5c1 .1 1.7.3 2.5.6M7 11.6c1 .1 1.7.3 2.5.6"/></svg><h3>Knowledge assistants for your team</h3><p>Ask about a policy, a contract, a customer or a ticket and get an answer in seconds. Everyone sees only what they are allowed to see.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h14v10H5zM2.5 12.5v3M21.5 12.5v3"/><path class="ico__c" d="M12 9V5.5M10.7 4.2a1.3 1.3 0 1 0 2.6 0a1.3 1.3 0 1 0 -2.6 0M8.4 13.2a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0M13.799999999999999 13.2a0.9 0.9 0 1 0 1.8 0a0.9 0.9 0 1 0 -1.8 0M9.5 16.3h5"/></svg><h3>AI agents that act</h3><p>They sort support tickets, qualify leads, match invoices and write reports, using the tools you already have. A person approves anything important.</p></li></ul><div class="sec__note"><p>We also build document and invoice reading (OCR), voice assistants and speech to text, image recognition, sales and demand forecasting, recommendations, and custom or fine-tuned models.</p></div></div></div></section>
+<section class="sec sec--table" aria-labelledby="chatbot-assistant-or-agent-which-one-do-you-need"><div class="wrap"><div class="sec__head"><h2 class="h2" id="chatbot-assistant-or-agent-which-one-do-you-need">Chatbot, assistant or agent: which one do you need?</h2></div><div class="sec__body"><div class="c-table c-table--4"><table><thead><tr><td></td><th scope="col">Best for</th><th scope="col">What it uses</th><th scope="col">Who checks it</th></tr></thead><tbody><tr><th scope="row">Customer chatbot</th><td data-label="Best for">The same questions, asked many times a day</td><td data-label="What it uses">Your website, FAQs, products and policies</td><td data-label="Who checks it">Hands over to your team when unsure</td></tr><tr><th scope="row">Knowledge assistant</th><td data-label="Best for">Staff searching through files and systems</td><td data-label="What it uses">Documents, tickets and databases (RAG)</td><td data-label="Who checks it">The answer links back to its source</td></tr><tr><th scope="row">AI agent</th><td data-label="Best for">Repeated work with clear steps</td><td data-label="What it uses">Your CRM, email, ERP and other tools</td><td data-label="Who checks it">A person approves important actions</td></tr></tbody></table></div><div class="sec__note"><p>If you&#x27;re not sure, start with the smallest one that removes a real daily annoyance. It&#x27;s easier to trust, easier to measure, and it teaches you what to automate next.</p></div></div></div></section>
+<section class="sec sec--checks sec--split" aria-labelledby="how-we-keep-ai-reliable"><div class="wrap"><div class="sec__head"><h2 class="h2" id="how-we-keep-ai-reliable">How we keep AI reliable</h2><div class="sec__intro"><p>Language models can sound certain and still be wrong. So we design for that from the first day:</p></div></div><div class="sec__body"><ul class="c-checks"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Answers are based on your own content, not on the model&#x27;s memory.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>We test with real questions from your business before anyone else sees it.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>The assistant says &quot;I don&#x27;t know&quot; and calls a person when it should.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Agents keep a full activity log, so you can see what was done and why.</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="ico__c" d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>It can run privately, on your own servers or your own cloud account.</span></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="arabic-that-sounds-like-arabic"><div class="wrap"><div class="sec__head"><h2 class="h2" id="arabic-that-sounds-like-arabic">Arabic that sounds like Arabic</h2></div><div class="sec__body"><div class="c-text"><p>Many AI products treat Arabic as an afterthought. We build in Arabic and English from the start: how people really write, right-to-left layouts, and names and numbers that mix both languages in one sentence.</p></div></div></div></section>
+<section class="sec sec--built" aria-labelledby="ai-we-ve-already-built"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ai-we-ve-already-built">AI we&#x27;ve already built</h2></div><div class="sec__body"><ul class="c-built c-built--1-2"><li class="post-card"><a class="post-card__link" href="/snapplyze/"><figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure><div class="post-card__body"><h3 class="post-card__title" lang="en">Snapplyze</h3><p class="post-card__desc">Our own product: an AI data analyst that explains your numbers in plain language. You can try it free for 14 days.</p><span class="post-card__more mono">Read more <i aria-hidden="true">→</i></span></div></a></li><li class="c-note"><h3 lang="en">Learnify.ai</h3><p>An AI-powered learning platform for universities.</p></li><li class="c-note"><h3 lang="en">Curans</h3><p>A medical training app where students interview virtual patients by voice, with in-app transcription and AI-generated medical images.</p></li></ul></div></div></section>
+<section class="sec sec--chips sec--split" aria-labelledby="tools-we-use"><div class="wrap"><div class="sec__head"><h2 class="h2" id="tools-we-use">Tools we use</h2></div><div class="sec__body"><ul class="c-chips"><li lang="en">OpenAI</li><li lang="en">Anthropic Claude</li><li lang="en">Google Gemini</li><li lang="en">Llama</li><li lang="en">Mistral</li><li lang="en">Whisper</li><li lang="en">Hugging Face</li><li lang="en">PyTorch</li><li lang="en">TensorFlow</li><li lang="en">LangChain</li><li lang="en">LlamaIndex</li><li lang="en">pgvector</li><li lang="en">Pinecone</li><li lang="en">AWS Bedrock</li><li lang="en">Vertex AI</li></ul><div class="sec__note"><p>We choose the model after we understand the job, not before.</p></div></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="common-questions"><div class="wrap"><div class="sec__head"><h2 class="h2" id="common-questions">Common questions</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="can-the-chatbot-answer-on-whatsapp">Can the chatbot answer on WhatsApp?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes. The same assistant can answer on WhatsApp, Messenger, your website and by phone, so customers get the same answer everywhere.</p></div></details><details class="c-qa__item"><summary><h3 id="will-our-company-data-stay-private">Will our company data stay private?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>It can run on your own servers or in your own cloud account, and it respects the access rights your team already has. We agree on where data is stored before building anything.</p></div></details><details class="c-qa__item"><summary><h3 id="do-we-need-a-lot-of-data-to-start">Do we need a lot of data to start?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Usually not. A knowledge assistant needs the documents you already have. Only forecasting and custom models need a longer history, and we check yours first.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">Our other services</h2><a class="btn btn--ghost btn--sm" href="/services/"><span>All services</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#7BA4F0"><a href="/services/web-development/"><h3>Web development <i aria-hidden="true">→</i></h3><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><h3>Mobile app development <i aria-hidden="true">→</i></h3><p>iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</p></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><h3>UI/UX &amp; product design <i aria-hidden="true">→</i></h3><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><h3>Digital marketing <i aria-hidden="true">→</i></h3><p>SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</p></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><h3>Data &amp; analytics <i aria-hidden="true">→</i></h3><p>Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</p></a></li><li style="--c:#A8D8FF"><a href="/services/cloud-devops/"><h3>Cloud, DevOps &amp; maintenance <i aria-hidden="true">→</i></h3><p>Hosting on AWS, automatic releases, monitoring, security and maintenance plans that keep you online.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us which task takes your team the most time. We&#x27;ll tell you honestly whether AI is the right tool for it.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/?service=ai"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/?service=ai"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -252,6 +232,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

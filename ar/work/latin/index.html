@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/ar/work/latin/#webpage","url":"https://auroratech.me/ar/work/latin/","name":"Latin: متجر إلكتروني مرسوم لعلامة تجميل | أورورا تك","description":"كيف صمّمت أورورا تك وطوّرت متجر Latin لعلامة تجميل: واجهة مرسومة، وخيارات للنكهة والقوام، وحسابات عملاء، وخطوات دفع واضحة.","inLanguage":"ar","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/work-latin.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/ar/work/latin/#project"}},{"@type":"CreativeWork","@id":"https://auroratech.me/ar/work/latin/#project","name":"Latin","description":"Latin علامة تجميل تشتهر بملمّع الشفاه. صمّمت أورورا تك متجرها الإلكتروني وطوّرته، لينقل شكلها الأنيق والمرح إلى كل خطوة من خطوات التسوّق.","url":"https://auroratech.me/ar/work/latin/","creator":{"@id":"https://auroratech.me/#org"},"inLanguage":"ar","image":["https://auroratech.me/assets/work/latin/cover.webp","https://auroratech.me/assets/work/latin/2.webp","https://auroratech.me/assets/work/latin/3.webp"],"keywords":"تجميل، تجارة إلكترونية, ويب, تصميم الواجهات وتطوير المتجر","sameAs":"https://latin-ten.vercel.app/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://auroratech.me/ar/"},{"@type":"ListItem","position":2,"name":"أعمالنا","item":"https://auroratech.me/ar/work/"},{"@type":"ListItem","position":3,"name":"Latin","item":"https://auroratech.me/ar/work/latin/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/ar/work/latin/#webpage","url":"https://auroratech.me/ar/work/latin/","name":"Latin: متجر إلكتروني مرسوم لعلامة تجميل | أورورا تك","description":"كيف صمّمت أورورا تك وطوّرت متجر Latin لعلامة تجميل: واجهة مرسومة، وخيارات للنكهة والقوام، وحسابات عملاء، وخطوات دفع واضحة.","inLanguage":"ar","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/work-latin.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/ar/work/latin/#project"}},{"@type":"CreativeWork","@id":"https://auroratech.me/ar/work/latin/#project","name":"Latin","description":"Latin علامة تجميل تشتهر بملمّع الشفاه. صمّمت أورورا تك متجرها الإلكتروني وطوّرته، لينقل شكلها الأنيق والمرح إلى كل خطوة من خطوات التسوّق.","url":"https://auroratech.me/ar/work/latin/","creator":{"@id":"https://auroratech.me/#org"},"inLanguage":"ar","image":["https://auroratech.me/assets/work/latin/cover.webp","https://auroratech.me/assets/work/latin/2.webp","https://auroratech.me/assets/work/latin/3.webp"],"keywords":"تجميل، تجارة إلكترونية, ويب, تصميم الواجهات وتطوير المتجر","sameAs":"https://latin-ten.vercel.app/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://auroratech.me/ar/"},{"@type":"ListItem","position":2,"name":"أعمالنا","item":"https://auroratech.me/ar/work/"},{"@type":"ListItem","position":3,"name":"Latin","item":"https://auroratech.me/ar/work/latin/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-work">
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -124,34 +127,29 @@
 
 <main id="main">
 <article class="doc doc--work" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/work/">أعمالنا</a><span aria-hidden="true">/</span><span aria-current="page">Latin</span></nav>
-      <p class="kicker">دراسة حالة · تجميل · متجر إلكتروني</p>
-      <h1 class="h1">Latin: <em>متجر إلكتروني بأناقة العلامة نفسها</em></h1>
-      <p class="lede">Latin علامة تجميل تشتهر بملمّع الشفاه. صمّمت أورورا تك متجرها الإلكتروني وطوّرته، لينقل شكلها الأنيق والمرح إلى كل خطوة من خطوات التسوّق.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="https://latin-ten.vercel.app/" target="_blank" rel="noopener"><span>زيارة الموقع ↗</span></a><a class="btn btn--ghost" href="/ar/contact/"><span>ابدأ مشروعك</span></a></div>
+  <header class="head head--wide">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><a href="/ar/work/">أعمالنا</a><span aria-hidden="true">/</span><span aria-current="page">Latin</span></nav>
+        <p class="kicker">دراسة حالة · تجميل · متجر إلكتروني</p>
+        <h1 class="h1">Latin: <em>متجر إلكتروني بأناقة العلامة نفسها</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Latin علامة تجميل تشتهر بملمّع الشفاه. صمّمت أورورا تك متجرها الإلكتروني وطوّرته، لينقل شكلها الأنيق والمرح إلى كل خطوة من خطوات التسوّق.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="https://latin-ten.vercel.app/" target="_blank" rel="noopener"><span>زيارة الموقع ↗</span></a><a class="btn btn--ghost" href="/ar/contact/"><span>ابدأ مشروعك</span></a></div>
+        
+      </div>
+      
     </div>
   </header>
   <figure class="doc__cover wrap"><img src="/assets/work/latin/cover.webp" srcset="/assets/work/latin/cover-m.webp 1000w, /assets/work/latin/cover.webp 1920w" sizes="(max-width: 1300px) 94vw, 76rem" alt="الصفحة الرئيسية لمتجر Latin برسمة يدوية وأحدث منتجات ملمّع الشفاه" width="1920" height="1016" fetchpriority="high"></figure>
+  <div class="wrap"><dl class="c-facts c-facts--3" aria-label="نظرة سريعة"><div><dt>المجال</dt><dd>تجميل، تجارة إلكترونية</dd></div><div><dt>المنصة</dt><dd>ويب</dd></div><div><dt>دورنا</dt><dd>تصميم الواجهات وتطوير المتجر</dd></div></dl></div>
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      <div class="doc__facts"><h2>نظرة سريعة</h2><dl><div><dt>المجال</dt><dd>تجميل، تجارة إلكترونية</dd></div><div><dt>المنصة</dt><dd>ويب</dd></div><div><dt>دورنا</dt><dd>تصميم الواجهات وتطوير المتجر</dd></div></dl></div>
-      <nav class="post__toc" aria-label="في هذه الصفحة"><p class="post__toc-h">في هذه الصفحة</p><ol><li><a href="#الفكرة">الفكرة</a></li><li><a href="#ماذا-بنينا؟">ماذا بنينا؟</a></li><li><a href="#لماذا-صُمّم-بهذه-الطريقة؟">لماذا صُمّم بهذه الطريقة؟</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="الفكرة">الفكرة</h2>
-<p>يشتري الناس منتجات التجميل بأعينهم أولًا. وكانت لدى Latin بالفعل هوية أنيقة ومرحة، فكان لا بدّ أن يشبه المتجر العلامة، لا أن يكون قالبًا جاهزًا وضعنا فوقه شعارها.</p>
-<h2 id="ماذا-بنينا؟">ماذا بنينا؟</h2>
-<ul><li><strong>واجهة مرسومة</strong> بأقسام للعناية بالشفاه والجسم والشموع.</li><li><strong>أقسام لأحدث المنتجات والعروض والمجموعة الكاملة.</strong></li><li><strong>صفحات منتجات بخيارات حقيقية</strong>: النكهة والقوام ودرجة اللون، لتختار كل عميلة ما يناسبها.</li><li><strong>حسابات للعملاء وسلة وخطوات دفع واضحة.</strong></li></ul>
-<h2 id="لماذا-صُمّم-بهذه-الطريقة؟">لماذا صُمّم بهذه الطريقة؟</h2>
-<p>تقوم الرسومات بالدور الذي تقوم به الصور الجاهزة عادةً، لكنها ملك لـ Latin وحدها. والخيارات تظهر كقوائم بسيطة في صفحة واحدة، فلا يبدو تخصيص المنتج كأنه ملء استمارة.</p>
-      <p class="doc__updated">آخر تحديث <time datetime="2026-12-18">18 ديسمبر 2026</time></p>
-    </div>
-  </div>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">نظرة أقرب</h2></div><div class="doc__gallery"><figure><img src="/assets/work/latin/2.webp" alt="صفحة منتج في Latin بخيارات النكهة والقوام ودرجة اللون" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">صفحة منتج في Latin بخيارات النكهة والقوام ودرجة اللون</figcaption></figure><figure><img src="/assets/work/latin/3.webp" alt="صفحة إتمام الطلب في Latin بتفاصيل الطلب وطريقة الدفع" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">صفحة إتمام الطلب في Latin بتفاصيل الطلب وطريقة الدفع</figcaption></figure></div></section>
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">الخدمات وراء هذا المشروع</h2></div><ul class="svc-list"><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">تطوير المواقع</span><span class="svc-list__text">مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">تصميم الواجهات وتجربة المستخدم</span><span class="svc-list__text">أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</span><i aria-hidden="true">→</i></a></li></ul></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--text sec--split" aria-labelledby="الفكرة"><div class="wrap"><div class="sec__head"><h2 class="h2" id="الفكرة">الفكرة</h2></div><div class="sec__body"><div class="c-text"><p>يشتري الناس منتجات التجميل بأعينهم أولًا. وكانت لدى Latin بالفعل هوية أنيقة ومرحة، فكان لا بدّ أن يشبه المتجر العلامة، لا أن يكون قالبًا جاهزًا وضعنا فوقه شعارها.</p></div></div></div></section>
+<section class="sec sec--rows sec--split" aria-labelledby="ماذا-بنينا؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ماذا-بنينا؟">ماذا بنينا؟</h2></div><div class="sec__body"><ul class="c-rows"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.7 0 2.1-1 1.7-2.2-.5-1.4.2-2.8 2-2.8H18c1.6 0 2.5-1 2.5-3 0-5-3.8-9-8.5-9z"/><path class="ico__c" d="M7 10a1 1 0 1 0 2 0a1 1 0 1 0 -2 0M11 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0M15 10a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/></svg><div><h3>واجهة مرسومة</h3><p>أقسام للعناية بالشفاه والجسم والشموع.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4h8L21 13.5 13.5 21 3.5 11.5z"/><path class="ico__c" d="M6.6 8.3a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0"/></svg><div><h3>أقسام لأحدث المنتجات والعروض والمجموعة الكاملة</h3></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8M17 7h3M4 17h3M12 17h8"/><path class="ico__c" d="M12.2 7a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0M7.2 17a2.3 2.3 0 1 0 4.6 0a2.3 2.3 0 1 0 -4.6 0"/></svg><div><h3>صفحات منتجات بخيارات حقيقية</h3><p>النكهة والقوام ودرجة اللون، لتختار كل عميلة ما يناسبها.</p></div></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/><path class="ico__c" d="M4.5 20.5c0-4 3.2-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/></svg><div><h3>حسابات للعملاء وسلة وخطوات دفع واضحة</h3></div></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="لماذا-صُمّم-بهذه-الطريقة؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="لماذا-صُمّم-بهذه-الطريقة؟">لماذا صُمّم بهذه الطريقة؟</h2></div><div class="sec__body"><div class="c-text"><p>تقوم الرسومات بالدور الذي تقوم به الصور الجاهزة عادةً، لكنها ملك لـ Latin وحدها. والخيارات تظهر كقوائم بسيطة في صفحة واحدة، فلا يبدو تخصيص المنتج كأنه ملء استمارة.</p></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="screens"><div class="wrap"><div class="sec__head"><h2 class="h2" id="screens">نظرة أقرب</h2></div><div class="sec__body"><div class="doc__gallery"><figure><img src="/assets/work/latin/2.webp" alt="صفحة منتج في Latin بخيارات النكهة والقوام ودرجة اللون" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">صفحة منتج في Latin بخيارات النكهة والقوام ودرجة اللون</figcaption></figure><figure><img src="/assets/work/latin/3.webp" alt="صفحة إتمام الطلب في Latin بتفاصيل الطلب وطريقة الدفع" width="1600" height="900" loading="lazy" decoding="async"><figcaption aria-hidden="true">صفحة إتمام الطلب في Latin بتفاصيل الطلب وطريقة الدفع</figcaption></figure></div></div></div></section>
+  <section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">الخدمات وراء هذا المشروع</h2></div><div class="sec__body"><ul class="c-svc c-svc--2"><li style="--c:#7BA4F0"><a href="/ar/services/web-development/"><figure><img src="/assets/art/web-development.svg?v=0d11bb1a29" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>تطوير المواقع</h3><p>مواقع شركات، ومتاجر إلكترونية، وتطبيقات ويب ومنصات SaaS، سريعة وجاهزة للظهور في جوجل.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li><li style="--c:#B49BE6"><a href="/ar/services/ui-ux-design/"><figure><img src="/assets/art/ui-ux-design.svg?v=53f78870f2" alt="" width="600" height="500" loading="lazy" decoding="async"></figure><div><h3>تصميم الواجهات وتجربة المستخدم</h3><p>أبحاث مستخدمين، ونماذج تفاعلية، وأنظمة تصميم، وهوية بصرية تجعل أصعب المنتجات سهلة.</p><span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span></div></a></li></ul></div></div></section><section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">المزيد من أعمالنا</h2><a class="btn btn--ghost btn--sm" href="/ar/work/"><span>كل المشاريع</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/ar/work/physiorehab/">
     <figure class="post-card__img"><img src="/assets/work/physiorehab/cover-m.webp" srcset="/assets/work/physiorehab/cover-m.webp 1000w, /assets/work/physiorehab/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -183,17 +181,22 @@
       <span class="post-card__more mono">اقرأ المزيد <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section>
+</article></div></div></div></section>
+  <p class="wrap doc__updated">آخر تحديث <time datetime="2026-12-19">19 ديسمبر 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">لنبدأ مشروعك.</h2>
       <p>أخبرنا بما تريد بناءه. نردّ خلال يوم عمل واحد، وأول مكالمة مجانية.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/ar/contact/"><span>ابدأ مشروعك</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/ar/contact/"><span>ابدأ مشروعك</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -257,6 +260,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

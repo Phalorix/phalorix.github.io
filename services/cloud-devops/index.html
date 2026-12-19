@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -68,7 +71,7 @@
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/MaskPass.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/Pass.js">
 <link rel="modulepreload" href="/vendor/three/addons/shaders/LuminosityHighPassShader.js">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/services/cloud-devops/#webpage","url":"https://auroratech.me/services/cloud-devops/","name":"Cloud, DevOps & Website Maintenance in Egypt | Aurora Tech","description":"Aurora Tech hosts, monitors, secures and maintains websites and apps: AWS hosting, automatic releases, 24/7 monitoring, backups and lower cloud bills.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-18","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-cloud-devops-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/services/cloud-devops/#service"}},{"@type":"Service","@id":"https://auroratech.me/services/cloud-devops/#service","name":"Cloud, DevOps & maintenance","serviceType":"Cloud, DevOps & maintenance","description":"Aurora Tech hosts, monitors, secures and maintains websites and apps: AWS hosting, automatic releases, 24/7 monitoring, backups and lower cloud bills.","url":"https://auroratech.me/services/cloud-devops/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://auroratech.me/services/"},{"@type":"ListItem","position":3,"name":"Cloud, DevOps & maintenance","item":"https://auroratech.me/services/cloud-devops/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://auroratech.me/#org","name":"Aurora Tech","alternateName":"أورورا تك","url":"https://auroratech.me/","logo":{"@type":"ImageObject","@id":"https://auroratech.me/#logo","url":"https://auroratech.me/assets/brand/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://auroratech.me/#site","url":"https://auroratech.me/","name":"Aurora Tech","alternateName":["أورورا تك","auroratech.me"],"inLanguage":["en","ar"],"publisher":{"@id":"https://auroratech.me/#org"}},{"@type":"WebPage","@id":"https://auroratech.me/services/cloud-devops/#webpage","url":"https://auroratech.me/services/cloud-devops/","name":"Cloud, DevOps & Website Maintenance in Egypt | Aurora Tech","description":"Aurora Tech hosts, monitors, secures and maintains websites and apps: AWS hosting, automatic releases, 24/7 monitoring, backups and lower cloud bills.","inLanguage":"en","isPartOf":{"@id":"https://auroratech.me/#site"},"publisher":{"@id":"https://auroratech.me/#org"},"dateModified":"2026-12-19","primaryImageOfPage":{"@type":"ImageObject","url":"https://auroratech.me/assets/og/services-cloud-devops-en.jpg","width":1200,"height":630},"mainEntity":{"@id":"https://auroratech.me/services/cloud-devops/#service"}},{"@type":"Service","@id":"https://auroratech.me/services/cloud-devops/#service","name":"Cloud, DevOps & maintenance","serviceType":"Cloud, DevOps & maintenance","description":"Aurora Tech hosts, monitors, secures and maintains websites and apps: AWS hosting, automatic releases, 24/7 monitoring, backups and lower cloud bills.","url":"https://auroratech.me/services/cloud-devops/","provider":{"@id":"https://auroratech.me/#org"},"areaServed":[{"@type":"Country","name":"Egypt"},{"@type":"Place","name":"Worldwide"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://auroratech.me/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://auroratech.me/services/"},{"@type":"ListItem","position":3,"name":"Cloud, DevOps & maintenance","item":"https://auroratech.me/services/cloud-devops/"}]}]}</script>
 </head>
 <body class="page-sub page-doc page-service">
 <a class="skip" href="#main">Skip to content</a>
@@ -124,42 +127,30 @@
 
 <main id="main">
 <article class="doc doc--service" style="--c:#A8D8FF">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Cloud, DevOps &amp; maintenance</span></nav>
-      <p class="kicker">Service 07 · Care</p>
-      <h1 class="h1">Cloud hosting, DevOps and <em>maintenance after launch</em></h1>
-      <p class="lede">Aurora Tech keeps websites and apps secure, fast and online after launch. We look after hosting, updates, monitoring and security, and fix problems before your customers notice them.</p>
-      <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=web"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+  <header class="head head--art">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/services/">Services</a><span aria-hidden="true">/</span><span aria-current="page">Cloud, DevOps &amp; maintenance</span></nav>
+        <p class="kicker">Service 07 · Care</p>
+        <h1 class="h1">Cloud hosting, DevOps and <em>maintenance after launch</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">Aurora Tech keeps websites and apps secure, fast and online after launch. We look after hosting, updates, monitoring and security, and fix problems before your customers notice them.</p>
+        <div class="hero__ctas"><a class="btn btn--light" href="/contact/?service=web"><span>Talk to us about this</span></a><a class="btn btn--ghost" href="/work/"><span>Our work</span></a></div>
+        
+      </div>
+      <figure class="art" data-art="cloud-devops" aria-hidden="true"><img src="/assets/art/cloud-devops.svg?v=0b1ddcec24" alt="" width="600" height="500" fetchpriority="high"></figure>
     </div>
   </header>
   
   
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="On this page"><p class="post__toc-h">On this page</p><ol><li><a href="#what-we-take-care-of">What we take care of</a></li><li><a href="#what-maintenance-really-means">What maintenance really means</a></li><li><a href="#before-you-move-to-the-cloud">Before you move to the cloud</a></li><li><a href="#common-questions">Common questions</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="what-we-take-care-of">What we take care of</h2>
-<ul><li><strong>Hosting on AWS</strong> and other modern platforms, sized for the traffic you really have.</li><li><strong>Automatic releases</strong>: every change is tested and published the same safe way.</li><li><strong>24/7 monitoring</strong> that tells us when something slows down or stops.</li><li><strong>Security</strong>: updates, access control and protection against common attacks.</li><li><strong>Maintenance plans</strong> with regular updates and small improvements.</li><li><strong>Lower cloud bills</strong>: we find what you pay for and don&#x27;t use.</li></ul>
-<h2 id="what-maintenance-really-means">What maintenance really means</h2>
-<p>Software left alone gets weaker. Libraries need security updates, browsers change, certificates expire and disks fill up. None of it is dramatic when someone is watching. All of it is expensive when nobody is.</p>
-<h2 id="before-you-move-to-the-cloud">Before you move to the cloud</h2>
-<p>Three questions save most of the trouble:</p>
-<ol><li>What would an hour offline cost you? That decides how much safety to pay for.</li><li>Who can access what today? Moving is a good moment to clean that up.</li><li>Can you restore a backup? A backup you have never tested is only a hope.</li></ol>
-<h2 id="common-questions">Common questions</h2>
-<h3 id="can-you-maintain-a-website-you-didn-t-build">Can you maintain a website you didn&#x27;t build?</h3>
-<p>Often, yes. We review the code and hosting first, then tell you clearly what we can take over and what should change.</p>
-<h3 id="can-we-keep-our-current-hosting">Can we keep our current hosting?</h3>
-<p>Yes, if it does the job. We only suggest moving when it makes things safer, faster or cheaper.</p>
-<h3 id="will-we-own-our-accounts">Will we own our accounts?</h3>
-<p>We recommend that domains and hosting accounts are registered in your company&#x27;s name, with access given to us for the work.</p>
-      <p class="doc__updated">Last updated <time datetime="2026-12-18">18 December 2026</time></p>
-    </div>
-  </div>
   
-  <section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">More of our work</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="blog-grid blog-grid--related"><article class="post-card">
+<section class="sec sec--cards" aria-labelledby="what-we-take-care-of"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-we-take-care-of">What we take care of</h2></div><div class="sec__body"><ul class="c-cards c-cards--6"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4.5 4.5 0 0 1 0 9z"/><path class="ico__c" d="M12 15.5V10.5M9.8 12.5L12 10.3l2.2 2.2"/></svg><h3>Hosting</h3><p>On AWS and other modern platforms, sized for the traffic you really have.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 0 1 13-5.1L20 9.5M19.5 12a7.5 7.5 0 0 1-13 5.1L4 14.5"/><path class="ico__c" d="M20 4.5v5h-5M4 19.5v-5h5"/></svg><h3>Automatic releases</h3><p>Every change is tested and published the same safe way.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"/><path class="ico__c" d="M5.5 12.5h3l1.8-4 3 7 1.7-3h3.5"/></svg><h3>24/7 monitoring</h3><p>It tells us when something slows down or stops.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2.5 2 5 2.7 8 2.8 0 7-2.5 12-8 15.2-5.5-3.2-8-8.2-8-15.2 3-.1 5.5-.8 8-2.8z"/><path class="ico__c" d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Security</h3><p>Updates, access control and protection against common attacks.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 9.5a4.5 4.5 0 0 1 5.7-5.2L17.5 7l.5 2 2 .5 2-2.2a4.5 4.5 0 0 1-6 5.2L7.5 21 4 17.5z"/><path class="ico__c" d="M6.8 18.2h.01"/></svg><h3>Maintenance plans</h3><p>Regular updates and small improvements.</p></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0"/><path class="ico__c" d="M14.8 9c-.5-1-1.5-1.5-2.8-1.5-1.6 0-2.8.8-2.8 2.2 0 3.2 5.8 1.4 5.8 4.6 0 1.4-1.3 2.2-3 2.2-1.4 0-2.5-.6-3-1.6M12 5.8v1.7M12 16.5v1.7"/></svg><h3>Lower cloud bills</h3><p>We find what you pay for and don&#x27;t use.</p></li></ul></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="what-maintenance-really-means"><div class="wrap"><div class="sec__head"><h2 class="h2" id="what-maintenance-really-means">What maintenance really means</h2></div><div class="sec__body"><div class="c-text"><p>Software left alone gets weaker. Libraries need security updates, browsers change, certificates expire and disks fill up. None of it is dramatic when someone is watching. All of it is expensive when nobody is.</p></div></div></div></section>
+<section class="sec sec--flow" aria-labelledby="before-you-move-to-the-cloud"><div class="wrap"><div class="sec__head"><h2 class="h2" id="before-you-move-to-the-cloud">Before you move to the cloud</h2><div class="sec__intro"><p>Three questions save most of the trouble:</p></div></div><div class="sec__body"><ol class="c-flow c-flow--3"><li><b aria-hidden="true">1</b><h3>What would an hour offline cost you?</h3><p>That decides how much safety to pay for.</p></li><li><b aria-hidden="true">2</b><h3>Who can access what today?</h3><p>Moving is a good moment to clean that up.</p></li><li><b aria-hidden="true">3</b><h3>Can you restore a backup?</h3><p>A backup you have never tested is only a hope.</p></li></ol></div></div></section>
+<section class="sec sec--qa sec--split" aria-labelledby="common-questions"><div class="wrap"><div class="sec__head"><h2 class="h2" id="common-questions">Common questions</h2></div><div class="sec__body"><div class="c-qa"><details class="c-qa__item" open><summary><h3 id="can-you-maintain-a-website-you-didn-t-build">Can you maintain a website you didn&#x27;t build?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Often, yes. We review the code and hosting first, then tell you clearly what we can take over and what should change.</p></div></details><details class="c-qa__item"><summary><h3 id="can-we-keep-our-current-hosting">Can we keep our current hosting?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>Yes, if it does the job. We only suggest moving when it makes things safer, faster or cheaper.</p></div></details><details class="c-qa__item"><summary><h3 id="will-we-own-our-accounts">Will we own our accounts?</h3><i aria-hidden="true"></i></summary><div class="c-qa__a"><p>We recommend that domains and hosting accounts are registered in your company&#x27;s name, with access given to us for the work.</p></div></details></div></div></div></section>
+  
+  <section class="sec sec--more" aria-labelledby="projects"><div class="wrap"><div class="sec__head"><h2 class="h2" id="projects">More of our work</h2><a class="btn btn--ghost btn--sm" href="/work/"><span>All projects</span></a></div><div class="sec__body"><div class="blog-grid blog-grid--related"><article class="post-card">
   <a class="post-card__link" href="/snapplyze/">
     <figure class="post-card__img"><img src="/assets/work/snapplyze/cover-m.webp" srcset="/assets/work/snapplyze/cover-m.webp 1000w, /assets/work/snapplyze/cover.webp 1920w" sizes="(max-width: 760px) 92vw, 25rem" alt="" width="1000" height="529" loading="lazy" decoding="async"></figure>
     <div class="post-card__body">
@@ -191,17 +182,22 @@
       <span class="post-card__more mono">Read the case study <i aria-hidden="true">→</i></span>
     </div>
   </a>
-</article></div></section><section class="wrap doc__more"><div class="post__foot-head"><h2 class="h2">Our other services</h2></div><ul class="svc-list"><li style="--c:#8ED8BE"><a href="/services/ai/"><b aria-hidden="true">01</b><span class="svc-list__name">AI &amp; machine learning</span><span class="svc-list__text">Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</span><i aria-hidden="true">→</i></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><b aria-hidden="true">02</b><span class="svc-list__name">Web development</span><span class="svc-list__text">Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</span><i aria-hidden="true">→</i></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><b aria-hidden="true">03</b><span class="svc-list__name">Mobile app development</span><span class="svc-list__text">iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</span><i aria-hidden="true">→</i></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><b aria-hidden="true">04</b><span class="svc-list__name">UI/UX &amp; product design</span><span class="svc-list__text">User research, prototypes, design systems and brand identity that make complex products feel simple.</span><i aria-hidden="true">→</i></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><b aria-hidden="true">05</b><span class="svc-list__name">Digital marketing</span><span class="svc-list__text">SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</span><i aria-hidden="true">→</i></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><b aria-hidden="true">06</b><span class="svc-list__name">Data &amp; analytics</span><span class="svc-list__text">Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</span><i aria-hidden="true">→</i></a></li></ul></section>
+</article></div></div></div></section><section class="sec sec--more" aria-labelledby="services"><div class="wrap"><div class="sec__head"><h2 class="h2" id="services">Our other services</h2><a class="btn btn--ghost btn--sm" href="/services/"><span>All services</span></a></div><div class="sec__body"><ul class="c-tiles"><li style="--c:#8ED8BE"><a href="/services/ai/"><h3>AI &amp; machine learning <i aria-hidden="true">→</i></h3><p>Chatbots, knowledge assistants, AI agents, document reading, forecasting and custom models, in Arabic and English.</p></a></li><li style="--c:#7BA4F0"><a href="/services/web-development/"><h3>Web development <i aria-hidden="true">→</i></h3><p>Business websites, online stores, web apps and SaaS platforms, built for speed and for Google.</p></a></li><li style="--c:#4FD1C5"><a href="/services/mobile-apps/"><h3>Mobile app development <i aria-hidden="true">→</i></h3><p>iPhone and Android apps built with Flutter and React Native, from first design to the app stores.</p></a></li><li style="--c:#B49BE6"><a href="/services/ui-ux-design/"><h3>UI/UX &amp; product design <i aria-hidden="true">→</i></h3><p>User research, prototypes, design systems and brand identity that make complex products feel simple.</p></a></li><li style="--c:#F0789E"><a href="/services/digital-marketing/"><h3>Digital marketing <i aria-hidden="true">→</i></h3><p>SEO, AI search visibility, Google and Meta ads, social media and content, with every result measured.</p></a></li><li style="--c:#E8C77E"><a href="/services/data-analytics/"><h3>Data &amp; analytics <i aria-hidden="true">→</i></h3><p>Connected data, clear dashboards, GA4 setup and automatic reports, so decisions rest on facts.</p></a></li></ul></div></div></section>
+  <p class="wrap doc__updated">Last updated <time datetime="2026-12-19">19 December 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">Let's start your project.</h2>
       <p>Tell us what you run today and what worries you about it.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/contact/?service=web"><span>Start a project</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/contact/?service=web"><span>Start a project</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>Chat on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -265,6 +261,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

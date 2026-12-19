@@ -34,27 +34,30 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
-<link rel="modulepreload" href="/js/page.js?v=2d3dcf397c">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<link rel="modulepreload" href="/js/page.js?v=d289a0f71b">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
 <link rel="modulepreload" href="/js/core/stage.js?v=255dda751e">
 <link rel="modulepreload" href="/js/core/viewport.js?v=43e5f958b3">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/drawing.js?v=3187aa6252">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/RenderPass.js">
@@ -106,7 +109,7 @@
       <li><a href="/ar/services/"><span class="mono">01</span>خدماتنا</a></li>
       <li><a href="/ar/services/ai/"><span class="mono">02</span>الذكاء الاصطناعي</a></li>
       <li><a href="/ar/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
-      <li><a href="/ar/work/"><span class="mono">04</span>أعمالنا</a></li>
+      <li><a href="/ar/work/" aria-current="page"><span class="mono">04</span>أعمالنا</a></li>
       <li><a href="/ar/about/"><span class="mono">05</span>من نحن</a></li>
       <li><a href="/ar/blog/"><span class="mono">06</span>المدونة</a></li>
       <li><a href="/ar/faq/"><span class="mono">07</span>أسئلة شائعة</a></li>
@@ -124,15 +127,22 @@
 
 <main id="main">
 <article class="doc doc--index" style="--c:#8ED8BE">
-  <header class="subhero doc__head">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">أعمالنا</span></nav>
-      <p class="kicker">أعمالنا</p>
-      <h1 class="h1">أعمال <em>نفخر بها.</em></h1>
-      <p class="lede">هذه مواقع ومتاجر وتطبيقات ومنتجات ذكاء اصطناعي صمّمتها أورورا تك وطوّرتها. تشرح كل صفحة الفكرة، وما الذي بنيناه، ولماذا صُمّم بهذه الطريقة.</p>
+  <header class="head head--wide">
+    <div class="wrap head__in">
+      <div class="head__a">
+        <nav class="crumbs" aria-label="مسار الصفحة"><a href="/ar/">الرئيسية</a><span aria-hidden="true">/</span><span aria-current="page">أعمالنا</span></nav>
+        <p class="kicker">أعمالنا</p>
+        <h1 class="h1">أعمال <em>نفخر بها.</em></h1>
+      </div>
+      <div class="head__b">
+        <p class="lede">هذه مواقع ومتاجر وتطبيقات ومنتجات ذكاء اصطناعي صمّمتها أورورا تك وطوّرتها. تشرح كل صفحة الفكرة، وما الذي بنيناه، ولماذا صُمّم بهذه الطريقة.</p>
+        
+        
+      </div>
       
     </div>
   </header>
+  
   
   <section class="wrap blog-grid blog-grid--five doc__list" aria-label="أعمالنا"><article class="post-card post-card--big">
   <a class="post-card__link" href="/ar/snapplyze/">
@@ -200,32 +210,25 @@
     </div>
   </a>
 </article></section>
-  <div class="doc__layout wrap">
-    <aside class="doc__side">
-      
-      <nav class="post__toc" aria-label="في هذه الصفحة"><p class="post__toc-h">في هذه الصفحة</p><ol><li><a href="#ما-الذي-يجمع-هذه-المشاريع؟">ما الذي يجمع هذه المشاريع؟</a></li><li><a href="#كل-شيء-في-ملف-واحد">كل شيء في ملف واحد</a></li></ol></nav>
-    </aside>
-    <div class="prose">
-<h2 id="ما-الذي-يجمع-هذه-المشاريع؟">ما الذي يجمع هذه المشاريع؟</h2>
-<p>لا يشبه أحدها الآخر، وهذا مقصود. فعلامة تجميل وعيادة ومنصة اجتماعية لا يصحّ أن تتشارك قالبًا واحدًا. ما يجمعها هو طريقة العمل: خطة واضحة، ثم تصميم، ثم تطوير يراه العميل يكبر أسبوعًا بعد أسبوع.</p>
-<div class="table"><table><thead><tr><th scope="col">المشروع</th><th scope="col">ما هو</th><th scope="col">المجال</th><th scope="col">المنصة</th></tr></thead><tbody><tr><th scope="row"><a href="/ar/snapplyze/">Snapplyze</a></th><td data-label="ما هو">محلّل بيانات بالذكاء الاصطناعي، منتجنا الخاص</td><td data-label="المجال">ذكاء اصطناعي وتحليلات</td><td data-label="المنصة">تطبيق ويب</td></tr><tr><th scope="row"><a href="/ar/work/shutterstory/">ShutterStory</a></th><td data-label="ما هو">منصة تصوير مبنية كمتحف ثلاثي الأبعاد</td><td data-label="المجال">تصوير ومتجر إلكتروني</td><td data-label="المنصة">ويب</td></tr><tr><th scope="row"><a href="/ar/work/uplo/">UPLO</a></th><td data-label="ما هو">متجر بسيط برحلة شراء موجّهة</td><td data-label="المجال">أزياء</td><td data-label="المنصة">ويب، بالعربية والإنجليزية</td></tr><tr><th scope="row"><a href="/ar/work/latin/">Latin</a></th><td data-label="ما هو">متجر إلكتروني مرسوم</td><td data-label="المجال">تجميل</td><td data-label="المنصة">ويب</td></tr><tr><th scope="row"><a href="/ar/work/physiorehab/">PhysioRehab</a></th><td data-label="ما هو">موقع عيادة وتطبيق للمرضى</td><td data-label="المجال">رعاية صحية</td><td data-label="المنصة">ويب وآيفون وأندرويد</td></tr><tr><th scope="row"><a href="/ar/work/quellor/">Quellor</a></th><td data-label="ما هو">منصة اجتماعية للكتابة الطويلة</td><td data-label="المجال">تواصل ونشر</td><td data-label="المنصة">ويب</td></tr></tbody></table></div>
-<h2 id="كل-شيء-في-ملف-واحد">كل شيء في ملف واحد</h2>
-<p>في ملف أعمال الشركة مشاريع وصور أكثر. حمّله <a href="/assets/docs/Aurora-Tech-Portfolio-2026-AR.pdf">بالعربية (PDF)</a> أو <a href="/assets/docs/Aurora-Tech-Portfolio-2026.pdf">بالإنجليزية (PDF)</a>.</p>
-      <p class="doc__updated">آخر تحديث <time datetime="2026-12-18">18 ديسمبر 2026</time></p>
-    </div>
-  </div>
+<section class="sec sec--table" aria-labelledby="ما-الذي-يجمع-هذه-المشاريع؟"><div class="wrap"><div class="sec__head"><h2 class="h2" id="ما-الذي-يجمع-هذه-المشاريع؟">ما الذي يجمع هذه المشاريع؟</h2><div class="sec__intro"><p>لا يشبه أحدها الآخر، وهذا مقصود. فعلامة تجميل وعيادة ومنصة اجتماعية لا يصحّ أن تتشارك قالبًا واحدًا. ما يجمعها هو طريقة العمل: خطة واضحة، ثم تصميم، ثم تطوير يراه العميل يكبر أسبوعًا بعد أسبوع.</p></div></div><div class="sec__body"><div class="c-table c-table--4 c-table--links"><table><thead><tr><th scope="col">المشروع</th><th scope="col">ما هو</th><th scope="col">المجال</th><th scope="col">المنصة</th></tr></thead><tbody><tr><th scope="row"><a href="/ar/snapplyze/">Snapplyze</a></th><td data-label="ما هو">محلّل بيانات بالذكاء الاصطناعي، منتجنا الخاص</td><td data-label="المجال">ذكاء اصطناعي وتحليلات</td><td data-label="المنصة">تطبيق ويب</td></tr><tr><th scope="row"><a href="/ar/work/shutterstory/">ShutterStory</a></th><td data-label="ما هو">منصة تصوير مبنية كمتحف ثلاثي الأبعاد</td><td data-label="المجال">تصوير ومتجر إلكتروني</td><td data-label="المنصة">ويب</td></tr><tr><th scope="row"><a href="/ar/work/uplo/">UPLO</a></th><td data-label="ما هو">متجر بسيط برحلة شراء موجّهة</td><td data-label="المجال">أزياء</td><td data-label="المنصة">ويب، بالعربية والإنجليزية</td></tr><tr><th scope="row"><a href="/ar/work/latin/">Latin</a></th><td data-label="ما هو">متجر إلكتروني مرسوم</td><td data-label="المجال">تجميل</td><td data-label="المنصة">ويب</td></tr><tr><th scope="row"><a href="/ar/work/physiorehab/">PhysioRehab</a></th><td data-label="ما هو">موقع عيادة وتطبيق للمرضى</td><td data-label="المجال">رعاية صحية</td><td data-label="المنصة">ويب وآيفون وأندرويد</td></tr><tr><th scope="row"><a href="/ar/work/quellor/">Quellor</a></th><td data-label="ما هو">منصة اجتماعية للكتابة الطويلة</td><td data-label="المجال">تواصل ونشر</td><td data-label="المنصة">ويب</td></tr></tbody></table></div></div></div></section>
+<section class="sec sec--text sec--split" aria-labelledby="كل-شيء-في-ملف-واحد"><div class="wrap"><div class="sec__head"><h2 class="h2" id="كل-شيء-في-ملف-واحد">كل شيء في ملف واحد</h2></div><div class="sec__body"><div class="c-text"><p>في ملف أعمال الشركة مشاريع وصور أكثر. حمّله <a href="/assets/docs/Aurora-Tech-Portfolio-2026-AR.pdf">بالعربية (PDF)</a> أو <a href="/assets/docs/Aurora-Tech-Portfolio-2026.pdf">بالإنجليزية (PDF)</a>.</p></div></div></div></section>
   
   
+  <p class="wrap doc__updated">آخر تحديث <time datetime="2026-12-18">18 ديسمبر 2026</time></p>
   <section class="wrap blog-cta">
-    <div class="blog-cta__card">
+  <div class="blog-cta__card">
+    <img class="blog-cta__art" src="/assets/art/cta.svg?v=6d9f2f9953" alt="" width="1200" height="420" loading="lazy" decoding="async">
+    <div class="blog-cta__text">
       <h2 class="h2">لنبدأ مشروعك.</h2>
       <p>قد يكون مشروعك هو التالي. أخبرنا بالفكرة حتى لو كانت في بدايتها.</p>
-      <div class="hero__ctas hero__ctas--center">
-        <a class="btn btn--light" href="/ar/contact/"><span>ابدأ مشروعك</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
-      </div>
     </div>
-  </section>
+    <div class="hero__ctas">
+      <a class="btn btn--light" href="/ar/contact/"><span>ابدأ مشروعك</span></a>
+      <a class="btn btn--ghost" href="https://wa.me/201033573845" target="_blank" rel="noopener"><span>راسلنا على واتساب</span></a>
+    </div>
+  </div>
+</section>
+
 </article>
 
 </main>
@@ -289,6 +292,6 @@
 </footer>
 
 <canvas id="cursor-thread" aria-hidden="true"></canvas>
-<script type="module" src="/js/page.js?v=2d3dcf397c"></script>
+<script type="module" src="/js/page.js?v=d289a0f71b"></script>
 </body>
 </html>

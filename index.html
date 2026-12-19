@@ -34,16 +34,18 @@
 <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<!-- first in line: if a font sheet arrives before this rule, Chrome drops the page-to-page fade -->
+<style>@view-transition { navigation: auto; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400..600&display=swap">
-<link rel="stylesheet" href="/css/style.css?v=27b624ce64">
+<link rel="stylesheet" href="/css/style.css?v=7f834f4e3b">
 <noscript><style>
 .reveal-up, .chat .chat__msg { opacity: 1 !important; transform: none !important; }
 .panel > .h1, .panel > .h2, .atlas__head .h2 { clip-path: none !important; }
 .play-pill, .scroll-cue, .weave-load, .sound, .menu-btn { display: none !important; }
 </style></noscript>
-<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=2d3dcf397c","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=e5f5b045de","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=702b164d0f","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.min.js?v=e9e06ff93c","three/addons/":"/vendor/three/addons/","lenis":"/vendor/lenis/lenis.mjs?v=01ac502365","/js/config.js":"/js/config.js?v=a8a7082b00","/js/core/assets.js":"/js/core/assets.js?v=796525efea","/js/core/lights.js":"/js/core/lights.js?v=9c84926ebd","/js/core/rig.js":"/js/core/rig.js?v=f54cab516e","/js/core/snap.js":"/js/core/snap.js?v=c0bdb3d1f5","/js/core/stage.js":"/js/core/stage.js?v=255dda751e","/js/core/viewport.js":"/js/core/viewport.js?v=43e5f958b3","/js/gl/glsl.js":"/js/gl/glsl.js?v=edde05e750","/js/gl/lod.js":"/js/gl/lod.js?v=919688c13d","/js/gl/ribbon.js":"/js/gl/ribbon.js?v=51fdc7a015","/js/i18n.js":"/js/i18n.js?v=03dda61c47","/js/main.js":"/js/main.js?v=f749b9c48a","/js/page.js":"/js/page.js?v=d289a0f71b","/js/ui/audio.js":"/js/ui/audio.js?v=89383db62f","/js/ui/cursor.js":"/js/ui/cursor.js?v=bd9ce0bdcc","/js/ui/drawing.js":"/js/ui/drawing.js?v=3187aa6252","/js/ui/labels.js":"/js/ui/labels.js?v=179a46f96f","/js/ui/mobile.js":"/js/ui/mobile.js?v=e805f19f58","/js/ui/ui.js":"/js/ui/ui.js?v=8e23a0113f","/js/world/atmosphere.js":"/js/world/atmosphere.js?v=090d8c4231","/js/world/aurora.js":"/js/world/aurora.js?v=0409d0854a","/js/world/creel.js":"/js/world/creel.js?v=89062971b5","/js/world/finale.js":"/js/world/finale.js?v=53d2403ae3","/js/world/hall.js":"/js/world/hall.js?v=549db0c097","/js/world/icons.js":"/js/world/icons.js?v=5b359e6b51","/js/world/layout.js":"/js/world/layout.js?v=86ab54f77f","/js/world/loom.js":"/js/world/loom.js?v=1e7e85d53a","/js/world/neural.js":"/js/world/neural.js?v=03e202eed9","/js/world/origin.js":"/js/world/origin.js?v=121b172b19","/js/world/snap.js":"/js/world/snap.js?v=da026c6297"}}</script>
 <link rel="modulepreload" href="/js/main.js?v=f749b9c48a">
 <link rel="modulepreload" href="/vendor/three/build/three.module.min.js?v=e9e06ff93c">
 <link rel="modulepreload" href="/vendor/lenis/lenis.mjs?v=01ac502365">
@@ -54,7 +56,7 @@
 <link rel="modulepreload" href="/js/core/snap.js?v=c0bdb3d1f5">
 <link rel="modulepreload" href="/js/core/lights.js?v=9c84926ebd">
 <link rel="modulepreload" href="/js/gl/ribbon.js?v=51fdc7a015">
-<link rel="modulepreload" href="/js/world/atmosphere.js?v=702b164d0f">
+<link rel="modulepreload" href="/js/world/atmosphere.js?v=090d8c4231">
 <link rel="modulepreload" href="/js/world/aurora.js?v=0409d0854a">
 <link rel="modulepreload" href="/js/world/origin.js?v=121b172b19">
 <link rel="modulepreload" href="/js/world/creel.js?v=89062971b5">
@@ -67,7 +69,7 @@
 <link rel="modulepreload" href="/js/ui/labels.js?v=179a46f96f">
 <link rel="modulepreload" href="/js/ui/audio.js?v=89383db62f">
 <link rel="modulepreload" href="/js/ui/cursor.js?v=bd9ce0bdcc">
-<link rel="modulepreload" href="/js/ui/ui.js?v=e5f5b045de">
+<link rel="modulepreload" href="/js/ui/ui.js?v=8e23a0113f">
 <link rel="modulepreload" href="/js/ui/mobile.js?v=e805f19f58">
 <link rel="modulepreload" href="/vendor/three/build/three.core.min.js">
 <link rel="modulepreload" href="/vendor/three/addons/postprocessing/EffectComposer.js">
@@ -101,11 +103,11 @@
     <span class="nav__word" lang="en">Aurora<em>Tech</em></span>
   </a>
   <nav class="nav__links" aria-label="Main">
-    <a href="/#services" data-chapter-link="services">Services</a>
-    <a href="/#ai" data-chapter-link="ai">AI</a>
-    <a href="/#snapplyze" data-chapter-link="snapplyze">Snapplyze</a>
-    <a href="/#work" data-chapter-link="work">Work</a>
-    <a href="/blog/" data-chapter-link="journal">Blog</a>
+    <a href="/services/">Services</a>
+    <a href="/services/ai/">AI</a>
+    <a href="/snapplyze/">Snapplyze</a>
+    <a href="/work/">Work</a>
+    <a href="/blog/">Blog</a>
     <a href="/faq/">FAQ</a>
   </nav>
   <div class="nav__right">
@@ -122,16 +124,15 @@
 <div class="menu" id="menu" aria-hidden="true">
   <div class="menu__inner">
     <ol class="menu__list">
-      <li><a href="/#hero"><span class="mono">00</span>Intro</a></li>
-      <li><a href="/#origin"><span class="mono">01</span>Our story</a></li>
-      <li><a href="/#services"><span class="mono">02</span>Services</a></li>
-      <li><a href="/#ai"><span class="mono">03</span>AI</a></li>
-      <li><a href="/#snapplyze"><span class="mono">04</span>Snapplyze</a></li>
-      <li><a href="/#work"><span class="mono">05</span>Our work</a></li>
-      <li><a href="/#process"><span class="mono">06</span>How we work</a></li>
-      <li><a href="/blog/"><span class="mono">07</span>Blog</a></li>
-      <li><a href="/faq/"><span class="mono">08</span>FAQ</a></li>
-      <li><a href="/contact/"><span class="mono">09</span>Contact</a></li>
+      <li><a href="/" aria-current="page"><span class="mono">00</span>Home</a></li>
+      <li><a href="/services/"><span class="mono">01</span>Services</a></li>
+      <li><a href="/services/ai/"><span class="mono">02</span>AI</a></li>
+      <li><a href="/snapplyze/"><span class="mono">03</span>Snapplyze</a></li>
+      <li><a href="/work/"><span class="mono">04</span>Work</a></li>
+      <li><a href="/about/"><span class="mono">05</span>About us</a></li>
+      <li><a href="/blog/"><span class="mono">06</span>Blog</a></li>
+      <li><a href="/faq/"><span class="mono">07</span>FAQ</a></li>
+      <li><a href="/contact/"><span class="mono">08</span>Contact</a></li>
     </ol>
     <div class="menu__aside">
       <a class="btn btn--light" href="/contact/"><span>Start a project</span></a>
@@ -214,6 +215,7 @@
       <h2 class="h1" id="services-title">Seven services.<br><em>One team.</em></h2>
       <p class="lede">Most agencies give you one piece and leave you to find the rest. We do it all under one roof: strategy, design, development, AI and marketing. So everything fits together.</p>
       <div class="steps-nav steps-nav--services" aria-hidden="true"><span style="--c:#8ED8BE"></span><span style="--c:#7BA4F0"></span><span style="--c:#4FD1C5"></span><span style="--c:#B49BE6"></span><span style="--c:#F0789E"></span><span style="--c:#E8C77E"></span><span style="--c:#A8D8FF"></span></div>
+      <p class="more-row more-row--center"><a class="more" href="/services/">All our services <i aria-hidden="true">→</i></a></p>
     </div>
   </div>
 
@@ -489,6 +491,7 @@
       <div class="hero__ctas hero__ctas--center">
         <a class="btn btn--light" href="/contact/"><span>Start your project</span></a>
       </div>
+      <p class="more-row more-row--center"><a class="more" href="/work/">All projects <i aria-hidden="true">→</i></a></p>
       <div class="dl" role="group" aria-label="Download our portfolio (PDF)">
         <span class="dl__label">Download our portfolio <small>PDF</small></span>
         <a class="dl__opt" href="/assets/docs/Aurora-Tech-Portfolio-2026.pdf" target="_blank" rel="noopener" hreflang="en" lang="en" dir="ltr">English</a>

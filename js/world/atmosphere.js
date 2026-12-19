@@ -7,13 +7,13 @@ import { shared } from '../gl/ribbon.js';
 export class Sky {
   constructor(scene) {
     const mat = new THREE.ShaderMaterial({
-      uniforms: { uTime: shared.uTime, uFogColor: shared.uFogColor, uGlow: { value: 1 } },
+      uniforms: { uTime: shared.uTime, uFogColor: shared.uFogColor, uGlow: { value: 1 }, uSoft: { value: 0 } },
       vertexShader: /* glsl */ `
         varying vec3 vDir;
         void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
       fragmentShader: /* glsl */ `
         ${NOISE}
-        uniform float uTime; uniform vec3 uFogColor; uniform float uGlow;
+        uniform float uTime; uniform vec3 uFogColor; uniform float uGlow; uniform float uSoft;
         varying vec3 vDir;
         float starLayer(vec3 d, float k, float thresh, float seed){
           vec3 c = d * k; vec3 id = floor(c); vec3 f = fract(c) - 0.5;
@@ -28,11 +28,13 @@ export class Sky {
           vec3 d = normalize(vDir);
           float h = d.y;
           vec3 zenith = vec3(0.0015, 0.004, 0.010);
-          vec3 horizon = uFogColor * 1.25;
+          // uSoft 1: the glow ends above the water, so no line shows where the two meet
+          float meet = mix(1.0, smoothstep(0.0, 0.2, h), uSoft);
+          vec3 horizon = uFogColor * mix(1.0, 1.25, meet);
           vec3 col = mix(horizon, zenith, smoothstep(-0.02, 0.55, h));
           // faint aurora haze hugging the horizon
           float band = exp(-abs(h - 0.1) * 9.0) * (0.5 + 0.5 * snoise(vec3(d.x * 2.2, d.z * 2.2, uTime * 0.03)));
-          col += vec3(0.05, 0.16, 0.12) * band * 0.22 * uGlow;
+          col += vec3(0.05, 0.16, 0.12) * band * 0.22 * uGlow * meet;
           float band2 = exp(-abs(h - 0.32) * 6.0) * smoothstep(0.2, 0.8, snoise(vec3(d.x * 1.3 + 4.0, d.z * 1.3, uTime * 0.02)));
           col += vec3(0.12, 0.05, 0.18) * band2 * 0.12 * uGlow;
           float s = starLayer(d, 170.0, 0.985, 1.0) + starLayer(d, 320.0, 0.992, 7.0) * 0.7;
